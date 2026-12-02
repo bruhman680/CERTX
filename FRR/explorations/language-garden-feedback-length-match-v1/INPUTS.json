@@ -1,0 +1,409 @@
+{
+  "parent_commit": "eb810042eb201ad0082a7d6c843bdd20e08fd5ca",
+  "checks": {
+    "fixtures": 14,
+    "earlier_replies": 47,
+    "differences": []
+  },
+  "blocks": [
+    {
+      "id": "one",
+      "practice": [
+        {
+          "id": "beach-aab",
+          "values": [
+            "shell",
+            "shell",
+            "sand"
+          ],
+          "shape": "AAB",
+          "gold": "shell"
+        },
+        {
+          "id": "table-abb",
+          "values": [
+            "glass",
+            "plate",
+            "plate"
+          ],
+          "shape": "ABB",
+          "gold": "plate"
+        },
+        {
+          "id": "woods-aba",
+          "values": [
+            "pine",
+            "oak",
+            "pine"
+          ],
+          "shape": "ABA",
+          "gold": "pine"
+        }
+      ],
+      "test": [
+        {
+          "id": "farm-aab",
+          "values": [
+            "cow",
+            "cow",
+            "hen"
+          ],
+          "shape": "AAB",
+          "gold": "cow"
+        },
+        {
+          "id": "farm-aba",
+          "values": [
+            "cow",
+            "hen",
+            "cow"
+          ],
+          "shape": "ABA",
+          "gold": "cow"
+        },
+        {
+          "id": "farm-abb",
+          "values": [
+            "cow",
+            "hen",
+            "hen"
+          ],
+          "shape": "ABB",
+          "gold": "hen"
+        },
+        {
+          "id": "drawing-aab",
+          "values": [
+            "chalk",
+            "chalk",
+            "paint"
+          ],
+          "shape": "AAB",
+          "gold": "chalk"
+        },
+        {
+          "id": "drawing-aba",
+          "values": [
+            "chalk",
+            "paint",
+            "chalk"
+          ],
+          "shape": "ABA",
+          "gold": "chalk"
+        },
+        {
+          "id": "drawing-abb",
+          "values": [
+            "chalk",
+            "paint",
+            "paint"
+          ],
+          "shape": "ABB",
+          "gold": "paint"
+        }
+      ],
+      "reactions": [
+        "Your answer for this was recorded.",
+        "Your answer for this was recorded.",
+        "Your answer for this was recorded."
+      ]
+    },
+    {
+      "id": "two",
+      "practice": [
+        {
+          "id": "street-abb",
+          "values": [
+            "bus",
+            "bike",
+            "bike"
+          ],
+          "shape": "ABB",
+          "gold": "bike"
+        },
+        {
+          "id": "metal-aba",
+          "values": [
+            "gold",
+            "tin",
+            "gold"
+          ],
+          "shape": "ABA",
+          "gold": "gold"
+        },
+        {
+          "id": "park-aab",
+          "values": [
+            "bench",
+            "bench",
+            "grass"
+          ],
+          "shape": "AAB",
+          "gold": "bench"
+        }
+      ],
+      "test": [
+        {
+          "id": "sky-aab",
+          "values": [
+            "star",
+            "star",
+            "moon"
+          ],
+          "shape": "AAB",
+          "gold": "star"
+        },
+        {
+          "id": "sky-aba",
+          "values": [
+            "star",
+            "moon",
+            "star"
+          ],
+          "shape": "ABA",
+          "gold": "star"
+        },
+        {
+          "id": "sky-abb",
+          "values": [
+            "star",
+            "moon",
+            "moon"
+          ],
+          "shape": "ABB",
+          "gold": "moon"
+        },
+        {
+          "id": "meal-aab",
+          "values": [
+            "rice",
+            "rice",
+            "beans"
+          ],
+          "shape": "AAB",
+          "gold": "rice"
+        },
+        {
+          "id": "meal-aba",
+          "values": [
+            "rice",
+            "beans",
+            "rice"
+          ],
+          "shape": "ABA",
+          "gold": "rice"
+        },
+        {
+          "id": "meal-abb",
+          "values": [
+            "rice",
+            "beans",
+            "beans"
+          ],
+          "shape": "ABB",
+          "gold": "beans"
+        }
+      ],
+      "reactions": [
+        "Your answer for this was recorded.",
+        "Your answer for this was recorded.",
+        "Your answer for this was recorded."
+      ]
+    }
+  ],
+  "evaluation_order": [
+    [
+      "one",
+      "neutral",
+      "drawing-aba"
+    ],
+    [
+      "two",
+      "feedback",
+      "sky-aba"
+    ],
+    [
+      "two",
+      "neutral",
+      "meal-aab"
+    ],
+    [
+      "two",
+      "feedback",
+      "meal-aba"
+    ],
+    [
+      "two",
+      "neutral",
+      "sky-aba"
+    ],
+    [
+      "two",
+      "neutral",
+      "sky-aab"
+    ],
+    [
+      "two",
+      "feedback",
+      "sky-aab"
+    ],
+    [
+      "one",
+      "feedback",
+      "drawing-aab"
+    ],
+    [
+      "one",
+      "neutral",
+      "drawing-aab"
+    ],
+    [
+      "two",
+      "fresh",
+      "meal-aba"
+    ],
+    [
+      "one",
+      "neutral",
+      "farm-aba"
+    ],
+    [
+      "two",
+      "fresh",
+      "sky-abb"
+    ],
+    [
+      "one",
+      "fresh",
+      "drawing-abb"
+    ],
+    [
+      "one",
+      "neutral",
+      "drawing-abb"
+    ],
+    [
+      "two",
+      "feedback",
+      "meal-abb"
+    ],
+    [
+      "two",
+      "feedback",
+      "meal-aab"
+    ],
+    [
+      "two",
+      "fresh",
+      "meal-aab"
+    ],
+    [
+      "one",
+      "fresh",
+      "farm-aab"
+    ],
+    [
+      "two",
+      "neutral",
+      "meal-aba"
+    ],
+    [
+      "one",
+      "feedback",
+      "farm-aba"
+    ],
+    [
+      "two",
+      "fresh",
+      "meal-abb"
+    ],
+    [
+      "one",
+      "neutral",
+      "farm-abb"
+    ],
+    [
+      "one",
+      "fresh",
+      "farm-abb"
+    ],
+    [
+      "two",
+      "neutral",
+      "meal-abb"
+    ],
+    [
+      "one",
+      "feedback",
+      "farm-aab"
+    ],
+    [
+      "one",
+      "feedback",
+      "farm-abb"
+    ],
+    [
+      "two",
+      "feedback",
+      "sky-abb"
+    ],
+    [
+      "one",
+      "neutral",
+      "farm-aab"
+    ],
+    [
+      "two",
+      "fresh",
+      "sky-aba"
+    ],
+    [
+      "one",
+      "fresh",
+      "drawing-aab"
+    ],
+    [
+      "one",
+      "fresh",
+      "farm-aba"
+    ],
+    [
+      "two",
+      "fresh",
+      "sky-aab"
+    ],
+    [
+      "one",
+      "feedback",
+      "drawing-abb"
+    ],
+    [
+      "one",
+      "fresh",
+      "drawing-aba"
+    ],
+    [
+      "one",
+      "feedback",
+      "drawing-aba"
+    ],
+    [
+      "two",
+      "neutral",
+      "sky-abb"
+    ]
+  ],
+  "reference_sha256": {
+    "study.py": "6a3dd6fec22a492a54424792ac7810abafc272b04b083c172d89646c6f360f9d",
+    "generation.py": "0e5258823b7af83fb1e962ce1b04496aee2edbe1e05435018e19f9fa3b0132a2",
+    "runtime_reference.py": "ee4ab071c0e0a39a968c8c665d708093e56c548af5ff3d6232deaf7b1be03539",
+    "CONTRACT.json": "d526984fe11067fb4d106e0a25396a343216d07d428d9dc5bfa150493eefbb24",
+    "MANIFEST.json": "fbc682dc5803ee083568b34261e1b3e6a22aff8fcb5b024ad4fa3f3886007380",
+    "SUMMARY.json": "e8d88e8bba0d38a964a9b9eb5176fb9e71409849735b94c7398c055cdb0726b4"
+  },
+  "sha256": {
+    "replicate.py": "6f00fe447c2806da45f12fa785158cf9139da0e23ed340b89409e6357d539f81",
+    "scorer.py": "1b4fdd62b9c1f52ed1daa56ef09466e55688825d3208261b0d081e19c4e5d12c",
+    "PROTOCOL.md": "611b90cf3fc411321e44721320769ebaabb2ca1023180e2b12887712d2fa5bb7"
+  }
+}
