@@ -2,10 +2,10 @@
   "date": "2026-12-01 America/Chicago",
   "user_clarification": "Pretrained model + FRR world",
   "primary_goal": "Plan a persistent language/symbol exploration space alongside the preserved pretrained-model computational garden",
-  "status": "hidden-cell and prerequisite checks complete; no queries, fragile factual readout",
-  "handoff": "explorations/language-garden-hidden-cell-v1/REPORT.md",
+  "status": "trained clarification adapter passed the fresh reserve; available as a separate package",
+  "handoff": "explorations/language-garden-clarification-adapter-v1/REPORT.md",
   "design_note": "evaluation/chosen-persistence-prototype-v1/REPORT.md",
-  "next_direction": "calibrate a simpler missing-field representation with paired fully visible and hidden controls before retrying voluntary clarification",
+  "next_direction": "resume with the validated opt-in clarification adapter for its tested task and broaden evaluation on fresh settings",
   "parked": [
     "old retrieval benchmarks",
     "receipt-label studies",
@@ -20,7 +20,7 @@
   "candidate_turn": 38,
   "activation_scope": "research guidance, source inspection and design only; no resident-model or old-world change",
   "candidate_started": true,
-  "latest_report": "explorations/language-garden-hidden-cell-v1/REPORT.md",
+  "latest_report": "explorations/language-garden-clarification-adapter-v1/REPORT.md",
   "wind_down_note": "evaluation/chosen-persistence-continuation-v2/WIND_DOWN.md",
   "alternate_candidates": [
     {
@@ -384,6 +384,37 @@
     "locate_correct": 0,
     "conditional_complete": 0,
     "training_steps": 0,
+    "paused": true
+  },
+  "language_garden_clarification_adapter": {
+    "path": "explorations/language-garden-clarification-adapter-v1",
+    "base": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "base_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "adapter_sha256": "815d737ef3f660ea7086c47819ef9be58c53eb12f76f1c51673be301e1d5f44c",
+    "selected": "v4-step60",
+    "heldout_pass": true,
+    "targeted": {
+      "base": 0,
+      "adapter": 12,
+      "total": 12
+    },
+    "paired": {
+      "base": 0,
+      "adapter": 10,
+      "total": 12
+    },
+    "visible": {
+      "base": 6,
+      "adapter": 21,
+      "total": 24
+    },
+    "hidden_solvable_reviewed": {
+      "base": 2,
+      "adapter": 5,
+      "total": 6
+    },
+    "released_as_adapter": true,
+    "activated": false,
     "paused": true
   }
 }

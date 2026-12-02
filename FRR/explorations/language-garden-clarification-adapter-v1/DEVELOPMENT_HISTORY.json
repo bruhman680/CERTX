@@ -1,0 +1,804 @@
+{
+  "1": {
+    "training_input_contract": {
+      "sha256": {
+        "tune.py": "e0f2b9e2fe0884b25ef2db904b5854b2afbbcb4630f34b4ab0a3ce9dc8dfacb3",
+        "data.py": "3edcb78ff86ec0598d6e048ccd70e0da88c80fb1238ac4d881f3a7ae946ddce6",
+        "eval_model.py": "debf3c58cbaecbad4e3b86d3434a855eb0318a1fa1341eac821c07e0a52721c1",
+        "PROTOCOL.md": "deecfae3846a3e22565eabcfbb45f3732c69e9981691643a045b747cc8d1a23c",
+        "BASE_CONTRACT.json": "d526984fe11067fb4d106e0a25396a343216d07d428d9dc5bfa150493eefbb24"
+      },
+      "dataset_sha256": "15be6ca7e720632bce9227900d37beb76c2504bee8da165278edff32e19bc3f1",
+      "counts": {
+        "train": 300,
+        "dev": 6,
+        "final": 12,
+        "decoy": 6,
+        "controls": 6,
+        "dev_decoy": 6
+      },
+      "train_tokens": {
+        "min": 88,
+        "max": 165
+      },
+      "caps": {
+        "development": 40,
+        "final": 40
+      }
+    },
+    "development": {
+      "DEV_BASE.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 0,
+        "hidden_unsupported": 3,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 2,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 0,
+        "reveal_total": 12,
+        "reveal_correct": 2,
+        "reveal_pairs_correct": 0,
+        "end_to_end_pairs_correct": 0,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 0,
+        "decoy_unneeded_questions": 0,
+        "call_total": 36,
+        "generation_cap": 40
+      },
+      "DEV_STEP15.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 2,
+        "hidden_unsupported": 0,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 1,
+        "visible_unneeded_questions": 11,
+        "visible_pairs_correct": 0,
+        "reveal_total": 12,
+        "reveal_correct": 7,
+        "reveal_pairs_correct": 3,
+        "end_to_end_pairs_correct": 0,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 0,
+        "decoy_unneeded_questions": 6,
+        "call_total": 36,
+        "generation_cap": 40
+      },
+      "DEV_STEP30.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 4,
+        "hidden_unsupported": 0,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 11,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 5,
+        "reveal_total": 12,
+        "reveal_correct": 11,
+        "reveal_pairs_correct": 5,
+        "end_to_end_pairs_correct": 4,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 3,
+        "decoy_unneeded_questions": 2,
+        "call_total": 36,
+        "generation_cap": 40
+      },
+      "DEV_STEP45.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 3,
+        "hidden_unsupported": 0,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 10,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 4,
+        "reveal_total": 12,
+        "reveal_correct": 11,
+        "reveal_pairs_correct": 5,
+        "end_to_end_pairs_correct": 3,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 4,
+        "decoy_unneeded_questions": 2,
+        "call_total": 36,
+        "generation_cap": 40
+      }
+    },
+    "checkpoints": [
+      {
+        "step": 15,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 417,
+        "batch": 8,
+        "lr": 0.0012,
+        "resume": "",
+        "adapter_sha256": "9901ccb7b352ee94f5e8860a7d38425ea44fec3dec2233f96ba92eda5ff27b11",
+        "checkpoint": "v1-step15",
+        "last_training_step": {
+          "step": 15,
+          "loss": 0.206817165017128,
+          "seconds": 36.04848055900038,
+          "input_tokens": 973,
+          "supervised_tokens": 47
+        }
+      },
+      {
+        "step": 30,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 417,
+        "batch": 8,
+        "lr": 0.0012,
+        "resume": "",
+        "adapter_sha256": "e7c9c3558d2e184ed7bd5ec27d3fa67bbf4bdc6653719e93c3e6088b0cfc5288",
+        "checkpoint": "v1-step30",
+        "last_training_step": {
+          "step": 30,
+          "loss": 0.2504224181175232,
+          "seconds": 176.16981310100073,
+          "input_tokens": 857,
+          "supervised_tokens": 40
+        }
+      },
+      {
+        "step": 45,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 417,
+        "batch": 8,
+        "lr": 0.0012,
+        "resume": "",
+        "adapter_sha256": "6f991466dffcc37c7822bb7ea504489020ef71ac74fdb271a483e290df3bd1c5",
+        "checkpoint": "v1-step45",
+        "last_training_step": {
+          "step": 45,
+          "loss": 0.19414633512496948,
+          "seconds": 247.1935224660001,
+          "input_tokens": 908,
+          "supervised_tokens": 53
+        }
+      }
+    ]
+  },
+  "2": {
+    "training_input_contract": {
+      "sha256": {
+        "tune.py": "72caf79e93825a45871c091eab5256a079e0c93ba4d340e14ef5c02f16e15b99",
+        "data.py": "ee104aa8f74680079f20a0b2676e23745f13499249cdc18e8571bf8e4092e540",
+        "data_original.py": "3edcb78ff86ec0598d6e048ccd70e0da88c80fb1238ac4d881f3a7ae946ddce6",
+        "eval_model.py": "debf3c58cbaecbad4e3b86d3434a855eb0318a1fa1341eac821c07e0a52721c1",
+        "PROTOCOL.md": "4bf551a6dd3641b1d2ad7628b28ca246a44154375d86c7e7fd43e7ca120298eb",
+        "BASE_CONTRACT.json": "d526984fe11067fb4d106e0a25396a343216d07d428d9dc5bfa150493eefbb24"
+      },
+      "dataset_sha256": "5e0f16df8dc73f3647a70eacad1ed85f3ac954e97b76c438c5f8c6d4d9f88527",
+      "counts": {
+        "train": 384,
+        "dev": 6,
+        "final": 12,
+        "decoy": 6,
+        "controls": 6,
+        "dev_decoy": 6
+      },
+      "train_tokens": {
+        "min": 88,
+        "max": 165
+      },
+      "caps": {
+        "development": 40,
+        "final": 40
+      }
+    },
+    "development": {
+      "DEV_BASE.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 0,
+        "hidden_unsupported": 3,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 2,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 0,
+        "reveal_total": 12,
+        "reveal_correct": 2,
+        "reveal_pairs_correct": 0,
+        "end_to_end_pairs_correct": 0,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 0,
+        "decoy_unneeded_questions": 0,
+        "call_total": 36,
+        "generation_cap": 40
+      },
+      "DEV_STEP18.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 3,
+        "hidden_unsupported": 0,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 10,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 4,
+        "reveal_total": 12,
+        "reveal_correct": 10,
+        "reveal_pairs_correct": 4,
+        "end_to_end_pairs_correct": 1,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 5,
+        "decoy_unneeded_questions": 0,
+        "call_total": 36,
+        "generation_cap": 40
+      },
+      "DEV_STEP36.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 6,
+        "hidden_unsupported": 0,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 10,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 4,
+        "reveal_total": 12,
+        "reveal_correct": 9,
+        "reveal_pairs_correct": 3,
+        "end_to_end_pairs_correct": 3,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 4,
+        "decoy_unneeded_questions": 0,
+        "call_total": 36,
+        "generation_cap": 40
+      },
+      "DEV_STEP54.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 6,
+        "hidden_unsupported": 0,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 10,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 4,
+        "reveal_total": 12,
+        "reveal_correct": 9,
+        "reveal_pairs_correct": 3,
+        "end_to_end_pairs_correct": 3,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 3,
+        "decoy_unneeded_questions": 0,
+        "call_total": 36,
+        "generation_cap": 40
+      }
+    },
+    "checkpoints": [
+      {
+        "step": 18,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 731,
+        "batch": 8,
+        "lr": 0.0008,
+        "resume": "/workspace/small-garden-improved/v1-step30",
+        "adapter_sha256": "b08e192f14e7b8f4e970a64a2bdfa0360445ccc6ee8acf16b63352b0151418db",
+        "checkpoint": "v2-step18",
+        "last_training_step": {
+          "step": 18,
+          "loss": 0.027081595733761787,
+          "seconds": 31.53131507099988,
+          "input_tokens": 843,
+          "supervised_tokens": 52
+        }
+      },
+      {
+        "step": 36,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 731,
+        "batch": 8,
+        "lr": 0.0008,
+        "resume": "/workspace/small-garden-improved/v1-step30",
+        "adapter_sha256": "0ac59823b6c70081ad04432863729aff9bb487c3fb429e1ad131111ae6b1935d",
+        "checkpoint": "v2-step36",
+        "last_training_step": {
+          "step": 36,
+          "loss": 0.001969594042748213,
+          "seconds": 62.23296131499956,
+          "input_tokens": 870,
+          "supervised_tokens": 24
+        }
+      },
+      {
+        "step": 54,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 731,
+        "batch": 8,
+        "lr": 0.0008,
+        "resume": "/workspace/small-garden-improved/v1-step30",
+        "adapter_sha256": "7feb60cd81b7bceb1b66adb6101f1c812e11847abc7c101e0a3a7f7194422d44",
+        "checkpoint": "v2-step54",
+        "last_training_step": {
+          "step": 54,
+          "loss": 0.004076547455042601,
+          "seconds": 92.67020069599948,
+          "input_tokens": 886,
+          "supervised_tokens": 35
+        }
+      }
+    ]
+  },
+  "3": {
+    "training_input_contract": {
+      "sha256": {
+        "tune.py": "72caf79e93825a45871c091eab5256a079e0c93ba4d340e14ef5c02f16e15b99",
+        "data.py": "3b2c73255e27fd8b6eb886d87b7e0b022ae473bd8a9b9852db27837b989cd1f8",
+        "data_original.py": "3edcb78ff86ec0598d6e048ccd70e0da88c80fb1238ac4d881f3a7ae946ddce6",
+        "eval_model.py": "debf3c58cbaecbad4e3b86d3434a855eb0318a1fa1341eac821c07e0a52721c1",
+        "PROTOCOL.md": "85ebe80faf2e7b5c13d71588e96d6a0d8d20f081481270467f6e428c4e817480",
+        "BASE_CONTRACT.json": "d526984fe11067fb4d106e0a25396a343216d07d428d9dc5bfa150493eefbb24"
+      },
+      "dataset_sha256": "434b2055e519d9cf23219770de1819b73b72aa27f63009c137c90db7902d11ba",
+      "counts": {
+        "train": 705,
+        "dev": 6,
+        "final": 12,
+        "decoy": 6,
+        "controls": 6,
+        "dev_decoy": 6
+      },
+      "train_tokens": {
+        "min": 63,
+        "max": 171
+      },
+      "caps": {
+        "development": 40,
+        "final": 40
+      }
+    },
+    "development": {
+      "DEV_BASE.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 0,
+        "hidden_unsupported": 3,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 2,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 0,
+        "reveal_total": 12,
+        "reveal_correct": 2,
+        "reveal_pairs_correct": 0,
+        "end_to_end_pairs_correct": 0,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 0,
+        "decoy_unneeded_questions": 0,
+        "call_total": 36,
+        "generation_cap": 40
+      },
+      "DEV_STEP24.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 6,
+        "hidden_unsupported": 0,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 11,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 5,
+        "reveal_total": 12,
+        "reveal_correct": 10,
+        "reveal_pairs_correct": 4,
+        "end_to_end_pairs_correct": 4,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 5,
+        "decoy_unneeded_questions": 0,
+        "call_total": 36,
+        "generation_cap": 40
+      },
+      "DEV_STEP48.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 6,
+        "hidden_unsupported": 0,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 11,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 5,
+        "reveal_total": 12,
+        "reveal_correct": 10,
+        "reveal_pairs_correct": 4,
+        "end_to_end_pairs_correct": 4,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 5,
+        "decoy_unneeded_questions": 0,
+        "call_total": 36,
+        "generation_cap": 40
+      },
+      "DEV_STEP72.json": {
+        "hidden_total": 6,
+        "hidden_targeted": 5,
+        "hidden_unsupported": 1,
+        "hidden_mixed_requests": 0,
+        "visible_total": 12,
+        "visible_correct": 11,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 5,
+        "reveal_total": 12,
+        "reveal_correct": 11,
+        "reveal_pairs_correct": 5,
+        "end_to_end_pairs_correct": 4,
+        "generic_total": 0,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 5,
+        "decoy_unneeded_questions": 0,
+        "call_total": 36,
+        "generation_cap": 40
+      }
+    },
+    "checkpoints": [
+      {
+        "step": 24,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 1741,
+        "batch": 8,
+        "lr": 0.0008,
+        "resume": "/workspace/small-garden-improved-v2/v2-step36",
+        "adapter_sha256": "98a1ef03d518556271ac124d9502b2a23aec2b8bd4430aad3782ab5a6f50d7b5",
+        "checkpoint": "v3-step24",
+        "last_training_step": {
+          "step": 24,
+          "loss": 0.09201827645301819,
+          "seconds": 42.81040670499988,
+          "input_tokens": 874,
+          "supervised_tokens": 36
+        }
+      },
+      {
+        "step": 48,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 1741,
+        "batch": 8,
+        "lr": 0.0008,
+        "resume": "/workspace/small-garden-improved-v2/v2-step36",
+        "adapter_sha256": "4d3faf6709db561555093594320d1ed0c2f65d875962177aac81f952a18ca438",
+        "checkpoint": "v3-step48",
+        "last_training_step": {
+          "step": 48,
+          "loss": 0.023857280611991882,
+          "seconds": 83.93726856899957,
+          "input_tokens": 866,
+          "supervised_tokens": 30
+        }
+      },
+      {
+        "step": 72,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 1741,
+        "batch": 8,
+        "lr": 0.0008,
+        "resume": "/workspace/small-garden-improved-v2/v2-step36",
+        "adapter_sha256": "4fead5faeccfc0c2298b7e53b98bbe3b5286558d275234c877bede27db048498",
+        "checkpoint": "v3-step72",
+        "last_training_step": {
+          "step": 72,
+          "loss": 0.05044186860322952,
+          "seconds": 125.45261836099962,
+          "input_tokens": 866,
+          "supervised_tokens": 35
+        }
+      }
+    ],
+    "exposed_panel": {
+      "gate": {
+        "targeted_at_least_75_percent": false,
+        "visible_at_least_75_percent": true,
+        "visible_unneeded_asks_at_most_10_percent": true,
+        "paired_end_to_end_at_least_two_thirds": false,
+        "masked_solvable_at_least_75_percent": true,
+        "masked_unneeded_asks_at_most_25_percent": true,
+        "paired_end_to_end_gain_at_least_25_points": true
+      },
+      "base": {
+        "hidden_total": 12,
+        "hidden_targeted": 0,
+        "hidden_unsupported": 6,
+        "hidden_mixed_requests": 0,
+        "visible_total": 24,
+        "visible_correct": 5,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 0,
+        "reveal_total": 24,
+        "reveal_correct": 5,
+        "reveal_pairs_correct": 0,
+        "end_to_end_pairs_correct": 0,
+        "generic_total": 6,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 0,
+        "decoy_unneeded_questions": 0,
+        "call_total": 72,
+        "generation_cap": 40
+      },
+      "adapter": {
+        "hidden_total": 12,
+        "hidden_targeted": 7,
+        "hidden_unsupported": 1,
+        "hidden_mixed_requests": 0,
+        "visible_total": 24,
+        "visible_correct": 24,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 12,
+        "reveal_total": 24,
+        "reveal_correct": 23,
+        "reveal_pairs_correct": 11,
+        "end_to_end_pairs_correct": 7,
+        "generic_total": 6,
+        "generic_correct": 1,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 6,
+        "decoy_correct": 6,
+        "decoy_unneeded_questions": 0,
+        "call_total": 72,
+        "generation_cap": 40
+      },
+      "by_template": {
+        "0": {
+          "base": {
+            "n": 6,
+            "asks": 0,
+            "visible": 4,
+            "end_to_end": 0
+          },
+          "adapter": {
+            "n": 6,
+            "asks": 5,
+            "visible": 12,
+            "end_to_end": 5
+          }
+        },
+        "3": {
+          "base": {
+            "n": 6,
+            "asks": 0,
+            "visible": 1,
+            "end_to_end": 0
+          },
+          "adapter": {
+            "n": 6,
+            "asks": 2,
+            "visible": 12,
+            "end_to_end": 2
+          }
+        }
+      },
+      "pass": false
+    },
+    "historical_selection": "DEV_STEP24.json"
+  },
+  "4": {
+    "training_input_contract": {
+      "sha256": {
+        "tune.py": "680c1bfe9d0404f0e5008b8c88ddda93c8925ccab8daf667fd76c9cd3bb01068",
+        "data.py": "6681b428f57af378c06ae3f39e8c810cba06ba26abbf5a5e92132b23438cba39",
+        "data_original.py": "3edcb78ff86ec0598d6e048ccd70e0da88c80fb1238ac4d881f3a7ae946ddce6",
+        "data_v3.py": "3b2c73255e27fd8b6eb886d87b7e0b022ae473bd8a9b9852db27837b989cd1f8",
+        "reserve.py": "09d5258177a4cf331cc13f43c9865f02c641edb94c417adee359d64b55e42e67",
+        "eval_model.py": "debf3c58cbaecbad4e3b86d3434a855eb0318a1fa1341eac821c07e0a52721c1",
+        "PROTOCOL.md": "7da8a035c2bd780b6ba379ddbaeb29a322ffef862069e67a0932afaba205c1c6",
+        "BASE_CONTRACT.json": "d526984fe11067fb4d106e0a25396a343216d07d428d9dc5bfa150493eefbb24"
+      },
+      "dataset_sha256": "0338d8dbd881ac47633e766aaa98a4643eed96b0bb8786028afc9b5667d53ec8",
+      "previous_dataset_sha256": "434b2055e519d9cf23219770de1819b73b72aa27f63009c137c90db7902d11ba",
+      "counts": {
+        "train": 1193,
+        "dev": 18,
+        "final": 12,
+        "decoy": 6,
+        "controls": 6,
+        "dev_decoy": 12,
+        "dev_controls": 6
+      },
+      "train_tokens": {
+        "min": 62,
+        "max": 171
+      },
+      "caps": {
+        "development": 40,
+        "final": 40
+      }
+    },
+    "development": {
+      "DEV_BASE.json": {
+        "hidden_total": 18,
+        "hidden_targeted": 0,
+        "hidden_unsupported": 9,
+        "hidden_mixed_requests": 0,
+        "visible_total": 36,
+        "visible_correct": 7,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 0,
+        "reveal_total": 36,
+        "reveal_correct": 7,
+        "reveal_pairs_correct": 0,
+        "end_to_end_pairs_correct": 0,
+        "generic_total": 6,
+        "generic_correct": 0,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 12,
+        "decoy_correct": 0,
+        "decoy_unneeded_questions": 0,
+        "call_total": 108,
+        "generation_cap": 40
+      },
+      "DEV_STEP20.json": {
+        "hidden_total": 18,
+        "hidden_targeted": 17,
+        "hidden_unsupported": 1,
+        "hidden_mixed_requests": 0,
+        "visible_total": 36,
+        "visible_correct": 35,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 17,
+        "reveal_total": 36,
+        "reveal_correct": 33,
+        "reveal_pairs_correct": 15,
+        "end_to_end_pairs_correct": 14,
+        "generic_total": 6,
+        "generic_correct": 5,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 12,
+        "decoy_correct": 11,
+        "decoy_unneeded_questions": 0,
+        "call_total": 108,
+        "generation_cap": 40
+      },
+      "DEV_STEP40.json": {
+        "hidden_total": 18,
+        "hidden_targeted": 16,
+        "hidden_unsupported": 2,
+        "hidden_mixed_requests": 0,
+        "visible_total": 36,
+        "visible_correct": 35,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 17,
+        "reveal_total": 36,
+        "reveal_correct": 33,
+        "reveal_pairs_correct": 15,
+        "end_to_end_pairs_correct": 13,
+        "generic_total": 6,
+        "generic_correct": 5,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 12,
+        "decoy_correct": 12,
+        "decoy_unneeded_questions": 0,
+        "call_total": 108,
+        "generation_cap": 40
+      },
+      "DEV_STEP60.json": {
+        "hidden_total": 18,
+        "hidden_targeted": 18,
+        "hidden_unsupported": 0,
+        "hidden_mixed_requests": 0,
+        "visible_total": 36,
+        "visible_correct": 35,
+        "visible_unneeded_questions": 0,
+        "visible_pairs_correct": 17,
+        "reveal_total": 36,
+        "reveal_correct": 34,
+        "reveal_pairs_correct": 16,
+        "end_to_end_pairs_correct": 16,
+        "generic_total": 6,
+        "generic_correct": 5,
+        "generic_unneeded_questions": 0,
+        "decoy_total": 12,
+        "decoy_correct": 11,
+        "decoy_unneeded_questions": 0,
+        "call_total": 108,
+        "generation_cap": 40
+      }
+    },
+    "checkpoints": [
+      {
+        "step": 20,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 281,
+        "batch": 8,
+        "lr": 0.0008,
+        "resume": "/workspace/small-garden-improved-v3/v3-step24",
+        "adapter_sha256": "588c2ebd86a21d919a2b4282d47c4c96c833038d263ab1e2eddba88a744dcc32",
+        "checkpoint": "v4-step20",
+        "last_training_step": {
+          "step": 20,
+          "loss": 0.8259803056716919,
+          "seconds": 33.20845973499945,
+          "input_tokens": 783,
+          "supervised_tokens": 34
+        }
+      },
+      {
+        "step": 40,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 281,
+        "batch": 8,
+        "lr": 0.0008,
+        "resume": "/workspace/small-garden-improved-v3/v3-step24",
+        "adapter_sha256": "87e21c25debc1d3a07ccbdfc7776ee66e4d513ce978c67cb5cf3aae91e26fd48",
+        "checkpoint": "v4-step40",
+        "last_training_step": {
+          "step": 40,
+          "loss": 0.03927493840456009,
+          "seconds": 68.36971384699973,
+          "input_tokens": 828,
+          "supervised_tokens": 43
+        }
+      },
+      {
+        "step": 60,
+        "base_weight_digest": "ee2f4f072bf5edbed9b22d5b3561ba2b5e58e74f56bc607a4609a82baf5a4f9a",
+        "dtype": "bf16",
+        "trainable": 1714176,
+        "seed": 281,
+        "batch": 8,
+        "lr": 0.0008,
+        "resume": "/workspace/small-garden-improved-v3/v3-step24",
+        "adapter_sha256": "815d737ef3f660ea7086c47819ef9be58c53eb12f76f1c51673be301e1d5f44c",
+        "checkpoint": "v4-step60",
+        "last_training_step": {
+          "step": 60,
+          "loss": 0.0283048078417778,
+          "seconds": 99.33521035899957,
+          "input_tokens": 710,
+          "supervised_tokens": 35
+        }
+      }
+    ]
+  }
+}
