@@ -1,0 +1,142 @@
+{
+  "conditions": {
+    "far": {
+      "correct": 7,
+      "total": 12,
+      "bare_correct": 0,
+      "unidentified": 0,
+      "families": {
+        "birds": 2,
+        "food": 2,
+        "plants": 2,
+        "tools": 1
+      },
+      "switch_pairs_correct": 1,
+      "token_gaps": [
+        76
+      ]
+    },
+    "middle": {
+      "correct": 6,
+      "total": 12,
+      "bare_correct": 0,
+      "unidentified": 3,
+      "families": {
+        "birds": 2,
+        "food": 0,
+        "plants": 2,
+        "tools": 2
+      },
+      "switch_pairs_correct": 1,
+      "token_gaps": [
+        38
+      ]
+    },
+    "near": {
+      "correct": 0,
+      "total": 12,
+      "bare_correct": 0,
+      "unidentified": 12,
+      "families": {
+        "birds": 0,
+        "food": 0,
+        "plants": 0,
+        "tools": 0
+      },
+      "switch_pairs_correct": 0,
+      "token_gaps": [
+        2
+      ]
+    }
+  },
+  "contrasts": {
+    "far_to_middle": {
+      "changed_answer": [
+        "food-aab",
+        "food-aba",
+        "food-abb",
+        "tools-aab",
+        "tools-aba",
+        "tools-abb"
+      ],
+      "gains": [
+        "tools-aab",
+        "tools-aba"
+      ],
+      "losses": [
+        "food-aab",
+        "food-aba",
+        "tools-abb"
+      ]
+    },
+    "middle_to_near": {
+      "changed_answer": [
+        "birds-aab",
+        "birds-aba",
+        "birds-abb",
+        "plants-aab",
+        "plants-aba",
+        "plants-abb",
+        "tools-aab",
+        "tools-aba",
+        "tools-abb"
+      ],
+      "gains": [],
+      "losses": [
+        "birds-aba",
+        "birds-abb",
+        "plants-aab",
+        "plants-aba",
+        "tools-aab",
+        "tools-aba"
+      ]
+    },
+    "far_to_near": {
+      "changed_answer": [
+        "birds-aab",
+        "birds-aba",
+        "birds-abb",
+        "food-aab",
+        "food-aba",
+        "food-abb",
+        "plants-aab",
+        "plants-aba",
+        "plants-abb",
+        "tools-aab",
+        "tools-aba",
+        "tools-abb"
+      ],
+      "gains": [],
+      "losses": [
+        "birds-aba",
+        "birds-abb",
+        "food-aab",
+        "food-aba",
+        "plants-aab",
+        "plants-aba",
+        "tools-abb"
+      ]
+    }
+  },
+  "stops": {
+    "eos": 36
+  },
+  "changes": [
+    {
+      "id": "tools-aab-middle",
+      "answer": "rake",
+      "reply": "Answer: rake."
+    },
+    {
+      "id": "tools-abb-middle",
+      "answer": "rake",
+      "reply": "Answer: rake."
+    },
+    {
+      "id": "tools-aba-middle",
+      "answer": "rake",
+      "reply": "Answer: rake."
+    }
+  ],
+  "rule": "Post-run sensitivity check admits only a standalone Answer: <row word> reply."
+}

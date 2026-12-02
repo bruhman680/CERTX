@@ -2,10 +2,10 @@
   "date": "2026-12-01 America/Chicago",
   "user_clarification": "Pretrained model + FRR world",
   "primary_goal": "Plan a persistent language/symbol exploration space alongside the preserved pretrained-model computational garden",
-  "status": "matched practice replay complete; fresh 9/12, neutral 7/12, answer feedback 6/12",
-  "handoff": "explorations/language-garden-feedback-length-match-v1/REPORT.md",
+  "status": "tensor-source extraction and placement pilot complete; closest worked example elicited test echoes on all 12 rows",
+  "handoff": "explorations/language-garden-tensor-placement-v1/REPORT.md",
   "design_note": "evaluation/chosen-persistence-prototype-v1/REPORT.md",
-  "next_direction": "isolate practice history load by replaying zero, one, and three turns on fresh balanced word families",
+  "next_direction": "cross worked-example placement with a test answer cue at each spacing to distinguish prompt echoing from selection",
   "parked": [
     "old retrieval benchmarks",
     "receipt-label studies",
@@ -20,7 +20,7 @@
   "candidate_turn": 38,
   "activation_scope": "research guidance, source inspection and design only; no resident-model or old-world change",
   "candidate_started": true,
-  "latest_report": "explorations/language-garden-feedback-length-match-v1/REPORT.md",
+  "latest_report": "explorations/language-garden-tensor-placement-v1/REPORT.md",
   "wind_down_note": "evaluation/chosen-persistence-continuation-v2/WIND_DOWN.md",
   "alternate_candidates": [
     {
@@ -328,6 +328,33 @@
       "feedback": 2
     },
     "length_matched_history_tokens": 254,
+    "paused": true
+  },
+  "language_garden_tensor_placement": {
+    "path": "explorations/language-garden-tensor-placement-v1",
+    "fresh_generations": 36,
+    "training_steps": 0,
+    "test_rows_per_arm": 12,
+    "token_gaps": {
+      "far": 76,
+      "middle": 38,
+      "near": 2
+    },
+    "correct_frozen": {
+      "far": 7,
+      "middle": 4,
+      "near": 0
+    },
+    "correct_reviewed": {
+      "far": 7,
+      "middle": 6,
+      "near": 0
+    },
+    "exact_test_echoes": {
+      "far": 0,
+      "middle": 3,
+      "near": 12
+    },
     "paused": true
   }
 }

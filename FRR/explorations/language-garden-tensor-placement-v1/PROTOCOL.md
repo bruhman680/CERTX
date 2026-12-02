@@ -1,0 +1,9 @@
+# Relocate one worked example at fixed context length
+
+The paper gives an exact placement-dependent price for a shared label under stated tensor operations. This experiment tests a separate behavioral question: does moving an unchanged worked example relative to a target row change the model's repetition judgments when tokens and content are held fixed?
+
+In each of two blocks, use one worked example with vocabulary disjoint from the six target rows. The two blocks use different practice repeat shapes. Each target vocabulary pair appears in three shapes (AAB, ABA, ABB). Three arms insert the practice block before, between, or after two unrelated filler blocks, preserving filler order. Every prompt ends with the same test row and question. Preflight tokenizer checks require equal input length, fixed test start, and three strictly ordered distances from the practice block's end to the test block's start. The position change also changes which block precedes and follows the example. The result measures this placement intervention among these fillers.
+
+The earlier frozen scorer reads a bare word or a direct unambiguous claim and ignores incidental mentions. Score named answers, exact bare answers, and paired answer-switches within each family. Each fixed-position copying rule scores 8/12. Compare all three placements and report casewise gains and losses, two-sided switching, and continued mistakes. The working directional expectation is that a nearer example helps if it makes relevant structure accessible. A false transfer of the example's repetition positions can have the opposite effect. Intermediate outcomes are retained regardless of direction.
+
+Use the pinned SmolLM2-135M-Instruct model on CPU, greedy decoding up to 256 output tokens, and one independent prompt per case. No evaluation replies or edits to the weights enter another evaluation. The experiment does not evaluate a tensor spectral invariant.

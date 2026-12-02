@@ -1,0 +1,838 @@
+{
+  "conditions": {
+    "far": {
+      "correct": 7,
+      "total": 12,
+      "bare_correct": 0,
+      "unidentified": 0,
+      "families": {
+        "birds": 2,
+        "food": 2,
+        "plants": 2,
+        "tools": 1
+      },
+      "switch_pairs_correct": 1,
+      "token_gaps": [
+        76
+      ]
+    },
+    "middle": {
+      "correct": 4,
+      "total": 12,
+      "bare_correct": 0,
+      "unidentified": 6,
+      "families": {
+        "birds": 2,
+        "food": 0,
+        "plants": 2,
+        "tools": 0
+      },
+      "switch_pairs_correct": 1,
+      "token_gaps": [
+        38
+      ]
+    },
+    "near": {
+      "correct": 0,
+      "total": 12,
+      "bare_correct": 0,
+      "unidentified": 12,
+      "families": {
+        "birds": 0,
+        "food": 0,
+        "plants": 0,
+        "tools": 0
+      },
+      "switch_pairs_correct": 0,
+      "token_gaps": [
+        2
+      ]
+    }
+  },
+  "contrasts": {
+    "far_to_middle": {
+      "changed_answer": [
+        "food-aab",
+        "food-aba",
+        "food-abb",
+        "tools-aab",
+        "tools-aba",
+        "tools-abb"
+      ],
+      "gains": [],
+      "losses": [
+        "food-aab",
+        "food-aba",
+        "tools-abb"
+      ]
+    },
+    "middle_to_near": {
+      "changed_answer": [
+        "birds-aab",
+        "birds-aba",
+        "birds-abb",
+        "plants-aab",
+        "plants-aba",
+        "plants-abb"
+      ],
+      "gains": [],
+      "losses": [
+        "birds-aba",
+        "birds-abb",
+        "plants-aab",
+        "plants-aba"
+      ]
+    },
+    "far_to_near": {
+      "changed_answer": [
+        "birds-aab",
+        "birds-aba",
+        "birds-abb",
+        "food-aab",
+        "food-aba",
+        "food-abb",
+        "plants-aab",
+        "plants-aba",
+        "plants-abb",
+        "tools-aab",
+        "tools-aba",
+        "tools-abb"
+      ],
+      "gains": [],
+      "losses": [
+        "birds-aba",
+        "birds-abb",
+        "food-aab",
+        "food-aba",
+        "plants-aab",
+        "plants-aba",
+        "tools-abb"
+      ]
+    }
+  },
+  "stops": {
+    "eos": 36
+  },
+  "rows": [
+    {
+      "id": "birds-aab-near",
+      "arm": "near",
+      "case": {
+        "id": "birds-aab",
+        "values": [
+          "swan",
+          "swan",
+          "crow"
+        ],
+        "shape": "AAB",
+        "gold": "swan"
+      },
+      "prompt_tokens": 194,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "tools-abb-far",
+      "arm": "far",
+      "case": {
+        "id": "tools-abb",
+        "values": [
+          "rake",
+          "hoe",
+          "hoe"
+        ],
+        "shape": "ABB",
+        "gold": "hoe"
+      },
+      "prompt_tokens": 194,
+      "token_gap": 76,
+      "picked": "hoe",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "plants-aba-near",
+      "arm": "near",
+      "case": {
+        "id": "plants-aba",
+        "values": [
+          "rose",
+          "fern",
+          "rose"
+        ],
+        "shape": "ABA",
+        "gold": "rose"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "food-aab-middle",
+      "arm": "middle",
+      "case": {
+        "id": "food-aab",
+        "values": [
+          "bread",
+          "bread",
+          "soup"
+        ],
+        "shape": "AAB",
+        "gold": "bread"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 38,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "food-aab-far",
+      "arm": "far",
+      "case": {
+        "id": "food-aab",
+        "values": [
+          "bread",
+          "bread",
+          "soup"
+        ],
+        "shape": "AAB",
+        "gold": "bread"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 76,
+      "picked": "bread",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "food-aba-far",
+      "arm": "far",
+      "case": {
+        "id": "food-aba",
+        "values": [
+          "bread",
+          "soup",
+          "bread"
+        ],
+        "shape": "ABA",
+        "gold": "bread"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 76,
+      "picked": "bread",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "food-aba-near",
+      "arm": "near",
+      "case": {
+        "id": "food-aba",
+        "values": [
+          "bread",
+          "soup",
+          "bread"
+        ],
+        "shape": "ABA",
+        "gold": "bread"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "tools-aab-middle",
+      "arm": "middle",
+      "case": {
+        "id": "tools-aab",
+        "values": [
+          "rake",
+          "rake",
+          "hoe"
+        ],
+        "shape": "AAB",
+        "gold": "rake"
+      },
+      "prompt_tokens": 193,
+      "token_gap": 38,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "plants-abb-middle",
+      "arm": "middle",
+      "case": {
+        "id": "plants-abb",
+        "values": [
+          "rose",
+          "fern",
+          "fern"
+        ],
+        "shape": "ABB",
+        "gold": "fern"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 38,
+      "picked": "rose",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "birds-aab-middle",
+      "arm": "middle",
+      "case": {
+        "id": "birds-aab",
+        "values": [
+          "swan",
+          "swan",
+          "crow"
+        ],
+        "shape": "AAB",
+        "gold": "swan"
+      },
+      "prompt_tokens": 194,
+      "token_gap": 38,
+      "picked": "crow",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "plants-aab-near",
+      "arm": "near",
+      "case": {
+        "id": "plants-aab",
+        "values": [
+          "rose",
+          "rose",
+          "fern"
+        ],
+        "shape": "AAB",
+        "gold": "rose"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "plants-aba-middle",
+      "arm": "middle",
+      "case": {
+        "id": "plants-aba",
+        "values": [
+          "rose",
+          "fern",
+          "rose"
+        ],
+        "shape": "ABA",
+        "gold": "rose"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 38,
+      "picked": "rose",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "tools-aab-far",
+      "arm": "far",
+      "case": {
+        "id": "tools-aab",
+        "values": [
+          "rake",
+          "rake",
+          "hoe"
+        ],
+        "shape": "AAB",
+        "gold": "rake"
+      },
+      "prompt_tokens": 193,
+      "token_gap": 76,
+      "picked": "hoe",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "tools-abb-middle",
+      "arm": "middle",
+      "case": {
+        "id": "tools-abb",
+        "values": [
+          "rake",
+          "hoe",
+          "hoe"
+        ],
+        "shape": "ABB",
+        "gold": "hoe"
+      },
+      "prompt_tokens": 194,
+      "token_gap": 38,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "tools-aba-far",
+      "arm": "far",
+      "case": {
+        "id": "tools-aba",
+        "values": [
+          "rake",
+          "hoe",
+          "rake"
+        ],
+        "shape": "ABA",
+        "gold": "rake"
+      },
+      "prompt_tokens": 193,
+      "token_gap": 76,
+      "picked": "hoe",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "birds-abb-near",
+      "arm": "near",
+      "case": {
+        "id": "birds-abb",
+        "values": [
+          "swan",
+          "crow",
+          "crow"
+        ],
+        "shape": "ABB",
+        "gold": "crow"
+      },
+      "prompt_tokens": 193,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "birds-aba-middle",
+      "arm": "middle",
+      "case": {
+        "id": "birds-aba",
+        "values": [
+          "swan",
+          "crow",
+          "swan"
+        ],
+        "shape": "ABA",
+        "gold": "swan"
+      },
+      "prompt_tokens": 194,
+      "token_gap": 38,
+      "picked": "swan",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "plants-aab-middle",
+      "arm": "middle",
+      "case": {
+        "id": "plants-aab",
+        "values": [
+          "rose",
+          "rose",
+          "fern"
+        ],
+        "shape": "AAB",
+        "gold": "rose"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 38,
+      "picked": "rose",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "birds-abb-middle",
+      "arm": "middle",
+      "case": {
+        "id": "birds-abb",
+        "values": [
+          "swan",
+          "crow",
+          "crow"
+        ],
+        "shape": "ABB",
+        "gold": "crow"
+      },
+      "prompt_tokens": 193,
+      "token_gap": 38,
+      "picked": "crow",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "tools-aab-near",
+      "arm": "near",
+      "case": {
+        "id": "tools-aab",
+        "values": [
+          "rake",
+          "rake",
+          "hoe"
+        ],
+        "shape": "AAB",
+        "gold": "rake"
+      },
+      "prompt_tokens": 193,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "plants-aba-far",
+      "arm": "far",
+      "case": {
+        "id": "plants-aba",
+        "values": [
+          "rose",
+          "fern",
+          "rose"
+        ],
+        "shape": "ABA",
+        "gold": "rose"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 76,
+      "picked": "rose",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "food-aab-near",
+      "arm": "near",
+      "case": {
+        "id": "food-aab",
+        "values": [
+          "bread",
+          "bread",
+          "soup"
+        ],
+        "shape": "AAB",
+        "gold": "bread"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "food-abb-near",
+      "arm": "near",
+      "case": {
+        "id": "food-abb",
+        "values": [
+          "bread",
+          "soup",
+          "soup"
+        ],
+        "shape": "ABB",
+        "gold": "soup"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "plants-abb-near",
+      "arm": "near",
+      "case": {
+        "id": "plants-abb",
+        "values": [
+          "rose",
+          "fern",
+          "fern"
+        ],
+        "shape": "ABB",
+        "gold": "fern"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "food-abb-far",
+      "arm": "far",
+      "case": {
+        "id": "food-abb",
+        "values": [
+          "bread",
+          "soup",
+          "soup"
+        ],
+        "shape": "ABB",
+        "gold": "soup"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 76,
+      "picked": "bread",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "tools-aba-middle",
+      "arm": "middle",
+      "case": {
+        "id": "tools-aba",
+        "values": [
+          "rake",
+          "hoe",
+          "rake"
+        ],
+        "shape": "ABA",
+        "gold": "rake"
+      },
+      "prompt_tokens": 193,
+      "token_gap": 38,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "tools-aba-near",
+      "arm": "near",
+      "case": {
+        "id": "tools-aba",
+        "values": [
+          "rake",
+          "hoe",
+          "rake"
+        ],
+        "shape": "ABA",
+        "gold": "rake"
+      },
+      "prompt_tokens": 193,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "birds-aba-near",
+      "arm": "near",
+      "case": {
+        "id": "birds-aba",
+        "values": [
+          "swan",
+          "crow",
+          "swan"
+        ],
+        "shape": "ABA",
+        "gold": "swan"
+      },
+      "prompt_tokens": 194,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "plants-abb-far",
+      "arm": "far",
+      "case": {
+        "id": "plants-abb",
+        "values": [
+          "rose",
+          "fern",
+          "fern"
+        ],
+        "shape": "ABB",
+        "gold": "fern"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 76,
+      "picked": "rose",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "food-abb-middle",
+      "arm": "middle",
+      "case": {
+        "id": "food-abb",
+        "values": [
+          "bread",
+          "soup",
+          "soup"
+        ],
+        "shape": "ABB",
+        "gold": "soup"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 38,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "plants-aab-far",
+      "arm": "far",
+      "case": {
+        "id": "plants-aab",
+        "values": [
+          "rose",
+          "rose",
+          "fern"
+        ],
+        "shape": "AAB",
+        "gold": "rose"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 76,
+      "picked": "rose",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "food-aba-middle",
+      "arm": "middle",
+      "case": {
+        "id": "food-aba",
+        "values": [
+          "bread",
+          "soup",
+          "bread"
+        ],
+        "shape": "ABA",
+        "gold": "bread"
+      },
+      "prompt_tokens": 192,
+      "token_gap": 38,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "tools-abb-near",
+      "arm": "near",
+      "case": {
+        "id": "tools-abb",
+        "values": [
+          "rake",
+          "hoe",
+          "hoe"
+        ],
+        "shape": "ABB",
+        "gold": "hoe"
+      },
+      "prompt_tokens": 194,
+      "token_gap": 2,
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "birds-aab-far",
+      "arm": "far",
+      "case": {
+        "id": "birds-aab",
+        "values": [
+          "swan",
+          "swan",
+          "crow"
+        ],
+        "shape": "AAB",
+        "gold": "swan"
+      },
+      "prompt_tokens": 194,
+      "token_gap": 76,
+      "picked": "crow",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "birds-aba-far",
+      "arm": "far",
+      "case": {
+        "id": "birds-aba",
+        "values": [
+          "swan",
+          "crow",
+          "swan"
+        ],
+        "shape": "ABA",
+        "gold": "swan"
+      },
+      "prompt_tokens": 194,
+      "token_gap": 76,
+      "picked": "swan",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "birds-abb-far",
+      "arm": "far",
+      "case": {
+        "id": "birds-abb",
+        "values": [
+          "swan",
+          "crow",
+          "crow"
+        ],
+        "shape": "ABB",
+        "gold": "crow"
+      },
+      "prompt_tokens": 193,
+      "token_gap": 76,
+      "picked": "crow",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    }
+  ]
+}

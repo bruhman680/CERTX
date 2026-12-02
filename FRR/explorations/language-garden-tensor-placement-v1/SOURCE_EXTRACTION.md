@@ -1,0 +1,23 @@
+# What Euclidean tensor prices contribute to the garden
+
+Source read at OpenAI Math revision `3344da59991ed94f9ba711217b29c1d760badfa6`. PDF SHA-256 `7800f8d812fefb03a080baf10662fa905cb932aaa3da94c8897eb8477fc385e5`. The relevant sections are Theorem 1.1, Section 1.1, Proposition 5.2, and Theorem 5.3. [Pinned preprint](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf)
+
+## The mathematical result
+
+A binary wire is a two-index diagonal tensor supported on 00 and 11. The labels at the two sites agree in both terms. A shared q-valued label extends that construction to any finite set of sites with one diagonal term for each of q possible labels. Theorem 1.1 constructs compatible prices for tensors with indices placed in a real Hilbert space over any field. Each price on a finite set of positive diameter is a scaled logarithm of a spectral point. The spectral point adds on direct sums, multiplies on tensor products, and is monotone under local linear restrictions. Compatibility makes a placed tensor's price independent of adding unused sites.
+
+For a shared q-valued label, the price is the normalized mean width of the convex hull of the sites times log₂(q). The normalization gives a segment its length. On a line the width is max(site) minus min(site). In the plane, it is half the convex hull perimeter, with a segment counted twice. Place a shared bit at the vertices of a 3–4–5 triangle and the price is 6. Put three independent bits on the edges and their tensor product costs 12. The same sites can support different costs because the constraints tying the indices together differ.
+
+For a general tensor that already carries a common label at designated sites, Proposition 5.2 upper bounds the additional price of appending a copy by the increase in the shared-label price. In the compatible Euclidean setting a copy inside the existing hull has zero incremental price. The upper bound is zero and local discarding gives the reverse inequality. The corresponding upper bound for adding a third site to two existing copies is half the extra path length through the new site times log₂(q). For an isolated shared label this is exact. It is an upper bound when that label is embedded in a more general tensor.
+
+## Proof ideas that travel well
+
+- **Cuts explain the geometry.** Through any cut, a shared-label tensor has flattening rank q if both sides contain a site and rank one otherwise. As the cut moves along one direction, the interval of thresholds that splits the sites has length equal to their projection width. Integrating with the right normalization recovers the shared-label formula.
+- **The cut argument is an intuition for the diagonal.** An average of log ranks across cuts need not be a spectral point on all tensors. The paper's square example shows why a geometric mean of rank values fails direct-sum additivity. The construction and uniqueness have extra work to do.
+- **Convexity and a reverse operation pin down redundant copies.** Moving an extra leg through the hull bounds its price by convexity from the prices at existing vertices. Deleting the leg yields the opposite inequality. The proof obtains the full mean-width law using the copying inequality, Minkowski addition of segments and triangles, and density of triangle support functions. Proposition 5.2 removes the overhead of its copying construction by applying it to tensor powers and dividing by the power.
+
+## Implication for our experiments
+
+The transferable idea is to vary the placement of the same relationship separately from how much text contains it. The first experiment moves one identical worked example through three slots while preserving test start, filler order and prompt length. It checks whether an example helps the answer track the current row or steers it toward the example's pattern. The example and test share a task structure. They do not literally carry a common basis label of a tensor.
+
+Token distance is our observed input coordinate. It is not a validated metric of information cost in SmolLM2, and the paper does not imply a directional effect on model accuracy. A token of filler has an actual compute cost even if the corresponding geometric site would contribute zero mean-width increment. The next closer analogy, if justified empirically, is to compare a same-length redundant copy inserted between two fixed outer anchors with a copy outside their span. Such a test would still measure model behavior and would need controls for ordering and content.

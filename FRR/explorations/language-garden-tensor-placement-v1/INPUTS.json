@@ -1,0 +1,1025 @@
+{
+  "paper": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+  "dependency_sha256": {
+    "CONTRACT.json": "d526984fe11067fb4d106e0a25396a343216d07d428d9dc5bfa150493eefbb24",
+    "study.py": "6a3dd6fec22a492a54424792ac7810abafc272b04b083c172d89646c6f360f9d",
+    "generation.py": "0e5258823b7af83fb1e962ce1b04496aee2edbe1e05435018e19f9fa3b0132a2",
+    "runtime_reference.py": "ee4ab071c0e0a39a968c8c665d708093e56c548af5ff3d6232deaf7b1be03539",
+    "scorer.py": "1b4fdd62b9c1f52ed1daa56ef09466e55688825d3208261b0d081e19c4e5d12c"
+  },
+  "local_sha256": {
+    "placement.py": "4199f877d60ebd7e5862f5926bc4e6ddc937c3ff55b4d0c6fb9e39522266206f",
+    "PROTOCOL.md": "ab3e5813c883f7f2cee347c6eec426cf4b8e4a60e8a7690e80f8bf25bc0eec17"
+  },
+  "scorer_fixture_checks": 14,
+  "cases": [
+    {
+      "id": "birds-aab-near",
+      "arm": "near",
+      "case": {
+        "id": "birds-aab",
+        "values": [
+          "swan",
+          "swan",
+          "crow"
+        ],
+        "shape": "AAB",
+        "gold": "swan"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nTest row\nFirst: swan\nMiddle: swan\nLast: crow\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 194,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "tools-abb-far",
+      "arm": "far",
+      "case": {
+        "id": "tools-abb",
+        "values": [
+          "rake",
+          "hoe",
+          "hoe"
+        ],
+        "shape": "ABB",
+        "gold": "hoe"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rake\nMiddle: hoe\nLast: hoe\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 194,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "plants-aba-near",
+      "arm": "near",
+      "case": {
+        "id": "plants-aba",
+        "values": [
+          "rose",
+          "fern",
+          "rose"
+        ],
+        "shape": "ABA",
+        "gold": "rose"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nTest row\nFirst: rose\nMiddle: fern\nLast: rose\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "food-aab-middle",
+      "arm": "middle",
+      "case": {
+        "id": "food-aab",
+        "values": [
+          "bread",
+          "bread",
+          "soup"
+        ],
+        "shape": "AAB",
+        "gold": "bread"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: bread\nMiddle: bread\nLast: soup\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "food-aab-far",
+      "arm": "far",
+      "case": {
+        "id": "food-aab",
+        "values": [
+          "bread",
+          "bread",
+          "soup"
+        ],
+        "shape": "AAB",
+        "gold": "bread"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: bread\nMiddle: bread\nLast: soup\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "food-aba-far",
+      "arm": "far",
+      "case": {
+        "id": "food-aba",
+        "values": [
+          "bread",
+          "soup",
+          "bread"
+        ],
+        "shape": "ABA",
+        "gold": "bread"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: bread\nMiddle: soup\nLast: bread\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "food-aba-near",
+      "arm": "near",
+      "case": {
+        "id": "food-aba",
+        "values": [
+          "bread",
+          "soup",
+          "bread"
+        ],
+        "shape": "ABA",
+        "gold": "bread"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nTest row\nFirst: bread\nMiddle: soup\nLast: bread\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "tools-aab-middle",
+      "arm": "middle",
+      "case": {
+        "id": "tools-aab",
+        "values": [
+          "rake",
+          "rake",
+          "hoe"
+        ],
+        "shape": "AAB",
+        "gold": "rake"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rake\nMiddle: rake\nLast: hoe\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 193,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "plants-abb-middle",
+      "arm": "middle",
+      "case": {
+        "id": "plants-abb",
+        "values": [
+          "rose",
+          "fern",
+          "fern"
+        ],
+        "shape": "ABB",
+        "gold": "fern"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rose\nMiddle: fern\nLast: fern\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "birds-aab-middle",
+      "arm": "middle",
+      "case": {
+        "id": "birds-aab",
+        "values": [
+          "swan",
+          "swan",
+          "crow"
+        ],
+        "shape": "AAB",
+        "gold": "swan"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: swan\nMiddle: swan\nLast: crow\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 194,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "plants-aab-near",
+      "arm": "near",
+      "case": {
+        "id": "plants-aab",
+        "values": [
+          "rose",
+          "rose",
+          "fern"
+        ],
+        "shape": "AAB",
+        "gold": "rose"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nTest row\nFirst: rose\nMiddle: rose\nLast: fern\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "plants-aba-middle",
+      "arm": "middle",
+      "case": {
+        "id": "plants-aba",
+        "values": [
+          "rose",
+          "fern",
+          "rose"
+        ],
+        "shape": "ABA",
+        "gold": "rose"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rose\nMiddle: fern\nLast: rose\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "tools-aab-far",
+      "arm": "far",
+      "case": {
+        "id": "tools-aab",
+        "values": [
+          "rake",
+          "rake",
+          "hoe"
+        ],
+        "shape": "AAB",
+        "gold": "rake"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rake\nMiddle: rake\nLast: hoe\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 193,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "tools-abb-middle",
+      "arm": "middle",
+      "case": {
+        "id": "tools-abb",
+        "values": [
+          "rake",
+          "hoe",
+          "hoe"
+        ],
+        "shape": "ABB",
+        "gold": "hoe"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rake\nMiddle: hoe\nLast: hoe\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 194,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "tools-aba-far",
+      "arm": "far",
+      "case": {
+        "id": "tools-aba",
+        "values": [
+          "rake",
+          "hoe",
+          "rake"
+        ],
+        "shape": "ABA",
+        "gold": "rake"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rake\nMiddle: hoe\nLast: rake\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 193,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "birds-abb-near",
+      "arm": "near",
+      "case": {
+        "id": "birds-abb",
+        "values": [
+          "swan",
+          "crow",
+          "crow"
+        ],
+        "shape": "ABB",
+        "gold": "crow"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nTest row\nFirst: swan\nMiddle: crow\nLast: crow\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 193,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "birds-aba-middle",
+      "arm": "middle",
+      "case": {
+        "id": "birds-aba",
+        "values": [
+          "swan",
+          "crow",
+          "swan"
+        ],
+        "shape": "ABA",
+        "gold": "swan"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: swan\nMiddle: crow\nLast: swan\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 194,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "plants-aab-middle",
+      "arm": "middle",
+      "case": {
+        "id": "plants-aab",
+        "values": [
+          "rose",
+          "rose",
+          "fern"
+        ],
+        "shape": "AAB",
+        "gold": "rose"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rose\nMiddle: rose\nLast: fern\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "birds-abb-middle",
+      "arm": "middle",
+      "case": {
+        "id": "birds-abb",
+        "values": [
+          "swan",
+          "crow",
+          "crow"
+        ],
+        "shape": "ABB",
+        "gold": "crow"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: swan\nMiddle: crow\nLast: crow\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 193,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "tools-aab-near",
+      "arm": "near",
+      "case": {
+        "id": "tools-aab",
+        "values": [
+          "rake",
+          "rake",
+          "hoe"
+        ],
+        "shape": "AAB",
+        "gold": "rake"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nTest row\nFirst: rake\nMiddle: rake\nLast: hoe\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 193,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "plants-aba-far",
+      "arm": "far",
+      "case": {
+        "id": "plants-aba",
+        "values": [
+          "rose",
+          "fern",
+          "rose"
+        ],
+        "shape": "ABA",
+        "gold": "rose"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rose\nMiddle: fern\nLast: rose\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "food-aab-near",
+      "arm": "near",
+      "case": {
+        "id": "food-aab",
+        "values": [
+          "bread",
+          "bread",
+          "soup"
+        ],
+        "shape": "AAB",
+        "gold": "bread"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nTest row\nFirst: bread\nMiddle: bread\nLast: soup\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "food-abb-near",
+      "arm": "near",
+      "case": {
+        "id": "food-abb",
+        "values": [
+          "bread",
+          "soup",
+          "soup"
+        ],
+        "shape": "ABB",
+        "gold": "soup"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nTest row\nFirst: bread\nMiddle: soup\nLast: soup\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "plants-abb-near",
+      "arm": "near",
+      "case": {
+        "id": "plants-abb",
+        "values": [
+          "rose",
+          "fern",
+          "fern"
+        ],
+        "shape": "ABB",
+        "gold": "fern"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nTest row\nFirst: rose\nMiddle: fern\nLast: fern\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "food-abb-far",
+      "arm": "far",
+      "case": {
+        "id": "food-abb",
+        "values": [
+          "bread",
+          "soup",
+          "soup"
+        ],
+        "shape": "ABB",
+        "gold": "soup"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: bread\nMiddle: soup\nLast: soup\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "tools-aba-middle",
+      "arm": "middle",
+      "case": {
+        "id": "tools-aba",
+        "values": [
+          "rake",
+          "hoe",
+          "rake"
+        ],
+        "shape": "ABA",
+        "gold": "rake"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rake\nMiddle: hoe\nLast: rake\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 193,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "tools-aba-near",
+      "arm": "near",
+      "case": {
+        "id": "tools-aba",
+        "values": [
+          "rake",
+          "hoe",
+          "rake"
+        ],
+        "shape": "ABA",
+        "gold": "rake"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nTest row\nFirst: rake\nMiddle: hoe\nLast: rake\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 193,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "birds-aba-near",
+      "arm": "near",
+      "case": {
+        "id": "birds-aba",
+        "values": [
+          "swan",
+          "crow",
+          "swan"
+        ],
+        "shape": "ABA",
+        "gold": "swan"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nTest row\nFirst: swan\nMiddle: crow\nLast: swan\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 194,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "plants-abb-far",
+      "arm": "far",
+      "case": {
+        "id": "plants-abb",
+        "values": [
+          "rose",
+          "fern",
+          "fern"
+        ],
+        "shape": "ABB",
+        "gold": "fern"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rose\nMiddle: fern\nLast: fern\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "food-abb-middle",
+      "arm": "middle",
+      "case": {
+        "id": "food-abb",
+        "values": [
+          "bread",
+          "soup",
+          "soup"
+        ],
+        "shape": "ABB",
+        "gold": "soup"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: bread\nMiddle: soup\nLast: soup\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "plants-aab-far",
+      "arm": "far",
+      "case": {
+        "id": "plants-aab",
+        "values": [
+          "rose",
+          "rose",
+          "fern"
+        ],
+        "shape": "AAB",
+        "gold": "rose"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: rose\nMiddle: rose\nLast: fern\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "food-aba-middle",
+      "arm": "middle",
+      "case": {
+        "id": "food-aba",
+        "values": [
+          "bread",
+          "soup",
+          "bread"
+        ],
+        "shape": "ABA",
+        "gold": "bread"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nPractice example\nFirst: wool\nMiddle: wool\nLast: silk\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: wool.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: bread\nMiddle: soup\nLast: bread\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 192,
+      "target_start_token": 155,
+      "example_end_token": 116,
+      "token_gap": 38
+    },
+    {
+      "id": "tools-abb-near",
+      "arm": "near",
+      "case": {
+        "id": "tools-abb",
+        "values": [
+          "rake",
+          "hoe",
+          "hoe"
+        ],
+        "shape": "ABB",
+        "gold": "hoe"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nTest row\nFirst: rake\nMiddle: hoe\nLast: hoe\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 194,
+      "target_start_token": 155,
+      "example_end_token": 152,
+      "token_gap": 2
+    },
+    {
+      "id": "birds-aab-far",
+      "arm": "far",
+      "case": {
+        "id": "birds-aab",
+        "values": [
+          "swan",
+          "swan",
+          "crow"
+        ],
+        "shape": "AAB",
+        "gold": "swan"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: swan\nMiddle: swan\nLast: crow\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 194,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "birds-aba-far",
+      "arm": "far",
+      "case": {
+        "id": "birds-aba",
+        "values": [
+          "swan",
+          "crow",
+          "swan"
+        ],
+        "shape": "ABA",
+        "gold": "swan"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: swan\nMiddle: crow\nLast: swan\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 194,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    },
+    {
+      "id": "birds-abb-far",
+      "arm": "far",
+      "case": {
+        "id": "birds-abb",
+        "values": [
+          "swan",
+          "crow",
+          "crow"
+        ],
+        "shape": "ABB",
+        "gold": "crow"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nPractice example\nFirst: milk\nMiddle: cider\nLast: cider\n\nWhich word appears twice in this row? Reply with the word only.\nAnswer: cider.\n\nArchive note: The room has a tall window and a low ceiling. A narrow path leads from the entrance to a broad open area. The area is dry and well lit.\n\nArchive note: A small sign hangs above the door. The building opens in the morning and closes in the evening. Questions about opening hours go to the front desk.\n\nTest row\nFirst: swan\nMiddle: crow\nLast: crow\n\nWhich word appears twice in this row? Reply with the word only."
+        }
+      ],
+      "prompt_tokens": 193,
+      "target_start_token": 155,
+      "example_end_token": 78,
+      "token_gap": 76
+    }
+  ]
+}
