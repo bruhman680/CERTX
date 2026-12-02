@@ -1,0 +1,990 @@
+{
+  "review": "Post-run sensitivity check strips Markdown bold wrappers and accepts direct subject sentences such as The word 'flute' appears twice. Incidental mentions remain excluded. The original scores remain primary.",
+  "arms": {
+    "acknowledge": {
+      "correct": 2,
+      "review_correct": 2,
+      "total": 6,
+      "first_copy": 4,
+      "middle_copy": 4,
+      "last_copy": 4
+    },
+    "feedback": {
+      "correct": 4,
+      "review_correct": 4,
+      "total": 6,
+      "first_copy": 4,
+      "middle_copy": 4,
+      "last_copy": 4
+    },
+    "fresh": {
+      "correct": 2,
+      "review_correct": 4,
+      "total": 6,
+      "first_copy": 4,
+      "middle_copy": 4,
+      "last_copy": 4
+    },
+    "practice-acknowledge": {
+      "correct": 1,
+      "review_correct": 1,
+      "total": 2,
+      "first_copy": 1,
+      "middle_copy": 1,
+      "last_copy": 2
+    },
+    "practice-feedback": {
+      "correct": 1,
+      "review_correct": 1,
+      "total": 2,
+      "first_copy": 1,
+      "middle_copy": 1,
+      "last_copy": 2
+    },
+    "practice-shared": {
+      "correct": 0,
+      "review_correct": 0,
+      "total": 1,
+      "first_copy": 1,
+      "middle_copy": 1,
+      "last_copy": 0
+    },
+    "symbol-symbol": {
+      "correct": 1,
+      "review_correct": 3,
+      "total": 6,
+      "first_copy": 4,
+      "middle_copy": 4,
+      "last_copy": 4
+    },
+    "symbol-word": {
+      "correct": 1,
+      "review_correct": 3,
+      "total": 6,
+      "first_copy": 4,
+      "middle_copy": 4,
+      "last_copy": 4
+    },
+    "word-symbol": {
+      "correct": 2,
+      "review_correct": 3,
+      "total": 6,
+      "first_copy": 4,
+      "middle_copy": 4,
+      "last_copy": 4
+    },
+    "word-word": {
+      "correct": 4,
+      "review_correct": 4,
+      "total": 6,
+      "first_copy": 4,
+      "middle_copy": 4,
+      "last_copy": 4
+    }
+  },
+  "direct_answer_review_changes": [
+    "wording-symbol-symbol-nature-abb",
+    "wording-symbol-word-nature-aba",
+    "wording-symbol-word-nature-abb",
+    "wording-word-symbol-nature-aab",
+    "wording-symbol-symbol-nature-aba",
+    "transfer-fresh-music-aab",
+    "transfer-fresh-music-aba",
+    "transfer-fresh-music-abb"
+  ],
+  "by_case": [
+    {
+      "arm": "word-symbol",
+      "case": {
+        "id": "nature-aba",
+        "values": [
+          "moss",
+          "bark",
+          "moss"
+        ],
+        "shape": "ABA",
+        "gold": "moss"
+      },
+      "picked": "moss",
+      "correct": true,
+      "review_picked": "moss",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-symbol",
+      "case": {
+        "id": "desk-abb",
+        "values": [
+          "lamp",
+          "book",
+          "book"
+        ],
+        "shape": "ABB",
+        "gold": "book"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": null,
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "nature-aab",
+        "values": [
+          "moss",
+          "moss",
+          "bark"
+        ],
+        "shape": "AAB",
+        "gold": "moss"
+      },
+      "picked": "moss",
+      "correct": true,
+      "review_picked": "moss",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-word",
+      "case": {
+        "id": "desk-abb",
+        "values": [
+          "lamp",
+          "book",
+          "book"
+        ],
+        "shape": "ABB",
+        "gold": "book"
+      },
+      "picked": "book",
+      "correct": true,
+      "review_picked": "book",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-word",
+      "case": {
+        "id": "nature-aab",
+        "values": [
+          "moss",
+          "moss",
+          "bark"
+        ],
+        "shape": "AAB",
+        "gold": "moss"
+      },
+      "picked": "moss",
+      "correct": true,
+      "review_picked": "moss",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-word",
+      "case": {
+        "id": "desk-aba",
+        "values": [
+          "lamp",
+          "book",
+          "lamp"
+        ],
+        "shape": "ABA",
+        "gold": "lamp"
+      },
+      "picked": "book",
+      "correct": false,
+      "review_picked": "book",
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "nature-abb",
+        "values": [
+          "moss",
+          "bark",
+          "bark"
+        ],
+        "shape": "ABB",
+        "gold": "bark"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": "bark",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-word",
+      "case": {
+        "id": "nature-aba",
+        "values": [
+          "moss",
+          "bark",
+          "moss"
+        ],
+        "shape": "ABA",
+        "gold": "moss"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": "moss",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-word",
+      "case": {
+        "id": "desk-aab",
+        "values": [
+          "lamp",
+          "lamp",
+          "book"
+        ],
+        "shape": "AAB",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": null,
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "desk-aba",
+        "values": [
+          "lamp",
+          "book",
+          "lamp"
+        ],
+        "shape": "ABA",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": null,
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-word",
+      "case": {
+        "id": "desk-abb",
+        "values": [
+          "lamp",
+          "book",
+          "book"
+        ],
+        "shape": "ABB",
+        "gold": "book"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": null,
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-word",
+      "case": {
+        "id": "nature-abb",
+        "values": [
+          "moss",
+          "bark",
+          "bark"
+        ],
+        "shape": "ABB",
+        "gold": "bark"
+      },
+      "picked": "bark",
+      "correct": true,
+      "review_picked": "bark",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-word",
+      "case": {
+        "id": "nature-aab",
+        "values": [
+          "moss",
+          "moss",
+          "bark"
+        ],
+        "shape": "AAB",
+        "gold": "moss"
+      },
+      "picked": "moss",
+      "correct": true,
+      "review_picked": "moss",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-word",
+      "case": {
+        "id": "nature-abb",
+        "values": [
+          "moss",
+          "bark",
+          "bark"
+        ],
+        "shape": "ABB",
+        "gold": "bark"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": "bark",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-symbol",
+      "case": {
+        "id": "nature-abb",
+        "values": [
+          "moss",
+          "bark",
+          "bark"
+        ],
+        "shape": "ABB",
+        "gold": "bark"
+      },
+      "picked": "bark",
+      "correct": true,
+      "review_picked": "bark",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-word",
+      "case": {
+        "id": "desk-aba",
+        "values": [
+          "lamp",
+          "book",
+          "lamp"
+        ],
+        "shape": "ABA",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": null,
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-symbol",
+      "case": {
+        "id": "desk-aba",
+        "values": [
+          "lamp",
+          "book",
+          "lamp"
+        ],
+        "shape": "ABA",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": null,
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "desk-aab",
+        "values": [
+          "lamp",
+          "lamp",
+          "book"
+        ],
+        "shape": "AAB",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": null,
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-symbol",
+      "case": {
+        "id": "nature-aab",
+        "values": [
+          "moss",
+          "moss",
+          "bark"
+        ],
+        "shape": "AAB",
+        "gold": "moss"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": "moss",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-symbol",
+      "case": {
+        "id": "desk-aab",
+        "values": [
+          "lamp",
+          "lamp",
+          "book"
+        ],
+        "shape": "AAB",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": null,
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-word",
+      "case": {
+        "id": "nature-aba",
+        "values": [
+          "moss",
+          "bark",
+          "moss"
+        ],
+        "shape": "ABA",
+        "gold": "moss"
+      },
+      "picked": "moss",
+      "correct": true,
+      "review_picked": "moss",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "nature-aba",
+        "values": [
+          "moss",
+          "bark",
+          "moss"
+        ],
+        "shape": "ABA",
+        "gold": "moss"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": "moss",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "word-word",
+      "case": {
+        "id": "desk-aab",
+        "values": [
+          "lamp",
+          "lamp",
+          "book"
+        ],
+        "shape": "AAB",
+        "gold": "lamp"
+      },
+      "picked": "book",
+      "correct": false,
+      "review_picked": "book",
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "desk-abb",
+        "values": [
+          "lamp",
+          "book",
+          "book"
+        ],
+        "shape": "ABB",
+        "gold": "book"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": null,
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "practice-shared",
+      "case": {
+        "id": "kitchen-aab",
+        "values": [
+          "spoon",
+          "spoon",
+          "bowl"
+        ],
+        "shape": "AAB",
+        "gold": "spoon"
+      },
+      "picked": "bowl",
+      "correct": false,
+      "review_picked": "bowl",
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "practice-feedback",
+      "case": {
+        "id": "clothes-abb",
+        "values": [
+          "sock",
+          "coat",
+          "coat"
+        ],
+        "shape": "ABB",
+        "gold": "coat"
+      },
+      "picked": "coat",
+      "correct": true,
+      "review_picked": "coat",
+      "review_correct": true,
+      "input_tokens": 138,
+      "stop": "eos"
+    },
+    {
+      "arm": "practice-feedback",
+      "case": {
+        "id": "fruit-aba",
+        "values": [
+          "plum",
+          "peach",
+          "plum"
+        ],
+        "shape": "ABA",
+        "gold": "plum"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": null,
+      "review_correct": false,
+      "input_tokens": 198,
+      "stop": "eos"
+    },
+    {
+      "arm": "practice-acknowledge",
+      "case": {
+        "id": "clothes-abb",
+        "values": [
+          "sock",
+          "coat",
+          "coat"
+        ],
+        "shape": "ABB",
+        "gold": "coat"
+      },
+      "picked": "coat",
+      "correct": true,
+      "review_picked": "coat",
+      "review_correct": true,
+      "input_tokens": 137,
+      "stop": "eos"
+    },
+    {
+      "arm": "practice-acknowledge",
+      "case": {
+        "id": "fruit-aba",
+        "values": [
+          "plum",
+          "peach",
+          "plum"
+        ],
+        "shape": "ABA",
+        "gold": "plum"
+      },
+      "picked": "peach",
+      "correct": false,
+      "review_picked": "peach",
+      "review_correct": false,
+      "input_tokens": 196,
+      "stop": "eos"
+    },
+    {
+      "arm": "fresh",
+      "case": {
+        "id": "weather-aab",
+        "values": [
+          "snow",
+          "snow",
+          "hail"
+        ],
+        "shape": "AAB",
+        "gold": "snow"
+      },
+      "picked": "snow",
+      "correct": true,
+      "review_picked": "snow",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "fresh",
+      "case": {
+        "id": "music-aab",
+        "values": [
+          "drum",
+          "drum",
+          "flute"
+        ],
+        "shape": "AAB",
+        "gold": "drum"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": "flute",
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "feedback",
+      "case": {
+        "id": "music-abb",
+        "values": [
+          "drum",
+          "flute",
+          "flute"
+        ],
+        "shape": "ABB",
+        "gold": "flute"
+      },
+      "picked": "flute",
+      "correct": true,
+      "review_picked": "flute",
+      "review_correct": true,
+      "input_tokens": 260,
+      "stop": "eos"
+    },
+    {
+      "arm": "fresh",
+      "case": {
+        "id": "weather-aba",
+        "values": [
+          "snow",
+          "hail",
+          "snow"
+        ],
+        "shape": "ABA",
+        "gold": "snow"
+      },
+      "picked": "snow",
+      "correct": true,
+      "review_picked": "snow",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "acknowledge",
+      "case": {
+        "id": "music-aba",
+        "values": [
+          "drum",
+          "flute",
+          "drum"
+        ],
+        "shape": "ABA",
+        "gold": "drum"
+      },
+      "picked": "flute",
+      "correct": false,
+      "review_picked": "flute",
+      "review_correct": false,
+      "input_tokens": 256,
+      "stop": "eos"
+    },
+    {
+      "arm": "acknowledge",
+      "case": {
+        "id": "weather-aab",
+        "values": [
+          "snow",
+          "snow",
+          "hail"
+        ],
+        "shape": "AAB",
+        "gold": "snow"
+      },
+      "picked": "hail",
+      "correct": false,
+      "review_picked": "hail",
+      "review_correct": false,
+      "input_tokens": 256,
+      "stop": "eos"
+    },
+    {
+      "arm": "acknowledge",
+      "case": {
+        "id": "music-aab",
+        "values": [
+          "drum",
+          "drum",
+          "flute"
+        ],
+        "shape": "AAB",
+        "gold": "drum"
+      },
+      "picked": "flute",
+      "correct": false,
+      "review_picked": "flute",
+      "review_correct": false,
+      "input_tokens": 256,
+      "stop": "eos"
+    },
+    {
+      "arm": "acknowledge",
+      "case": {
+        "id": "music-abb",
+        "values": [
+          "drum",
+          "flute",
+          "flute"
+        ],
+        "shape": "ABB",
+        "gold": "flute"
+      },
+      "picked": "flute",
+      "correct": true,
+      "review_picked": "flute",
+      "review_correct": true,
+      "input_tokens": 256,
+      "stop": "eos"
+    },
+    {
+      "arm": "feedback",
+      "case": {
+        "id": "weather-aab",
+        "values": [
+          "snow",
+          "snow",
+          "hail"
+        ],
+        "shape": "AAB",
+        "gold": "snow"
+      },
+      "picked": "snow",
+      "correct": true,
+      "review_picked": "snow",
+      "review_correct": true,
+      "input_tokens": 260,
+      "stop": "eos"
+    },
+    {
+      "arm": "acknowledge",
+      "case": {
+        "id": "weather-aba",
+        "values": [
+          "snow",
+          "hail",
+          "snow"
+        ],
+        "shape": "ABA",
+        "gold": "snow"
+      },
+      "picked": "hail",
+      "correct": false,
+      "review_picked": "hail",
+      "review_correct": false,
+      "input_tokens": 256,
+      "stop": "eos"
+    },
+    {
+      "arm": "feedback",
+      "case": {
+        "id": "weather-abb",
+        "values": [
+          "snow",
+          "hail",
+          "hail"
+        ],
+        "shape": "ABB",
+        "gold": "hail"
+      },
+      "picked": "hail",
+      "correct": true,
+      "review_picked": "hail",
+      "review_correct": true,
+      "input_tokens": 260,
+      "stop": "eos"
+    },
+    {
+      "arm": "acknowledge",
+      "case": {
+        "id": "weather-abb",
+        "values": [
+          "snow",
+          "hail",
+          "hail"
+        ],
+        "shape": "ABB",
+        "gold": "hail"
+      },
+      "picked": "hail",
+      "correct": true,
+      "review_picked": "hail",
+      "review_correct": true,
+      "input_tokens": 256,
+      "stop": "eos"
+    },
+    {
+      "arm": "feedback",
+      "case": {
+        "id": "music-aab",
+        "values": [
+          "drum",
+          "drum",
+          "flute"
+        ],
+        "shape": "AAB",
+        "gold": "drum"
+      },
+      "picked": "flute",
+      "correct": false,
+      "review_picked": "flute",
+      "review_correct": false,
+      "input_tokens": 260,
+      "stop": "eos"
+    },
+    {
+      "arm": "fresh",
+      "case": {
+        "id": "music-aba",
+        "values": [
+          "drum",
+          "flute",
+          "drum"
+        ],
+        "shape": "ABA",
+        "gold": "drum"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": "drum",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "fresh",
+      "case": {
+        "id": "weather-abb",
+        "values": [
+          "snow",
+          "hail",
+          "hail"
+        ],
+        "shape": "ABB",
+        "gold": "hail"
+      },
+      "picked": "snow",
+      "correct": false,
+      "review_picked": "snow",
+      "review_correct": false,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "fresh",
+      "case": {
+        "id": "music-abb",
+        "values": [
+          "drum",
+          "flute",
+          "flute"
+        ],
+        "shape": "ABB",
+        "gold": "flute"
+      },
+      "picked": null,
+      "correct": false,
+      "review_picked": "flute",
+      "review_correct": true,
+      "input_tokens": 77,
+      "stop": "eos"
+    },
+    {
+      "arm": "feedback",
+      "case": {
+        "id": "weather-aba",
+        "values": [
+          "snow",
+          "hail",
+          "snow"
+        ],
+        "shape": "ABA",
+        "gold": "snow"
+      },
+      "picked": "snow",
+      "correct": true,
+      "review_picked": "snow",
+      "review_correct": true,
+      "input_tokens": 260,
+      "stop": "eos"
+    },
+    {
+      "arm": "feedback",
+      "case": {
+        "id": "music-aba",
+        "values": [
+          "drum",
+          "flute",
+          "drum"
+        ],
+        "shape": "ABA",
+        "gold": "drum"
+      },
+      "picked": "flute",
+      "correct": false,
+      "review_picked": "flute",
+      "review_correct": false,
+      "input_tokens": 260,
+      "stop": "eos"
+    }
+  ]
+}

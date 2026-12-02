@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-23 America/Chicago",
+  "date": "2026-12-01 America/Chicago",
   "user_clarification": "Pretrained model + FRR world",
   "primary_goal": "Plan a persistent language/symbol exploration space alongside the preserved pretrained-model computational garden",
-  "status": "word-versus-symbol replay complete; frozen score gain was sensitive to incidental mention of row labels",
-  "handoff": "explorations/language-garden-word-wording-v1/REPORT.md",
+  "status": "wording and detached in-context feedback probes complete; feedback tied fresh after direct-answer review",
+  "handoff": "explorations/language-garden-practice-feedback-v1/REPORT.md",
   "design_note": "evaluation/chosen-persistence-prototype-v1/REPORT.md",
-  "next_direction": "cross question noun and response instruction with a frozen direct-answer scorer",
+  "next_direction": "replicate feedback on fresh lexical families with an answer-format-complete scorer and length-matched control",
   "parked": [
     "old retrieval benchmarks",
     "receipt-label studies",
@@ -20,7 +20,7 @@
   "candidate_turn": 38,
   "activation_scope": "research guidance, source inspection and design only; no resident-model or old-world change",
   "candidate_started": true,
-  "latest_report": "explorations/language-garden-word-wording-v1/REPORT.md",
+  "latest_report": "explorations/language-garden-practice-feedback-v1/REPORT.md",
   "wind_down_note": "evaluation/chosen-persistence-continuation-v2/WIND_DOWN.md",
   "alternate_candidates": [
     {
@@ -293,6 +293,23 @@
       "word": 2
     },
     "training_steps": 0,
+    "paused": true
+  },
+  "language_garden_practice_feedback": {
+    "path": "explorations/language-garden-practice-feedback-v1",
+    "fresh_generations": 47,
+    "training_steps": 0,
+    "feedback_transfer_frozen": {
+      "fresh": 2,
+      "acknowledge": 2,
+      "feedback": 4
+    },
+    "feedback_transfer_reviewed": {
+      "fresh": 4,
+      "acknowledge": 2,
+      "feedback": 4
+    },
+    "transfer_rows_per_arm": 6,
     "paused": true
   }
 }

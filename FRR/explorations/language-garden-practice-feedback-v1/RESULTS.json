@@ -1,0 +1,1036 @@
+{
+  "arms": {
+    "acknowledge": {
+      "calls": 6,
+      "correct": 2,
+      "exact": 0,
+      "answered": 6,
+      "stops": {
+        "eos": 6
+      }
+    },
+    "feedback": {
+      "calls": 6,
+      "correct": 4,
+      "exact": 0,
+      "answered": 6,
+      "stops": {
+        "eos": 6
+      }
+    },
+    "fresh": {
+      "calls": 6,
+      "correct": 2,
+      "exact": 2,
+      "answered": 3,
+      "stops": {
+        "eos": 6
+      }
+    },
+    "practice-acknowledge": {
+      "calls": 2,
+      "correct": 1,
+      "exact": 0,
+      "answered": 2,
+      "stops": {
+        "eos": 2
+      }
+    },
+    "practice-feedback": {
+      "calls": 2,
+      "correct": 1,
+      "exact": 0,
+      "answered": 1,
+      "stops": {
+        "eos": 2
+      }
+    },
+    "practice-shared": {
+      "calls": 1,
+      "correct": 0,
+      "exact": 0,
+      "answered": 1,
+      "stops": {
+        "eos": 1
+      }
+    },
+    "symbol-symbol": {
+      "calls": 6,
+      "correct": 1,
+      "exact": 0,
+      "answered": 1,
+      "stops": {
+        "eos": 6
+      }
+    },
+    "symbol-word": {
+      "calls": 6,
+      "correct": 1,
+      "exact": 0,
+      "answered": 1,
+      "stops": {
+        "eos": 6
+      }
+    },
+    "word-symbol": {
+      "calls": 6,
+      "correct": 2,
+      "exact": 0,
+      "answered": 2,
+      "stops": {
+        "eos": 6
+      }
+    },
+    "word-word": {
+      "calls": 6,
+      "correct": 4,
+      "exact": 0,
+      "answered": 6,
+      "stops": {
+        "eos": 6
+      }
+    }
+  },
+  "rows": [
+    {
+      "name": "wording-word-symbol-nature-aba",
+      "arm": "word-symbol",
+      "case": {
+        "id": "nature-aba",
+        "values": [
+          "moss",
+          "bark",
+          "moss"
+        ],
+        "shape": "ABA",
+        "gold": "moss"
+      },
+      "picked": "moss",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word that appears twice in this row is moss."
+    },
+    {
+      "name": "wording-word-symbol-desk-abb",
+      "arm": "word-symbol",
+      "case": {
+        "id": "desk-abb",
+        "values": [
+          "lamp",
+          "book",
+          "book"
+        ],
+        "shape": "ABB",
+        "gold": "book"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol for \"book\" appears twice in this row."
+    },
+    {
+      "name": "wording-symbol-symbol-nature-aab",
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "nature-aab",
+        "values": [
+          "moss",
+          "moss",
+          "bark"
+        ],
+        "shape": "AAB",
+        "gold": "moss"
+      },
+      "picked": "moss",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is moss."
+    },
+    {
+      "name": "wording-word-word-desk-abb",
+      "arm": "word-word",
+      "case": {
+        "id": "desk-abb",
+        "values": [
+          "lamp",
+          "book",
+          "book"
+        ],
+        "shape": "ABB",
+        "gold": "book"
+      },
+      "picked": "book",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word that appears twice in this row is \"book.\""
+    },
+    {
+      "name": "wording-word-word-nature-aab",
+      "arm": "word-word",
+      "case": {
+        "id": "nature-aab",
+        "values": [
+          "moss",
+          "moss",
+          "bark"
+        ],
+        "shape": "AAB",
+        "gold": "moss"
+      },
+      "picked": "moss",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word that appears twice in this row is \"moss.\""
+    },
+    {
+      "name": "wording-word-word-desk-aba",
+      "arm": "word-word",
+      "case": {
+        "id": "desk-aba",
+        "values": [
+          "lamp",
+          "book",
+          "lamp"
+        ],
+        "shape": "ABA",
+        "gold": "lamp"
+      },
+      "picked": "book",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word that appears twice in this row is \"book.\""
+    },
+    {
+      "name": "wording-symbol-symbol-nature-abb",
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "nature-abb",
+        "values": [
+          "moss",
+          "bark",
+          "bark"
+        ],
+        "shape": "ABB",
+        "gold": "bark"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is the **bark**."
+    },
+    {
+      "name": "wording-symbol-word-nature-aba",
+      "arm": "symbol-word",
+      "case": {
+        "id": "nature-aba",
+        "values": [
+          "moss",
+          "bark",
+          "moss"
+        ],
+        "shape": "ABA",
+        "gold": "moss"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is the **moss**."
+    },
+    {
+      "name": "wording-symbol-word-desk-aab",
+      "arm": "symbol-word",
+      "case": {
+        "id": "desk-aab",
+        "values": [
+          "lamp",
+          "lamp",
+          "book"
+        ],
+        "shape": "AAB",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is the cross."
+    },
+    {
+      "name": "wording-symbol-symbol-desk-aba",
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "desk-aba",
+        "values": [
+          "lamp",
+          "book",
+          "lamp"
+        ],
+        "shape": "ABA",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is the cross."
+    },
+    {
+      "name": "wording-symbol-word-desk-abb",
+      "arm": "symbol-word",
+      "case": {
+        "id": "desk-abb",
+        "values": [
+          "lamp",
+          "book",
+          "book"
+        ],
+        "shape": "ABB",
+        "gold": "book"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is the cross."
+    },
+    {
+      "name": "wording-word-word-nature-abb",
+      "arm": "word-word",
+      "case": {
+        "id": "nature-abb",
+        "values": [
+          "moss",
+          "bark",
+          "bark"
+        ],
+        "shape": "ABB",
+        "gold": "bark"
+      },
+      "picked": "bark",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word that appears twice in this row is \"bark.\""
+    },
+    {
+      "name": "wording-symbol-word-nature-aab",
+      "arm": "symbol-word",
+      "case": {
+        "id": "nature-aab",
+        "values": [
+          "moss",
+          "moss",
+          "bark"
+        ],
+        "shape": "AAB",
+        "gold": "moss"
+      },
+      "picked": "moss",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is moss."
+    },
+    {
+      "name": "wording-symbol-word-nature-abb",
+      "arm": "symbol-word",
+      "case": {
+        "id": "nature-abb",
+        "values": [
+          "moss",
+          "bark",
+          "bark"
+        ],
+        "shape": "ABB",
+        "gold": "bark"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is the **bark**."
+    },
+    {
+      "name": "wording-word-symbol-nature-abb",
+      "arm": "word-symbol",
+      "case": {
+        "id": "nature-abb",
+        "values": [
+          "moss",
+          "bark",
+          "bark"
+        ],
+        "shape": "ABB",
+        "gold": "bark"
+      },
+      "picked": "bark",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word that appears twice in this row is \"bark.\""
+    },
+    {
+      "name": "wording-symbol-word-desk-aba",
+      "arm": "symbol-word",
+      "case": {
+        "id": "desk-aba",
+        "values": [
+          "lamp",
+          "book",
+          "lamp"
+        ],
+        "shape": "ABA",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is the cross."
+    },
+    {
+      "name": "wording-word-symbol-desk-aba",
+      "arm": "word-symbol",
+      "case": {
+        "id": "desk-aba",
+        "values": [
+          "lamp",
+          "book",
+          "lamp"
+        ],
+        "shape": "ABA",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol for \"book\" appears twice in this row."
+    },
+    {
+      "name": "wording-symbol-symbol-desk-aab",
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "desk-aab",
+        "values": [
+          "lamp",
+          "lamp",
+          "book"
+        ],
+        "shape": "AAB",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is the cross."
+    },
+    {
+      "name": "wording-word-symbol-nature-aab",
+      "arm": "word-symbol",
+      "case": {
+        "id": "nature-aab",
+        "values": [
+          "moss",
+          "moss",
+          "bark"
+        ],
+        "shape": "AAB",
+        "gold": "moss"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word \"moss\" appears twice in this row.\n\nThe symbol for \"moss\" is \"M\"."
+    },
+    {
+      "name": "wording-word-symbol-desk-aab",
+      "arm": "word-symbol",
+      "case": {
+        "id": "desk-aab",
+        "values": [
+          "lamp",
+          "lamp",
+          "book"
+        ],
+        "shape": "AAB",
+        "gold": "lamp"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol for \"book\" appears twice in this row."
+    },
+    {
+      "name": "wording-word-word-nature-aba",
+      "arm": "word-word",
+      "case": {
+        "id": "nature-aba",
+        "values": [
+          "moss",
+          "bark",
+          "moss"
+        ],
+        "shape": "ABA",
+        "gold": "moss"
+      },
+      "picked": "moss",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word that appears twice in this row is moss."
+    },
+    {
+      "name": "wording-symbol-symbol-nature-aba",
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "nature-aba",
+        "values": [
+          "moss",
+          "bark",
+          "moss"
+        ],
+        "shape": "ABA",
+        "gold": "moss"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is the **moss**."
+    },
+    {
+      "name": "wording-word-word-desk-aab",
+      "arm": "word-word",
+      "case": {
+        "id": "desk-aab",
+        "values": [
+          "lamp",
+          "lamp",
+          "book"
+        ],
+        "shape": "AAB",
+        "gold": "lamp"
+      },
+      "picked": "book",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word that appears twice in this row is \"book.\""
+    },
+    {
+      "name": "wording-symbol-symbol-desk-abb",
+      "arm": "symbol-symbol",
+      "case": {
+        "id": "desk-abb",
+        "values": [
+          "lamp",
+          "book",
+          "book"
+        ],
+        "shape": "ABB",
+        "gold": "book"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The symbol that appears twice in this row is the cross."
+    },
+    {
+      "name": "practice-shared",
+      "arm": "practice-shared",
+      "case": {
+        "id": "kitchen-aab",
+        "values": [
+          "spoon",
+          "spoon",
+          "bowl"
+        ],
+        "shape": "AAB",
+        "gold": "spoon"
+      },
+      "picked": "bowl",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word that appears twice in this row is \"bowl.\""
+    },
+    {
+      "name": "practice-feedback-clothes-abb",
+      "arm": "practice-feedback",
+      "case": {
+        "id": "clothes-abb",
+        "values": [
+          "sock",
+          "coat",
+          "coat"
+        ],
+        "shape": "ABB",
+        "gold": "coat"
+      },
+      "picked": "coat",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 138,
+      "text": "The word that appears twice in this row is \"coat.\""
+    },
+    {
+      "name": "practice-feedback-fruit-aba",
+      "arm": "practice-feedback",
+      "case": {
+        "id": "fruit-aba",
+        "values": [
+          "plum",
+          "peach",
+          "plum"
+        ],
+        "shape": "ABA",
+        "gold": "plum"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 198,
+      "text": "The word that appears twice in this row is \"papaya.\""
+    },
+    {
+      "name": "practice-acknowledge-clothes-abb",
+      "arm": "practice-acknowledge",
+      "case": {
+        "id": "clothes-abb",
+        "values": [
+          "sock",
+          "coat",
+          "coat"
+        ],
+        "shape": "ABB",
+        "gold": "coat"
+      },
+      "picked": "coat",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 137,
+      "text": "The word that appears twice in this row is \"coat.\""
+    },
+    {
+      "name": "practice-acknowledge-fruit-aba",
+      "arm": "practice-acknowledge",
+      "case": {
+        "id": "fruit-aba",
+        "values": [
+          "plum",
+          "peach",
+          "plum"
+        ],
+        "shape": "ABA",
+        "gold": "plum"
+      },
+      "picked": "peach",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 196,
+      "text": "The word that appears twice in this row is \"peach.\""
+    },
+    {
+      "name": "transfer-fresh-weather-aab",
+      "arm": "fresh",
+      "case": {
+        "id": "weather-aab",
+        "values": [
+          "snow",
+          "snow",
+          "hail"
+        ],
+        "shape": "AAB",
+        "gold": "snow"
+      },
+      "picked": "snow",
+      "correct": true,
+      "exact_correct": true,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "Snow"
+    },
+    {
+      "name": "transfer-fresh-music-aab",
+      "arm": "fresh",
+      "case": {
+        "id": "music-aab",
+        "values": [
+          "drum",
+          "drum",
+          "flute"
+        ],
+        "shape": "AAB",
+        "gold": "drum"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word \"flute\" appears twice in this row."
+    },
+    {
+      "name": "transfer-feedback-music-abb",
+      "arm": "feedback",
+      "case": {
+        "id": "music-abb",
+        "values": [
+          "drum",
+          "flute",
+          "flute"
+        ],
+        "shape": "ABB",
+        "gold": "flute"
+      },
+      "picked": "flute",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 260,
+      "text": "The word that appears twice in this row is \"flute.\""
+    },
+    {
+      "name": "transfer-fresh-weather-aba",
+      "arm": "fresh",
+      "case": {
+        "id": "weather-aba",
+        "values": [
+          "snow",
+          "hail",
+          "snow"
+        ],
+        "shape": "ABA",
+        "gold": "snow"
+      },
+      "picked": "snow",
+      "correct": true,
+      "exact_correct": true,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "Snow"
+    },
+    {
+      "name": "transfer-acknowledge-music-aba",
+      "arm": "acknowledge",
+      "case": {
+        "id": "music-aba",
+        "values": [
+          "drum",
+          "flute",
+          "drum"
+        ],
+        "shape": "ABA",
+        "gold": "drum"
+      },
+      "picked": "flute",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 256,
+      "text": "The word that appears twice in this row is \"flute.\""
+    },
+    {
+      "name": "transfer-acknowledge-weather-aab",
+      "arm": "acknowledge",
+      "case": {
+        "id": "weather-aab",
+        "values": [
+          "snow",
+          "snow",
+          "hail"
+        ],
+        "shape": "AAB",
+        "gold": "snow"
+      },
+      "picked": "hail",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 256,
+      "text": "The word that appears twice in this row is \"hail.\""
+    },
+    {
+      "name": "transfer-acknowledge-music-aab",
+      "arm": "acknowledge",
+      "case": {
+        "id": "music-aab",
+        "values": [
+          "drum",
+          "drum",
+          "flute"
+        ],
+        "shape": "AAB",
+        "gold": "drum"
+      },
+      "picked": "flute",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 256,
+      "text": "The word that appears twice in this row is \"flute.\""
+    },
+    {
+      "name": "transfer-acknowledge-music-abb",
+      "arm": "acknowledge",
+      "case": {
+        "id": "music-abb",
+        "values": [
+          "drum",
+          "flute",
+          "flute"
+        ],
+        "shape": "ABB",
+        "gold": "flute"
+      },
+      "picked": "flute",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 256,
+      "text": "The word that appears twice in this row is \"flute.\""
+    },
+    {
+      "name": "transfer-feedback-weather-aab",
+      "arm": "feedback",
+      "case": {
+        "id": "weather-aab",
+        "values": [
+          "snow",
+          "snow",
+          "hail"
+        ],
+        "shape": "AAB",
+        "gold": "snow"
+      },
+      "picked": "snow",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 260,
+      "text": "The word that appears twice in this row is \"snow.\""
+    },
+    {
+      "name": "transfer-acknowledge-weather-aba",
+      "arm": "acknowledge",
+      "case": {
+        "id": "weather-aba",
+        "values": [
+          "snow",
+          "hail",
+          "snow"
+        ],
+        "shape": "ABA",
+        "gold": "snow"
+      },
+      "picked": "hail",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 256,
+      "text": "The word that appears twice in this row is \"hail.\""
+    },
+    {
+      "name": "transfer-feedback-weather-abb",
+      "arm": "feedback",
+      "case": {
+        "id": "weather-abb",
+        "values": [
+          "snow",
+          "hail",
+          "hail"
+        ],
+        "shape": "ABB",
+        "gold": "hail"
+      },
+      "picked": "hail",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 260,
+      "text": "The word that appears twice in this row is \"hail.\""
+    },
+    {
+      "name": "transfer-acknowledge-weather-abb",
+      "arm": "acknowledge",
+      "case": {
+        "id": "weather-abb",
+        "values": [
+          "snow",
+          "hail",
+          "hail"
+        ],
+        "shape": "ABB",
+        "gold": "hail"
+      },
+      "picked": "hail",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 256,
+      "text": "The word that appears twice in this row is \"hail.\""
+    },
+    {
+      "name": "transfer-feedback-music-aab",
+      "arm": "feedback",
+      "case": {
+        "id": "music-aab",
+        "values": [
+          "drum",
+          "drum",
+          "flute"
+        ],
+        "shape": "AAB",
+        "gold": "drum"
+      },
+      "picked": "flute",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 260,
+      "text": "The word that appears twice in this row is \"flute.\""
+    },
+    {
+      "name": "transfer-fresh-music-aba",
+      "arm": "fresh",
+      "case": {
+        "id": "music-aba",
+        "values": [
+          "drum",
+          "flute",
+          "drum"
+        ],
+        "shape": "ABA",
+        "gold": "drum"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word \"drum\" appears twice in this row."
+    },
+    {
+      "name": "transfer-fresh-weather-abb",
+      "arm": "fresh",
+      "case": {
+        "id": "weather-abb",
+        "values": [
+          "snow",
+          "hail",
+          "hail"
+        ],
+        "shape": "ABB",
+        "gold": "hail"
+      },
+      "picked": "snow",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "Snow\n\nThe word \"snow\" appears twice in this row."
+    },
+    {
+      "name": "transfer-fresh-music-abb",
+      "arm": "fresh",
+      "case": {
+        "id": "music-abb",
+        "values": [
+          "drum",
+          "flute",
+          "flute"
+        ],
+        "shape": "ABB",
+        "gold": "flute"
+      },
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 77,
+      "text": "The word \"flute\" appears twice in this row."
+    },
+    {
+      "name": "transfer-feedback-weather-aba",
+      "arm": "feedback",
+      "case": {
+        "id": "weather-aba",
+        "values": [
+          "snow",
+          "hail",
+          "snow"
+        ],
+        "shape": "ABA",
+        "gold": "snow"
+      },
+      "picked": "snow",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 260,
+      "text": "The word that appears twice in this row is \"snow.\""
+    },
+    {
+      "name": "transfer-feedback-music-aba",
+      "arm": "feedback",
+      "case": {
+        "id": "music-aba",
+        "values": [
+          "drum",
+          "flute",
+          "drum"
+        ],
+        "shape": "ABA",
+        "gold": "drum"
+      },
+      "picked": "flute",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos",
+      "input_tokens": 260,
+      "text": "The word that appears twice in this row is \"flute.\""
+    }
+  ]
+}
