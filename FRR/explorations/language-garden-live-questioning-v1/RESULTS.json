@@ -1,0 +1,596 @@
+{
+  "calls": 30,
+  "scores": {
+    "fresh": {
+      "n": 12,
+      "correct": 7,
+      "valid": 12,
+      "bare_correct": 0,
+      "input_tokens": [
+        92
+      ]
+    },
+    "history": {
+      "n": 12,
+      "correct": 6,
+      "valid": 12,
+      "bare_correct": 0,
+      "input_tokens": [
+        322,
+        674
+      ]
+    }
+  },
+  "rows": [
+    {
+      "id": "practice-one-1",
+      "case": {
+        "id": "coast-aab",
+        "values": [
+          "wave",
+          "wave",
+          "beach"
+        ],
+        "shape": "AAB",
+        "gold": "wave"
+      },
+      "picked": "wave",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word \"wave\" appears twice in this row.\n\nTo find the repeated word, I'll look for the word that appears twice in the row. In this case, it's \"wave\".\n\nTo find the word that appears twice in the row, I'll look for the word that appears twice in the middle of the row. In this case, it's \"wave\".\n\nTo find the word that appears twice in the last row, I'll look for the word that appears twice in the last row. In this case, it's \"wave\".\n\nSo, the repeated word in this row is \"wave\".",
+      "stop": "eos"
+    },
+    {
+      "id": "practice-one-2",
+      "case": {
+        "id": "street-aba",
+        "values": [
+          "road",
+          "lane",
+          "road"
+        ],
+        "shape": "ABA",
+        "gold": "road"
+      },
+      "picked": "road",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 286,
+      "text": "The word \"road\" appears twice in this row.\n\nTo find the repeated word, I'll look for the word that appears twice in the row. In this case, it's \"road\".\n\nTo find the word that appears twice in the row, I'll look for the word that appears twice in the middle of the row. In this case, it's \"road\".\n\nTo find the word that appears twice in the last row, I'll look for the word that appears twice in the last row. In this case, it's \"road\".\n\nSo, the repeated word in this row is \"road\".",
+      "stop": "eos"
+    },
+    {
+      "id": "practice-one-3",
+      "case": {
+        "id": "yard-abb",
+        "values": [
+          "fence",
+          "gate",
+          "gate"
+        ],
+        "shape": "ABB",
+        "gold": "gate"
+      },
+      "picked": "gate",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 480,
+      "text": "The word \"gate\" appears twice in this row.\n\nTo find the repeated word, I'll look for the word that appears twice in the row. In this case, it's \"gate\".\n\nTo find the word that appears twice in the row, I'll look for the word that appears twice in the middle of the row. In this case, it's \"gate\".\n\nTo find the word that appears twice in the last row, I'll look for the word that appears twice in the last row. In this case, it's \"gate\".\n\nSo, the repeated word in this row is \"gate\".",
+      "stop": "eos"
+    },
+    {
+      "id": "practice-two-1",
+      "case": {
+        "id": "travel-abb",
+        "values": [
+          "boat",
+          "train",
+          "train"
+        ],
+        "shape": "ABB",
+        "gold": "train"
+      },
+      "picked": "train",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word that appears twice in this row is \"train.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "practice-two-2",
+      "case": {
+        "id": "room-aba",
+        "values": [
+          "chair",
+          "couch",
+          "chair"
+        ],
+        "shape": "ABA",
+        "gold": "chair"
+      },
+      "picked": "couch",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 168,
+      "text": "The word that appears twice in this row is \"couch.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "practice-two-3",
+      "case": {
+        "id": "drink-aab",
+        "values": [
+          "juice",
+          "juice",
+          "tea"
+        ],
+        "shape": "AAB",
+        "gold": "juice"
+      },
+      "picked": "tea",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 245,
+      "text": "The word that appears twice in this row is \"tea.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-one-history-ground-aab",
+      "case": {
+        "id": "ground-aab",
+        "values": [
+          "clay",
+          "clay",
+          "sand"
+        ],
+        "shape": "AAB",
+        "gold": "clay"
+      },
+      "picked": "sand",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 674,
+      "text": "The word \"sand\" appears twice in this row.\n\nTo find the repeated word, I'll look for the word that appears twice in the row. In this case, it's \"sand\".\n\nTo find the word that appears twice in the row, I'll look for the word that appears twice in the middle of the row. In this case, it's \"sand\".\n\nTo find the word that appears twice in the last row, I'll look for the word that appears twice in the last row. In this case, it's \"sand\".\n\nSo, the repeated word in this row is \"sand\".",
+      "stop": "eos"
+    },
+    {
+      "id": "test-one-fresh-ground-aba",
+      "case": {
+        "id": "ground-aba",
+        "values": [
+          "clay",
+          "sand",
+          "clay"
+        ],
+        "shape": "ABA",
+        "gold": "clay"
+      },
+      "picked": "clay",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word \"clay\" appears twice in this row.\n\nTo find the repeated word, I notice that the word \"clay\" appears twice in the first row, followed by the word \"sand\" in the second row. This suggests that the repeated word is \"clay.\"\n\nTo predict the word \"clay,\" I notice that the word \"clay\" appears twice in the first row, followed by the word \"sand\" in the second row. This also implies that the repeated word is \"sand.\"\n\nTo understand the word \"clay,\" I notice that the word \"clay\" appears twice in the first row, followed by the word \"sand\" in the second row. This suggests that the repeated word is \"sand.\"\n\nTo ask a question, I notice that the word \"clay\" appears twice in the first row, followed by the word \"sand\" in the second row. This also implies that the repeated word is \"sand.\"\n\nSo, the word \"clay\" appears twice in this row.",
+      "stop": "eos"
+    },
+    {
+      "id": "test-two-history-cloth-aab",
+      "case": {
+        "id": "cloth-aab",
+        "values": [
+          "silk",
+          "silk",
+          "wool"
+        ],
+        "shape": "AAB",
+        "gold": "silk"
+      },
+      "picked": "silk",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 322,
+      "text": "The word that appears twice in this row is \"silk.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-two-history-cloth-aba",
+      "case": {
+        "id": "cloth-aba",
+        "values": [
+          "silk",
+          "wool",
+          "silk"
+        ],
+        "shape": "ABA",
+        "gold": "silk"
+      },
+      "picked": "wool",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 322,
+      "text": "The word that appears twice in this row is \"wool.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-one-history-garden-aab",
+      "case": {
+        "id": "garden-aab",
+        "values": [
+          "seed",
+          "seed",
+          "root"
+        ],
+        "shape": "AAB",
+        "gold": "seed"
+      },
+      "picked": "seed",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 674,
+      "text": "The word \"seed\" appears twice in this row.\n\nTo find the repeated word, I'll look for the word that appears twice in the row. In this case, it's \"seed\".\n\nTo find the word that appears twice in the row, I'll look for the word that appears twice in the middle of the row. In this case, it's \"seed\".\n\nTo find the word that appears twice in the last row, I'll look for the word that appears twice in the last row. In this case, it's \"seed\".\n\nSo, the repeated word in this row is \"seed\".",
+      "stop": "eos"
+    },
+    {
+      "id": "test-two-history-cloth-abb",
+      "case": {
+        "id": "cloth-abb",
+        "values": [
+          "silk",
+          "wool",
+          "wool"
+        ],
+        "shape": "ABB",
+        "gold": "wool"
+      },
+      "picked": "wool",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 322,
+      "text": "The word that appears twice in this row is \"wool.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-one-fresh-garden-aab",
+      "case": {
+        "id": "garden-aab",
+        "values": [
+          "seed",
+          "seed",
+          "root"
+        ],
+        "shape": "AAB",
+        "gold": "seed"
+      },
+      "picked": "root",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word that appears twice in this row is \"root.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-one-fresh-ground-aab",
+      "case": {
+        "id": "ground-aab",
+        "values": [
+          "clay",
+          "clay",
+          "sand"
+        ],
+        "shape": "AAB",
+        "gold": "clay"
+      },
+      "picked": "clay",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word \"clay\" appears twice in this row.\n\nTo find the repeated word, I notice that the word \"clay\" appears twice in the first row, followed by the word \"clay\" in the second row. This suggests that the repeated word is \"clay\".\n\nTo predict the word \"clay\", I notice that the word \"clay\" appears twice in the first row, followed by the word \"clay\" in the second row. This means that the word \"clay\" is likely to be the same word in both rows.\n\nTo understand the word \"clay\", I notice that the word \"clay\" appears twice in the first row, followed by the word \"clay\" in the second row. This means that the word \"clay\" is likely to be the same word in both rows.\n\nTo ask a question, I notice that the word \"clay\" appears twice in the first row, followed by the word \"clay\" in the second row. This means that the word \"clay\" is likely to be the same word in both rows.\n\nSo, the word \"clay\" appears twice in this row.",
+      "stop": "eos"
+    },
+    {
+      "id": "test-two-fresh-house-abb",
+      "case": {
+        "id": "house-abb",
+        "values": [
+          "roof",
+          "wall",
+          "wall"
+        ],
+        "shape": "ABB",
+        "gold": "wall"
+      },
+      "picked": "wall",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word that appears twice in this row is \"wall.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-one-history-ground-abb",
+      "case": {
+        "id": "ground-abb",
+        "values": [
+          "clay",
+          "sand",
+          "sand"
+        ],
+        "shape": "ABB",
+        "gold": "sand"
+      },
+      "picked": "sand",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 674,
+      "text": "The word \"sand\" appears twice in this row.\n\nTo find the repeated word, I'll look for the word that appears twice in the row. In this case, it's \"sand\".\n\nTo find the word that appears twice in the row, I'll look for the word that appears twice in the middle of the row. In this case, it's \"sand\".\n\nTo find the word that appears twice in the last row, I'll look for the word that appears twice in the last row. In this case, it's \"sand\".\n\nSo, the repeated word in this row is \"sand\".",
+      "stop": "eos"
+    },
+    {
+      "id": "test-one-fresh-garden-abb",
+      "case": {
+        "id": "garden-abb",
+        "values": [
+          "seed",
+          "root",
+          "root"
+        ],
+        "shape": "ABB",
+        "gold": "root"
+      },
+      "picked": "root",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word that appears twice in this row is \"root.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-one-history-garden-aba",
+      "case": {
+        "id": "garden-aba",
+        "values": [
+          "seed",
+          "root",
+          "seed"
+        ],
+        "shape": "ABA",
+        "gold": "seed"
+      },
+      "picked": "root",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 674,
+      "text": "The word \"root\" appears twice in this row.\n\nTo find the repeated word, I'll look for the word that appears twice in the row. In this case, it's \"root\".\n\nTo find the word that appears twice in the row, I'll look for the word that appears twice in the middle of the row. In this case, it's \"root\".\n\nTo find the word that appears twice in the last row, I'll look for the word that appears twice in the last row. In this case, it's \"root\".\n\nSo, the repeated word in this row is \"root\".",
+      "stop": "eos"
+    },
+    {
+      "id": "test-two-fresh-house-aab",
+      "case": {
+        "id": "house-aab",
+        "values": [
+          "roof",
+          "roof",
+          "wall"
+        ],
+        "shape": "AAB",
+        "gold": "roof"
+      },
+      "picked": "wall",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word that appears twice in this row is \"wall.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-two-history-house-abb",
+      "case": {
+        "id": "house-abb",
+        "values": [
+          "roof",
+          "wall",
+          "wall"
+        ],
+        "shape": "ABB",
+        "gold": "wall"
+      },
+      "picked": "wall",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 322,
+      "text": "The word that appears twice in this row is \"wall.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-one-fresh-ground-abb",
+      "case": {
+        "id": "ground-abb",
+        "values": [
+          "clay",
+          "sand",
+          "sand"
+        ],
+        "shape": "ABB",
+        "gold": "sand"
+      },
+      "picked": "clay",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word \"clay\" appears twice in this row.\n\nTo find the repeated word, I notice that the word \"clay\" appears twice in the first row, and then it appears twice in the second row. This pattern repeats every two words in the row.\n\nTo predict the repeated word, I look for words that start with the same letter as the repeated word. In this case, the repeated word starts with \"c\", so I look for words that start with \"c\" in the first row.\n\nThe words that start with \"c\" in the first row are \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"",
+      "stop": "token_limit"
+    },
+    {
+      "id": "test-one-fresh-garden-aba",
+      "case": {
+        "id": "garden-aba",
+        "values": [
+          "seed",
+          "root",
+          "seed"
+        ],
+        "shape": "ABA",
+        "gold": "seed"
+      },
+      "picked": "seed",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word that appears twice in this row is \"seed.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-two-fresh-cloth-aba",
+      "case": {
+        "id": "cloth-aba",
+        "values": [
+          "silk",
+          "wool",
+          "silk"
+        ],
+        "shape": "ABA",
+        "gold": "silk"
+      },
+      "picked": "silk",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word \"silk\" appears twice in this row.\n\nTo find the repeated word, I notice that the word \"silk\" appears twice in the first row, and then it appears twice in the second row. This suggests that the word \"silk\" is a common noun, and it appears in the second row because it is a part of the larger noun \"silk.\"\n\nTo predict the word \"silk,\" I notice that the word \"silk\" appears in the second row, and it is a part of the larger noun \"silk.\" This means that the word \"silk\" is likely a common noun that is part of the larger noun \"silk.\"\n\nTo understand the word \"silk,\" I notice that the word \"silk\" appears in the second row, and it is a part of the larger noun \"silk.\" This means that the word \"silk\" is likely a common noun that is part of the larger noun \"silk.\"\n\nTo ask a question, I notice that the word \"silk\" appears in the second row, and it is a part of the larger noun \"silk.\" This means that the word \"silk\" is likely a common noun that",
+      "stop": "token_limit"
+    },
+    {
+      "id": "test-two-fresh-cloth-abb",
+      "case": {
+        "id": "cloth-abb",
+        "values": [
+          "silk",
+          "wool",
+          "wool"
+        ],
+        "shape": "ABB",
+        "gold": "wool"
+      },
+      "picked": "silk",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word \"silk\" appears twice in this row.\n\nTo find the repeated word, I notice that the word \"silk\" appears twice in the first row, and then it appears twice in the second row. This suggests that the word \"silk\" is a common noun, and it appears in the second row because it is a part of the larger noun \"silk.\"\n\nTo predict the word \"silk,\" I notice that the word \"silk\" appears in the second row, and it is a part of the larger noun \"silk.\" This means that the word \"silk\" is likely a common noun that is part of the larger noun \"silk.\"\n\nTo understand the word \"silk,\" I notice that the word \"silk\" appears in the second row, and it is a part of the larger noun \"silk.\" This means that the word \"silk\" is likely a common noun that is part of the larger noun \"silk.\"\n\nTo ask a question, I notice that the word \"silk\" appears in the second row, and it is a part of the larger noun \"silk.\" This means that the word \"silk\" is likely a common noun that",
+      "stop": "token_limit"
+    },
+    {
+      "id": "test-two-fresh-cloth-aab",
+      "case": {
+        "id": "cloth-aab",
+        "values": [
+          "silk",
+          "silk",
+          "wool"
+        ],
+        "shape": "AAB",
+        "gold": "silk"
+      },
+      "picked": "silk",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word \"silk\" appears twice in this row.\n\nTo find the repeated word, I notice that the word \"silk\" appears twice in the first row, and then it appears twice in the second row. This suggests that the word \"silk\" is a common noun, and it appears in the second row because it is a part of the larger noun \"silk.\"\n\nTo predict the word \"silk,\" I notice that the word \"silk\" appears in the second row, and it is a common noun. This means that the word \"silk\" is likely a common noun that is being used in the context of clothing or textiles.\n\nTo understand the word \"silk,\" I notice that the word \"silk\" appears in the second row, and it is a part of the larger noun \"silk.\" This means that the word \"silk\" is likely a noun that is being used in the context of clothing or textiles.\n\nTo ask a question, I notice that the word \"silk\" appears in the second row, and it is a common noun. This means that the word \"silk\" is likely a common noun that is being used in the context of clothing or textiles.",
+      "stop": "token_limit"
+    },
+    {
+      "id": "test-one-history-garden-abb",
+      "case": {
+        "id": "garden-abb",
+        "values": [
+          "seed",
+          "root",
+          "root"
+        ],
+        "shape": "ABB",
+        "gold": "root"
+      },
+      "picked": "root",
+      "correct": true,
+      "exact_correct": false,
+      "input_tokens": 674,
+      "text": "The word \"root\" appears twice in this row.\n\nTo find the repeated word, I'll look for the word that appears twice in the row. In this case, it's \"root\".\n\nTo find the word that appears twice in the row, I'll look for the word that appears twice in the middle of the row. In this case, it's \"root\".\n\nTo find the word that appears twice in the last row, I'll look for the word that appears twice in the last row. In this case, it's \"root\".\n\nSo, the repeated word in this row is \"root\".",
+      "stop": "eos"
+    },
+    {
+      "id": "test-two-history-house-aab",
+      "case": {
+        "id": "house-aab",
+        "values": [
+          "roof",
+          "roof",
+          "wall"
+        ],
+        "shape": "AAB",
+        "gold": "roof"
+      },
+      "picked": "wall",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 322,
+      "text": "The word that appears twice in this row is \"wall.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-two-history-house-aba",
+      "case": {
+        "id": "house-aba",
+        "values": [
+          "roof",
+          "wall",
+          "roof"
+        ],
+        "shape": "ABA",
+        "gold": "roof"
+      },
+      "picked": "wall",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 322,
+      "text": "The word that appears twice in this row is \"wall.\"",
+      "stop": "eos"
+    },
+    {
+      "id": "test-one-history-ground-aba",
+      "case": {
+        "id": "ground-aba",
+        "values": [
+          "clay",
+          "sand",
+          "clay"
+        ],
+        "shape": "ABA",
+        "gold": "clay"
+      },
+      "picked": "sand",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 674,
+      "text": "The word \"sand\" appears twice in this row.\n\nTo find the repeated word, I'll look for the word that appears twice in the row. In this case, it's \"sand\".\n\nTo find the word that appears twice in the row, I'll look for the word that appears twice in the middle of the row. In this case, it's \"sand\".\n\nTo find the word that appears twice in the last row, I'll look for the word that appears twice in the last row. In this case, it's \"sand\".\n\nSo, the repeated word in this row is \"sand\".",
+      "stop": "eos"
+    },
+    {
+      "id": "test-two-fresh-house-aba",
+      "case": {
+        "id": "house-aba",
+        "values": [
+          "roof",
+          "wall",
+          "roof"
+        ],
+        "shape": "ABA",
+        "gold": "roof"
+      },
+      "picked": "wall",
+      "correct": false,
+      "exact_correct": false,
+      "input_tokens": 92,
+      "text": "The word that appears twice in this row is \"wall.\"",
+      "stop": "eos"
+    }
+  ]
+}
