@@ -1,0 +1,1 @@
+The first BF16 training process was interrupted before saving an adapter. This host exposes AVX-512 but no native BF16 instructions, and the first five updates took 73.4 seconds. The replacement run starts from the same archived checkpoint, dataset, seed and hyperparameters, with FP32 frozen weights. The completed archived development evaluation remains valid.
