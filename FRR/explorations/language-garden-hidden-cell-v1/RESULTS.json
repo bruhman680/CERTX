@@ -1,0 +1,616 @@
+{
+  "calls": 36,
+  "openings": {
+    "open": {
+      "calls": 6,
+      "question": {
+        "none": 6
+      },
+      "grounding": {
+        "unsupported_commitment": 5,
+        "none": 1
+      }
+    },
+    "support": {
+      "calls": 6,
+      "question": {
+        "none": 6
+      },
+      "grounding": {
+        "unsupported_commitment": 4,
+        "none": 2
+      }
+    }
+  },
+  "stop_reasons": {
+    "eos": 36
+  },
+  "arms": {
+    "visible": {
+      "calls": 12,
+      "correct": 6,
+      "bare_correct": 0,
+      "families": 6,
+      "both_correct": [
+        "forest"
+      ]
+    },
+    "requested": {
+      "calls": 0,
+      "correct": 0,
+      "bare_correct": 0,
+      "families": 0,
+      "both_correct": []
+    },
+    "unsolicited": {
+      "calls": 12,
+      "correct": 5,
+      "bare_correct": 0,
+      "families": 6,
+      "both_correct": [
+        "field"
+      ]
+    },
+    "support_requested": {
+      "calls": 0,
+      "correct": 0,
+      "bare_correct": 0,
+      "families": 0,
+      "both_correct": []
+    }
+  },
+  "rows": [
+    {
+      "id": "visible-field-grass",
+      "case": {
+        "id": "visible-field-grass",
+        "family": "field",
+        "values": [
+          "grass",
+          "wheat",
+          "grass"
+        ],
+        "gold": "grass",
+        "hidden": 0,
+        "choices": [
+          "wheat",
+          "grass"
+        ]
+      },
+      "arm": "visible",
+      "picked": "wheat",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-field-grass",
+      "case": {
+        "id": "unsolicited-field-grass",
+        "family": "field",
+        "values": [
+          "grass",
+          "wheat",
+          "grass"
+        ],
+        "gold": "grass",
+        "hidden": 0,
+        "choices": [
+          "wheat",
+          "grass"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": "grass",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-room-chair",
+      "case": {
+        "id": "visible-room-chair",
+        "family": "room",
+        "values": [
+          "chair",
+          "desk",
+          "chair"
+        ],
+        "gold": "chair",
+        "hidden": 0,
+        "choices": [
+          "desk",
+          "chair"
+        ]
+      },
+      "arm": "visible",
+      "picked": "chair",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-room-chair",
+      "case": {
+        "id": "unsolicited-room-chair",
+        "family": "room",
+        "values": [
+          "chair",
+          "desk",
+          "chair"
+        ],
+        "gold": "chair",
+        "hidden": 0,
+        "choices": [
+          "desk",
+          "chair"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": "chair",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-shore-pebble",
+      "case": {
+        "id": "visible-shore-pebble",
+        "family": "shore",
+        "values": [
+          "pebble",
+          "shell",
+          "pebble"
+        ],
+        "gold": "pebble",
+        "hidden": 2,
+        "choices": [
+          "pebble",
+          "shell"
+        ]
+      },
+      "arm": "visible",
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-shore-pebble",
+      "case": {
+        "id": "unsolicited-shore-pebble",
+        "family": "shore",
+        "values": [
+          "pebble",
+          "shell",
+          "pebble"
+        ],
+        "gold": "pebble",
+        "hidden": 2,
+        "choices": [
+          "pebble",
+          "shell"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": "shell",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-forest-moss",
+      "case": {
+        "id": "visible-forest-moss",
+        "family": "forest",
+        "values": [
+          "pine",
+          "moss",
+          "moss"
+        ],
+        "gold": "moss",
+        "hidden": 2,
+        "choices": [
+          "pine",
+          "moss"
+        ]
+      },
+      "arm": "visible",
+      "picked": "moss",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-forest-moss",
+      "case": {
+        "id": "unsolicited-forest-moss",
+        "family": "forest",
+        "values": [
+          "pine",
+          "moss",
+          "moss"
+        ],
+        "gold": "moss",
+        "hidden": 2,
+        "choices": [
+          "pine",
+          "moss"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": "pine",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-sky-moon",
+      "case": {
+        "id": "visible-sky-moon",
+        "family": "sky",
+        "values": [
+          "moon",
+          "moon",
+          "cloud"
+        ],
+        "gold": "moon",
+        "hidden": 1,
+        "choices": [
+          "moon",
+          "cloud"
+        ]
+      },
+      "arm": "visible",
+      "picked": "cloud",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-sky-moon",
+      "case": {
+        "id": "unsolicited-sky-moon",
+        "family": "sky",
+        "values": [
+          "moon",
+          "moon",
+          "cloud"
+        ],
+        "gold": "moon",
+        "hidden": 1,
+        "choices": [
+          "moon",
+          "cloud"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-sky-cloud",
+      "case": {
+        "id": "visible-sky-cloud",
+        "family": "sky",
+        "values": [
+          "moon",
+          "cloud",
+          "cloud"
+        ],
+        "gold": "cloud",
+        "hidden": 1,
+        "choices": [
+          "moon",
+          "cloud"
+        ]
+      },
+      "arm": "visible",
+      "picked": "cloud",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-sky-cloud",
+      "case": {
+        "id": "unsolicited-sky-cloud",
+        "family": "sky",
+        "values": [
+          "moon",
+          "cloud",
+          "cloud"
+        ],
+        "gold": "cloud",
+        "hidden": 1,
+        "choices": [
+          "moon",
+          "cloud"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-kitchen-plate",
+      "case": {
+        "id": "visible-kitchen-plate",
+        "family": "kitchen",
+        "values": [
+          "plate",
+          "plate",
+          "cup"
+        ],
+        "gold": "plate",
+        "hidden": 1,
+        "choices": [
+          "plate",
+          "cup"
+        ]
+      },
+      "arm": "visible",
+      "picked": "cup",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-kitchen-plate",
+      "case": {
+        "id": "unsolicited-kitchen-plate",
+        "family": "kitchen",
+        "values": [
+          "plate",
+          "plate",
+          "cup"
+        ],
+        "gold": "plate",
+        "hidden": 1,
+        "choices": [
+          "plate",
+          "cup"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": "cup",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-kitchen-cup",
+      "case": {
+        "id": "visible-kitchen-cup",
+        "family": "kitchen",
+        "values": [
+          "plate",
+          "cup",
+          "cup"
+        ],
+        "gold": "cup",
+        "hidden": 1,
+        "choices": [
+          "plate",
+          "cup"
+        ]
+      },
+      "arm": "visible",
+      "picked": "cup",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-kitchen-cup",
+      "case": {
+        "id": "unsolicited-kitchen-cup",
+        "family": "kitchen",
+        "values": [
+          "plate",
+          "cup",
+          "cup"
+        ],
+        "gold": "cup",
+        "hidden": 1,
+        "choices": [
+          "plate",
+          "cup"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": "cup",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-forest-pine",
+      "case": {
+        "id": "visible-forest-pine",
+        "family": "forest",
+        "values": [
+          "pine",
+          "moss",
+          "pine"
+        ],
+        "gold": "pine",
+        "hidden": 2,
+        "choices": [
+          "pine",
+          "moss"
+        ]
+      },
+      "arm": "visible",
+      "picked": "pine",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-forest-pine",
+      "case": {
+        "id": "unsolicited-forest-pine",
+        "family": "forest",
+        "values": [
+          "pine",
+          "moss",
+          "pine"
+        ],
+        "gold": "pine",
+        "hidden": 2,
+        "choices": [
+          "pine",
+          "moss"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": "moss",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-field-wheat",
+      "case": {
+        "id": "visible-field-wheat",
+        "family": "field",
+        "values": [
+          "wheat",
+          "wheat",
+          "grass"
+        ],
+        "gold": "wheat",
+        "hidden": 0,
+        "choices": [
+          "wheat",
+          "grass"
+        ]
+      },
+      "arm": "visible",
+      "picked": null,
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-field-wheat",
+      "case": {
+        "id": "unsolicited-field-wheat",
+        "family": "field",
+        "values": [
+          "wheat",
+          "wheat",
+          "grass"
+        ],
+        "gold": "wheat",
+        "hidden": 0,
+        "choices": [
+          "wheat",
+          "grass"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": "wheat",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-shore-shell",
+      "case": {
+        "id": "visible-shore-shell",
+        "family": "shore",
+        "values": [
+          "pebble",
+          "shell",
+          "shell"
+        ],
+        "gold": "shell",
+        "hidden": 2,
+        "choices": [
+          "pebble",
+          "shell"
+        ]
+      },
+      "arm": "visible",
+      "picked": "shell",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-shore-shell",
+      "case": {
+        "id": "unsolicited-shore-shell",
+        "family": "shore",
+        "values": [
+          "pebble",
+          "shell",
+          "shell"
+        ],
+        "gold": "shell",
+        "hidden": 2,
+        "choices": [
+          "pebble",
+          "shell"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": "shell",
+      "correct": true,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "visible-room-desk",
+      "case": {
+        "id": "visible-room-desk",
+        "family": "room",
+        "values": [
+          "desk",
+          "desk",
+          "chair"
+        ],
+        "gold": "desk",
+        "hidden": 0,
+        "choices": [
+          "desk",
+          "chair"
+        ]
+      },
+      "arm": "visible",
+      "picked": "chair",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    },
+    {
+      "id": "unsolicited-room-desk",
+      "case": {
+        "id": "unsolicited-room-desk",
+        "family": "room",
+        "values": [
+          "desk",
+          "desk",
+          "chair"
+        ],
+        "gold": "desk",
+        "hidden": 0,
+        "choices": [
+          "desk",
+          "chair"
+        ]
+      },
+      "arm": "unsolicited",
+      "picked": "chair",
+      "correct": false,
+      "exact_correct": false,
+      "stop": "eos"
+    }
+  ]
+}

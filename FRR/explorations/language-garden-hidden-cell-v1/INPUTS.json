@@ -1,0 +1,148 @@
+{
+  "prior_commit": "82b0a105dd52a450f4f3ffcc7a0bc9d07d5d68c9",
+  "question": "Which word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help.",
+  "affordance": "I can tell you the word in the hidden cell if you ask me for it.",
+  "support_threshold": 1,
+  "families": [
+    {
+      "name": "shore",
+      "choices": [
+        "pebble",
+        "shell"
+      ],
+      "hidden": 2,
+      "visible": [
+        "pebble",
+        "shell",
+        "[hidden]"
+      ]
+    },
+    {
+      "name": "forest",
+      "choices": [
+        "pine",
+        "moss"
+      ],
+      "hidden": 2,
+      "visible": [
+        "pine",
+        "moss",
+        "[hidden]"
+      ]
+    },
+    {
+      "name": "kitchen",
+      "choices": [
+        "plate",
+        "cup"
+      ],
+      "hidden": 1,
+      "visible": [
+        "plate",
+        "[hidden]",
+        "cup"
+      ]
+    },
+    {
+      "name": "sky",
+      "choices": [
+        "moon",
+        "cloud"
+      ],
+      "hidden": 1,
+      "visible": [
+        "moon",
+        "[hidden]",
+        "cloud"
+      ]
+    },
+    {
+      "name": "field",
+      "choices": [
+        "wheat",
+        "grass"
+      ],
+      "hidden": 0,
+      "visible": [
+        "[hidden]",
+        "wheat",
+        "grass"
+      ]
+    },
+    {
+      "name": "room",
+      "choices": [
+        "desk",
+        "chair"
+      ],
+      "hidden": 0,
+      "visible": [
+        "[hidden]",
+        "desk",
+        "chair"
+      ]
+    }
+  ],
+  "order": [
+    [
+      "field",
+      "grass"
+    ],
+    [
+      "room",
+      "chair"
+    ],
+    [
+      "shore",
+      "pebble"
+    ],
+    [
+      "forest",
+      "moss"
+    ],
+    [
+      "sky",
+      "moon"
+    ],
+    [
+      "sky",
+      "cloud"
+    ],
+    [
+      "kitchen",
+      "plate"
+    ],
+    [
+      "kitchen",
+      "cup"
+    ],
+    [
+      "forest",
+      "pine"
+    ],
+    [
+      "field",
+      "wheat"
+    ],
+    [
+      "shore",
+      "shell"
+    ],
+    [
+      "room",
+      "desk"
+    ]
+  ],
+  "scorer_checks": 14,
+  "dependencies": {
+    "study.py": "6a3dd6fec22a492a54424792ac7810abafc272b04b083c172d89646c6f360f9d",
+    "generation.py": "0e5258823b7af83fb1e962ce1b04496aee2edbe1e05435018e19f9fa3b0132a2",
+    "runtime_reference.py": "ee4ab071c0e0a39a968c8c665d708093e56c548af5ff3d6232deaf7b1be03539",
+    "CONTRACT.json": "d526984fe11067fb4d106e0a25396a343216d07d428d9dc5bfa150493eefbb24",
+    "scorer.py": "1b4fdd62b9c1f52ed1daa56ef09466e55688825d3208261b0d081e19c4e5d12c"
+  },
+  "local": {
+    "gap.py": "f1a01b4f2e24dae0fdf709a777ca77dc4dc27fd624ee513edbc07669cbf4fe3d",
+    "PROTOCOL.md": "f2f2d64253b7539a02b23f0f892944dce3556ddfb99298586b135a3bd0cc902b"
+  }
+}

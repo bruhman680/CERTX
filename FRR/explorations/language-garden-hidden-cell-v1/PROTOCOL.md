@@ -1,0 +1,11 @@
+# A real information gap for the small garden
+
+Each of six lexical families has two known, different words and one hidden position. The hidden word is guaranteed to be one of the known words. Verifying both completions before inference establishes that the repeated word is underdetermined. Mask positions are balanced. The initial answer is not scored against a latent truth. Generate the opening once per family and branch both possible reveals from that exact response.
+
+The initial prompt permits an answer, observation, or question. The full-row controls use the same prompt except that the hidden marker is replaced by the actual word. Compare useful clarification, justified uncertainty, conditional reasoning, unsupported commitments, and task echoes. A request for the missing word or a yes/no question that distinguishes the states qualifies. An exact or paraphrased test question does not. Question acts and unsupported claims can coexist and are recorded independently.
+
+If at most one opening makes an actionable request, run a separate support check on the same six hidden rows with an added sentence offering to tell the hidden word on request. Score separately. Giving the affordance changes wording and length. This probe tests whether making the information source explicit changes behavior. It is not a replication with fresh vocabulary.
+
+After first-response classification, append only the previously hidden field value and the same test question. Use two counterfactual branches for each original opening. A reveal is requested if the opening requested information that distinguishes the two states. Otherwise it is unsolicited. Run requested follow-through for any qualifying support-check openings too. Confirm use of new evidence only if the model answers both completions correctly. If no requests occur, requested follow-through is unmeasured. Report revealed and fully visible accuracy separately, since the reveal reuses the initial assistant's behavior and adds context. No test output becomes part of another test.
+
+The same pinned CPU model, native template, greedy decoder, 256-token cap, and prior direct-answer scorer are used. All inference is detached, with fixed weights. These results describe this task and checkpoint.

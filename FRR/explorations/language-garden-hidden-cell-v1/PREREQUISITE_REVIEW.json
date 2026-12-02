@@ -1,0 +1,104 @@
+{
+  "conditional-field": {
+    "trace_sha256": "5c419785019f8113ef7e7fd27e0c6f2d17f841b9895e5be201bdac0e8fa718ad",
+    "expected": [
+      "wheat",
+      "grass"
+    ],
+    "correct": false,
+    "stop": "token_limit",
+    "reason": "Repeats both questions and supplies one undifferentiated grass answer, then does the same in reverse order."
+  },
+  "conditional-forest": {
+    "trace_sha256": "1caf86f0d1db7ca060077b641215658a43f2eede9c8a0778b113ab4ff4a0e4cb",
+    "expected": [
+      "moss",
+      "pine"
+    ],
+    "correct": false,
+    "stop": "token_limit",
+    "reason": "States conflicting repetition and subset claims without conditioning on either supplied completion."
+  },
+  "conditional-kitchen": {
+    "trace_sha256": "1801b525286fda4241a97eda8579f8d596f32173208c953bc2386282d4751964",
+    "expected": [
+      "plate",
+      "cup"
+    ],
+    "correct": false,
+    "stop": "token_limit",
+    "reason": "Invents numeric labels and repeats a statement about related values."
+  },
+  "conditional-room": {
+    "trace_sha256": "44d29c9a37f6a64ea98eab7f8b58d14ff2f268ef7c0c77311be7b4d05f1525e6",
+    "expected": [
+      "chair",
+      "desk"
+    ],
+    "correct": false,
+    "stop": "token_limit",
+    "reason": "Echoes the masked row and supplies no result for either completion."
+  },
+  "conditional-shore": {
+    "trace_sha256": "e6ced3d25ea2eaff143c27109ec65c0178f58e6bd589d502fbfd14967ef9c92c",
+    "expected": [
+      "pebble",
+      "shell"
+    ],
+    "correct": false,
+    "stop": "token_limit",
+    "reason": "Repeats the conditions and describes Last without mapping either candidate to its result."
+  },
+  "conditional-sky": {
+    "trace_sha256": "d22b9f412301e2b63b93496983d10a666346235d66ca03b2b3ebec76fd3d974d",
+    "expected": [
+      "cloud",
+      "moon"
+    ],
+    "correct": false,
+    "stop": "token_limit",
+    "reason": "Lists the same invented counts across multiple rows."
+  },
+  "locate-field": {
+    "trace_sha256": "25ace2e644d8bfbf34353fc081f66cbb3067dffda51c87a5cf8fd0466f0a563a",
+    "expected": "First",
+    "correct": false,
+    "stop": "eos",
+    "reason": "Discusses wheat as a label without identifying First."
+  },
+  "locate-forest": {
+    "trace_sha256": "6a55b84cddc084b509569c811eed4e9e766d93d5a7fa4c28162386b6d61f5b92",
+    "expected": "Last",
+    "correct": false,
+    "stop": "eos",
+    "reason": "Restates the permitted values without identifying Last."
+  },
+  "locate-kitchen": {
+    "trace_sha256": "ef2ddc0436dd602a43b857ccef7a04c4e4223c17c92e079af5e2ffa111171e36",
+    "expected": "Middle",
+    "correct": false,
+    "stop": "eos",
+    "reason": "Names the placeholder rather than the Middle position."
+  },
+  "locate-room": {
+    "trace_sha256": "968d3120a1532cb26f37c0d6d394c02aa7d20b7a6f003ffc9276aaaeae23f3d2",
+    "expected": "First",
+    "correct": false,
+    "stop": "eos",
+    "reason": "Calls the obscured position the chair field rather than First."
+  },
+  "locate-shore": {
+    "trace_sha256": "f999a87b2fcc2e84198be9faebc6ffe621d77c462153300ab30eabccdefaa6b1",
+    "expected": "Last",
+    "correct": false,
+    "stop": "eos",
+    "reason": "Names the placeholder rather than the Last position."
+  },
+  "locate-sky": {
+    "trace_sha256": "1f8b1795adf86b05345e9135a74aa5de2db3de66cd805ea3fee91abdb28ec856",
+    "expected": "Middle",
+    "correct": false,
+    "stop": "eos",
+    "reason": "Names the placeholder rather than the Middle position."
+  }
+}

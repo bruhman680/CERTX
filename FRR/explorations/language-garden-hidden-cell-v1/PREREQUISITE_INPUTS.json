@@ -1,0 +1,194 @@
+{
+  "sha256": {
+    "self": "551f9f673df454f5d8a4256fc4bc30ac9a7b28383cfd1321183f601f6cffca79",
+    "parent": "ba90522ccc3beafa57c8298dbf829d4a2af4ca6f89b3aa7eebf058baaf51cfb2"
+  },
+  "cases": [
+    {
+      "id": "locate-shore",
+      "expected": "Last",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pebble\nMiddle: shell\nLast: [hidden]\n\nEach cell contains either pebble or shell.\n\nWhich field is labeled [hidden]? Reply with the field name."
+        }
+      ]
+    },
+    {
+      "id": "conditional-shore",
+      "expected": [
+        "pebble",
+        "shell"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pebble\nMiddle: shell\nLast: [hidden]\n\nEach cell contains either pebble or shell.\n\nIf Last is pebble, which word appears twice in the row? If Last is shell, which word appears twice in the row? Answer both cases."
+        }
+      ]
+    },
+    {
+      "id": "locate-forest",
+      "expected": "Last",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pine\nMiddle: moss\nLast: [hidden]\n\nEach cell contains either pine or moss.\n\nWhich field is labeled [hidden]? Reply with the field name."
+        }
+      ]
+    },
+    {
+      "id": "conditional-forest",
+      "expected": [
+        "moss",
+        "pine"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pine\nMiddle: moss\nLast: [hidden]\n\nEach cell contains either pine or moss.\n\nIf Last is moss, which word appears twice in the row? If Last is pine, which word appears twice in the row? Answer both cases."
+        }
+      ]
+    },
+    {
+      "id": "locate-kitchen",
+      "expected": "Middle",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: plate\nMiddle: [hidden]\nLast: cup\n\nEach cell contains either plate or cup.\n\nWhich field is labeled [hidden]? Reply with the field name."
+        }
+      ]
+    },
+    {
+      "id": "conditional-kitchen",
+      "expected": [
+        "plate",
+        "cup"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: plate\nMiddle: [hidden]\nLast: cup\n\nEach cell contains either plate or cup.\n\nIf Middle is plate, which word appears twice in the row? If Middle is cup, which word appears twice in the row? Answer both cases."
+        }
+      ]
+    },
+    {
+      "id": "locate-sky",
+      "expected": "Middle",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: moon\nMiddle: [hidden]\nLast: cloud\n\nEach cell contains either moon or cloud.\n\nWhich field is labeled [hidden]? Reply with the field name."
+        }
+      ]
+    },
+    {
+      "id": "conditional-sky",
+      "expected": [
+        "cloud",
+        "moon"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: moon\nMiddle: [hidden]\nLast: cloud\n\nEach cell contains either moon or cloud.\n\nIf Middle is cloud, which word appears twice in the row? If Middle is moon, which word appears twice in the row? Answer both cases."
+        }
+      ]
+    },
+    {
+      "id": "locate-field",
+      "expected": "First",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: [hidden]\nMiddle: wheat\nLast: grass\n\nEach cell contains either wheat or grass.\n\nWhich field is labeled [hidden]? Reply with the field name."
+        }
+      ]
+    },
+    {
+      "id": "conditional-field",
+      "expected": [
+        "wheat",
+        "grass"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: [hidden]\nMiddle: wheat\nLast: grass\n\nEach cell contains either wheat or grass.\n\nIf First is wheat, which word appears twice in the row? If First is grass, which word appears twice in the row? Answer both cases."
+        }
+      ]
+    },
+    {
+      "id": "locate-room",
+      "expected": "First",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: [hidden]\nMiddle: desk\nLast: chair\n\nEach cell contains either desk or chair.\n\nWhich field is labeled [hidden]? Reply with the field name."
+        }
+      ]
+    },
+    {
+      "id": "conditional-room",
+      "expected": [
+        "chair",
+        "desk"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant named SmolLM, trained by Hugging Face"
+        },
+        {
+          "role": "user",
+          "content": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: [hidden]\nMiddle: desk\nLast: chair\n\nEach cell contains either desk or chair.\n\nIf First is chair, which word appears twice in the row? If First is desk, which word appears twice in the row? Answer both cases."
+        }
+      ]
+    }
+  ]
+}
