@@ -1,0 +1,85 @@
+{
+  "guided_generations": 13,
+  "audit": {
+    "carried": {
+      "generations": 6,
+      "turns": {
+        "guide-adapted": {
+          "body": "step40",
+          "input_tokens": 270,
+          "output_tokens": 2,
+          "stop": "eos"
+        },
+        "guide-base": {
+          "body": "base",
+          "input_tokens": 267,
+          "output_tokens": 8,
+          "stop": "eos"
+        },
+        "invitation-adapted": {
+          "body": "step40",
+          "input_tokens": 199,
+          "output_tokens": 2,
+          "stop": "eos"
+        },
+        "invitation-base": {
+          "body": "base",
+          "input_tokens": 199,
+          "output_tokens": 8,
+          "stop": "eos"
+        },
+        "open-adapted": {
+          "body": "step40",
+          "input_tokens": 288,
+          "output_tokens": 2,
+          "stop": "eos"
+        },
+        "quiet-adapted": {
+          "body": "step40",
+          "input_tokens": 157,
+          "output_tokens": 2,
+          "stop": "eos"
+        }
+      }
+    },
+    "fresh": {
+      "generations": 3,
+      "turns": {
+        "fresh-base-touch.json": {
+          "body": "base",
+          "stop": "token_limit"
+        },
+        "fresh-base.json": {
+          "body": "base",
+          "stop": "token_limit"
+        },
+        "fresh-step40.json": {
+          "body": "step40",
+          "stop": "eos"
+        }
+      }
+    },
+    "sampling": {
+      "generations": 2,
+      "turns": {
+        "wander-113.json": {
+          "seed": 113,
+          "stop": "token_limit"
+        },
+        "wander-217.json": {
+          "seed": 217,
+          "stop": "token_limit"
+        }
+      }
+    },
+    "notebook": {
+      "generations": 2,
+      "source": "fresh-base-touch.json"
+    }
+  },
+  "journal_generations": 21,
+  "journal_stops": {
+    "eos": 16,
+    "token_limit": 5
+  }
+}
