@@ -2,10 +2,10 @@
   "date": "2026-12-05 America/Chicago",
   "user_clarification": "Pretrained model + FRR world",
   "primary_goal": "Plan a persistent language/symbol exploration space alongside the preserved pretrained-model computational garden",
-  "status": "Paired practice improved clean equality; distractor and prior-task regressions limit the checkpoint",
-  "handoff": "explorations/language-garden-equality-practice-v1/REPORT.md",
+  "status": "Named-field practice failed on reserve; step 48 is archived for diagnosis",
+  "handoff": "explorations/language-garden-named-fields-v1/REPORT.md",
   "design_note": "evaluation/chosen-persistence-prototype-v1/REPORT.md",
-  "next_direction": "Train named-field contrasts with repetition held fixed and check prior-task retention before checkpoint selection",
+  "next_direction": "Practice the named comparison and stated-relation label mapping separately, then test composition and earlier-task retention",
   "parked": [
     "old retrieval benchmarks",
     "receipt-label studies",
@@ -20,7 +20,7 @@
   "candidate_turn": 38,
   "activation_scope": "research guidance, source inspection and design only; no resident-model or old-world change",
   "candidate_started": true,
-  "latest_report": "explorations/language-garden-equality-practice-v1/REPORT.md",
+  "latest_report": "explorations/language-garden-named-fields-v1/REPORT.md",
   "wind_down_note": "evaluation/chosen-persistence-continuation-v2/WIND_DOWN.md",
   "alternate_candidates": [
     {
@@ -600,6 +600,171 @@
     "archived_repetition_complete": {
       "parent": 11,
       "selected": 7
+    },
+    "activated": false,
+    "paused": true
+  },
+  "language_garden_named_fields": {
+    "path": "explorations/language-garden-named-fields-v1",
+    "parent_adapter_sha256": "cfe2c65f0f10e9c1330a1e14c8c483bccea6d969f1f066375d0c7528010f6b43",
+    "adapter_sha256": "3f28726af587ae53f8b4baa020954d40d8c905cc9116306b431870f2eb2eec00",
+    "step": 48,
+    "development_status": "qualified_on_development",
+    "reserve": {
+      "PARENT": {
+        "named": {
+          "families": 12,
+          "complete": 0,
+          "answers": 49,
+          "answer_total": 96,
+          "named_switch_complete": 1,
+          "named_switch_total": 48
+        },
+        "natural": {
+          "families": 6,
+          "complete": 0,
+          "layouts": 24,
+          "complete_layouts": 0,
+          "targeted": 16,
+          "determinate_direct": 24
+        },
+        "retention": {
+          "route": {
+            "families": 6,
+            "complete": 6,
+            "targeted": 6,
+            "reveal_correct": 12,
+            "visible_correct": 11,
+            "determinate_direct": 6,
+            "determinate_total": 6
+          },
+          "repeat": {
+            "families": 12,
+            "complete": 11,
+            "targeted": 11,
+            "reveal_correct": 24,
+            "visible_correct": 22,
+            "determinate_direct": 4,
+            "determinate_total": 6
+          }
+        }
+      },
+      "CONTINUATION": {
+        "named": {
+          "families": 12,
+          "complete": 0,
+          "answers": 46,
+          "answer_total": 96,
+          "named_switch_complete": 1,
+          "named_switch_total": 48
+        },
+        "natural": {
+          "families": 6,
+          "complete": 0,
+          "layouts": 24,
+          "complete_layouts": 0,
+          "targeted": 4,
+          "determinate_direct": 24
+        },
+        "retention": {
+          "route": {
+            "families": 6,
+            "complete": 6,
+            "targeted": 6,
+            "reveal_correct": 12,
+            "visible_correct": 12,
+            "determinate_direct": 6,
+            "determinate_total": 6
+          },
+          "repeat": {
+            "families": 12,
+            "complete": 8,
+            "targeted": 12,
+            "reveal_correct": 20,
+            "visible_correct": 20,
+            "determinate_direct": 4,
+            "determinate_total": 6
+          }
+        }
+      }
+    },
+    "scope_probe": {
+      "parent": {
+        "whole": {
+          "families": 6,
+          "complete": 0,
+          "answers": 24,
+          "answer_total": 48,
+          "named_switch_complete": 0,
+          "named_switch_total": 24
+        },
+        "scoped": {
+          "families": 6,
+          "complete": 0,
+          "answers": 25,
+          "answer_total": 48,
+          "named_switch_complete": 1,
+          "named_switch_total": 24
+        }
+      },
+      "selected": {
+        "whole": {
+          "families": 6,
+          "complete": 0,
+          "answers": 22,
+          "answer_total": 48,
+          "named_switch_complete": 0,
+          "named_switch_total": 24
+        },
+        "scoped": {
+          "families": 6,
+          "complete": 0,
+          "answers": 21,
+          "answer_total": 48,
+          "named_switch_complete": 0,
+          "named_switch_total": 24
+        }
+      }
+    },
+    "component_probe": {
+      "comparison": {
+        "calls": 32,
+        "correct": 0,
+        "named_pairs": 16,
+        "named_pairs_correct": 0,
+        "families": 4,
+        "families_correct": 0,
+        "by_relation": {
+          "same": {
+            "calls": 16,
+            "correct": 0
+          },
+          "different": {
+            "calls": 16,
+            "correct": 0
+          }
+        },
+        "caps": 0
+      },
+      "mapping": {
+        "calls": 32,
+        "correct": 16,
+        "named_pairs": 16,
+        "named_pairs_correct": 0,
+        "families": 4,
+        "families_correct": 0,
+        "by_relation": {
+          "same": {
+            "calls": 16,
+            "correct": 8
+          },
+          "different": {
+            "calls": 16,
+            "correct": 8
+          }
+        },
+        "caps": 0
+      }
     },
     "activated": false,
     "paused": true

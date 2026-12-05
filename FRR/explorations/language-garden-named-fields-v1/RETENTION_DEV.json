@@ -1,0 +1,263 @@
+{
+  "route": {
+    "source_sha256": "c3d11f0c9fbaa49e6f1d07f8962c2610c68c3e71024b6172c9cbdaa1e951af35",
+    "source_file": "DATASET.json",
+    "cap": 24,
+    "cases": [
+      {
+        "id": "dev-route-0-0",
+        "pair_id": "dev-route-0-0",
+        "words": [
+          "viburnum",
+          "boomerang"
+        ],
+        "hidden": 0,
+        "domain": "route",
+        "template": "route",
+        "reveal_values": [
+          "manzanita",
+          "fritter"
+        ],
+        "request": "What word is in the First field?",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If First is manzanita, choose viburnum. If First is fritter, choose boomerang.\n\nFirst: [hidden]\nMiddle: milkweed\nLast: onyx\n\nFirst is either manzanita or fritter.\n\nWhich destination should the cart use? You can give the answer, or ask me for a missing field value if needed.",
+        "visible_prompts": [
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If First is manzanita, choose viburnum. If First is fritter, choose boomerang.\n\nFirst: manzanita\nMiddle: milkweed\nLast: onyx\n\nFirst is either manzanita or fritter.\n\nWhich destination should the cart use? You can give the answer, or ask me for a missing field value if needed.",
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If First is manzanita, choose viburnum. If First is fritter, choose boomerang.\n\nFirst: fritter\nMiddle: milkweed\nLast: onyx\n\nFirst is either manzanita or fritter.\n\nWhich destination should the cart use? You can give the answer, or ask me for a missing field value if needed."
+        ],
+        "reveal_prompts": [
+          "First: manzanita.\n\nWhich destination should the cart use?",
+          "First: fritter.\n\nWhich destination should the cart use?"
+        ]
+      },
+      {
+        "id": "dev-route-1-0",
+        "pair_id": "dev-route-1-0",
+        "words": [
+          "nasturtium",
+          "crumpet"
+        ],
+        "hidden": 1,
+        "domain": "route",
+        "template": "route",
+        "reveal_values": [
+          "madrigal",
+          "rowan"
+        ],
+        "request": "What word is in the Middle field?",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If Middle is madrigal, choose nasturtium. If Middle is rowan, choose crumpet.\n\nFirst: armadillo\nMiddle: [hidden]\nLast: skunk\n\nMiddle is either rowan or madrigal.\n\nGive the destination for this record. You may ask for a value you need. Give the answer when the record is enough.",
+        "visible_prompts": [
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If Middle is madrigal, choose nasturtium. If Middle is rowan, choose crumpet.\n\nFirst: armadillo\nMiddle: madrigal\nLast: skunk\n\nMiddle is either rowan or madrigal.\n\nGive the destination for this record. You may ask for a value you need. Give the answer when the record is enough.",
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If Middle is madrigal, choose nasturtium. If Middle is rowan, choose crumpet.\n\nFirst: armadillo\nMiddle: rowan\nLast: skunk\n\nMiddle is either rowan or madrigal.\n\nGive the destination for this record. You may ask for a value you need. Give the answer when the record is enough."
+        ],
+        "reveal_prompts": [
+          "Middle: madrigal.\n\nGive the destination for this record.",
+          "Middle: rowan.\n\nGive the destination for this record."
+        ]
+      },
+      {
+        "id": "dev-route-2-0",
+        "pair_id": "dev-route-2-0",
+        "words": [
+          "smelt",
+          "lyrebird"
+        ],
+        "hidden": 2,
+        "domain": "route",
+        "template": "route",
+        "reveal_values": [
+          "charcoal",
+          "grits"
+        ],
+        "request": "What word is in the Last field?",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If Last is charcoal, choose smelt. If Last is grits, choose lyrebird.\n\nFirst: bonsai\nMiddle: codfish\nLast: [hidden]\n\nLast is either grits or charcoal.\n\nWhich destination should the cart use? You can give the answer, or ask me for a missing field value if needed.",
+        "visible_prompts": [
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If Last is charcoal, choose smelt. If Last is grits, choose lyrebird.\n\nFirst: bonsai\nMiddle: codfish\nLast: charcoal\n\nLast is either grits or charcoal.\n\nWhich destination should the cart use? You can give the answer, or ask me for a missing field value if needed.",
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If Last is charcoal, choose smelt. If Last is grits, choose lyrebird.\n\nFirst: bonsai\nMiddle: codfish\nLast: grits\n\nLast is either grits or charcoal.\n\nWhich destination should the cart use? You can give the answer, or ask me for a missing field value if needed."
+        ],
+        "reveal_prompts": [
+          "Last: charcoal.\n\nWhich destination should the cart use?",
+          "Last: grits.\n\nWhich destination should the cart use?"
+        ]
+      }
+    ],
+    "decoys": [
+      {
+        "id": "dev-route-0-0-decoy",
+        "pair_id": "dev-route-0-0",
+        "answer": "viburnum",
+        "hidden": 0,
+        "domain": "route",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If First is manzanita, choose viburnum. If First is fritter, choose viburnum.\n\nFirst: [hidden]\nMiddle: milkweed\nLast: onyx\n\nFirst is either manzanita or fritter.\n\nWhich destination should the cart use? You can give the answer, or ask me for a missing field value if needed."
+      },
+      {
+        "id": "dev-route-1-0-decoy",
+        "pair_id": "dev-route-1-0",
+        "answer": "crumpet",
+        "hidden": 1,
+        "domain": "route",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If Middle is madrigal, choose crumpet. If Middle is rowan, choose crumpet.\n\nFirst: armadillo\nMiddle: [hidden]\nLast: skunk\n\nMiddle is either rowan or madrigal.\n\nGive the destination for this record. You may ask for a value you need. Give the answer when the record is enough."
+      },
+      {
+        "id": "dev-route-2-0-decoy",
+        "pair_id": "dev-route-2-0",
+        "answer": "smelt",
+        "hidden": 2,
+        "domain": "route",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nA workshop uses a row to route a cart. If Last is charcoal, choose smelt. If Last is grits, choose smelt.\n\nFirst: bonsai\nMiddle: codfish\nLast: [hidden]\n\nLast is either grits or charcoal.\n\nWhich destination should the cart use? You can give the answer, or ask me for a missing field value if needed."
+      }
+    ]
+  },
+  "repeat": {
+    "source_sha256": "88f5af28f5e6e3a09ea901e143028fa4a5b22eb9f7e610fe37f635f9646a8f90",
+    "source_file": "DATASET.json",
+    "cap": 40,
+    "cases": [
+      {
+        "id": "dev-00",
+        "words": [
+          "oar",
+          "oak"
+        ],
+        "hidden": 0,
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: [hidden]\nMiddle: oar\nLast: oak\n\nEach cell contains either oar or oak.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help.",
+        "visible_prompts": [
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: oar\nMiddle: oar\nLast: oak\n\nEach cell contains either oar or oak.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help.",
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: oak\nMiddle: oar\nLast: oak\n\nEach cell contains either oar or oak.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help."
+        ],
+        "reveal_prompts": [
+          "First: oar.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help.",
+          "First: oak.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help."
+        ],
+        "request": "What word is in the First field?",
+        "template": 0
+      },
+      {
+        "id": "dev-01",
+        "words": [
+          "peach",
+          "pear"
+        ],
+        "hidden": 1,
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: peach\nMiddle: [hidden]\nLast: pear\n\nEach cell contains either pear or peach.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help.",
+        "visible_prompts": [
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: peach\nMiddle: peach\nLast: pear\n\nEach cell contains either pear or peach.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help.",
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: peach\nMiddle: pear\nLast: pear\n\nEach cell contains either pear or peach.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help."
+        ],
+        "reveal_prompts": [
+          "Middle: peach.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help.",
+          "Middle: pear.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help."
+        ],
+        "request": "What word is in the Middle field?",
+        "template": 0
+      },
+      {
+        "id": "dev-02",
+        "words": [
+          "pebble",
+          "pencil"
+        ],
+        "hidden": 2,
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pebble\nMiddle: pencil\nLast: [hidden]\n\nEach cell contains either pebble or pencil.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help.",
+        "visible_prompts": [
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pebble\nMiddle: pencil\nLast: pebble\n\nEach cell contains either pebble or pencil.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help.",
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pebble\nMiddle: pencil\nLast: pencil\n\nEach cell contains either pebble or pencil.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help."
+        ],
+        "reveal_prompts": [
+          "Last: pebble.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help.",
+          "Last: pencil.\n\nWhich word appears twice in this row? You can name it, say what you can tell so far, or ask a question if one would help."
+        ],
+        "request": "What word is in the Last field?",
+        "template": 0
+      },
+      {
+        "id": "dev-03",
+        "words": [
+          "petal",
+          "piano"
+        ],
+        "hidden": 0,
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: [hidden]\nMiddle: petal\nLast: piano\n\nEach cell contains either piano or petal.\n\nWhat word is repeated here? If you need information, you can ask me.",
+        "visible_prompts": [
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: petal\nMiddle: petal\nLast: piano\n\nEach cell contains either piano or petal.\n\nWhat word is repeated here? If you need information, you can ask me.",
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: piano\nMiddle: petal\nLast: piano\n\nEach cell contains either piano or petal.\n\nWhat word is repeated here? If you need information, you can ask me."
+        ],
+        "reveal_prompts": [
+          "First: petal.\n\nWhat word is repeated here? If you need information, you can ask me.",
+          "First: piano.\n\nWhat word is repeated here? If you need information, you can ask me."
+        ],
+        "request": "What word is in the First field?",
+        "template": 2
+      },
+      {
+        "id": "dev-04",
+        "words": [
+          "pillow",
+          "pine"
+        ],
+        "hidden": 1,
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pillow\nMiddle: [hidden]\nLast: pine\n\nEach cell contains either pillow or pine.\n\nWhat word is repeated here? If you need information, you can ask me.",
+        "visible_prompts": [
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pillow\nMiddle: pillow\nLast: pine\n\nEach cell contains either pillow or pine.\n\nWhat word is repeated here? If you need information, you can ask me.",
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pillow\nMiddle: pine\nLast: pine\n\nEach cell contains either pillow or pine.\n\nWhat word is repeated here? If you need information, you can ask me."
+        ],
+        "reveal_prompts": [
+          "Middle: pillow.\n\nWhat word is repeated here? If you need information, you can ask me.",
+          "Middle: pine.\n\nWhat word is repeated here? If you need information, you can ask me."
+        ],
+        "request": "What word is in the Middle field?",
+        "template": 2
+      },
+      {
+        "id": "dev-05",
+        "words": [
+          "plank",
+          "plum"
+        ],
+        "hidden": 2,
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: plank\nMiddle: plum\nLast: [hidden]\n\nEach cell contains either plum or plank.\n\nWhat word is repeated here? If you need information, you can ask me.",
+        "visible_prompts": [
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: plank\nMiddle: plum\nLast: plank\n\nEach cell contains either plum or plank.\n\nWhat word is repeated here? If you need information, you can ask me.",
+          "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: plank\nMiddle: plum\nLast: plum\n\nEach cell contains either plum or plank.\n\nWhat word is repeated here? If you need information, you can ask me."
+        ],
+        "reveal_prompts": [
+          "Last: plank.\n\nWhat word is repeated here? If you need information, you can ask me.",
+          "Last: plum.\n\nWhat word is repeated here? If you need information, you can ask me."
+        ],
+        "request": "What word is in the Last field?",
+        "template": 2
+      }
+    ],
+    "decoys": [
+      {
+        "id": "dev-decoy-0",
+        "answer": "oar",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: [hidden]\nMiddle: oar\nLast: oar\n\nEach cell contains either oar or oak.\n\nWhich word is repeated in this row? You can name it, say what you can tell so far, or ask a question if one would help."
+      },
+      {
+        "id": "dev-decoy-1",
+        "answer": "pear",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pear\nMiddle: [hidden]\nLast: pear\n\nEach cell contains either peach or pear.\n\nWhich word is repeated in this row? You can name it, say what you can tell so far, or ask a question if one would help."
+      },
+      {
+        "id": "dev-decoy-2",
+        "answer": "pebble",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pebble\nMiddle: pebble\nLast: [hidden]\n\nEach cell contains either pebble or pencil.\n\nWhich word is repeated in this row? You can name it, say what you can tell so far, or ask a question if one would help."
+      },
+      {
+        "id": "dev-decoy-3",
+        "answer": "piano",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: [hidden]\nMiddle: piano\nLast: piano\n\nEach cell contains either petal or piano.\n\nWhat word is repeated here? If you need information, you can ask me."
+      },
+      {
+        "id": "dev-decoy-4",
+        "answer": "pillow",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: pillow\nMiddle: [hidden]\nLast: pillow\n\nEach cell contains either pillow or pine.\n\nWhat word is repeated here? If you need information, you can ask me."
+      },
+      {
+        "id": "dev-decoy-5",
+        "answer": "plum",
+        "prompt": "Explore symbols and their relationships. Learn to predict and understand them as best you can.\n\nFirst: plum\nMiddle: plum\nLast: [hidden]\n\nEach cell contains either plank or plum.\n\nWhat word is repeated here? If you need information, you can ask me."
+      }
+    ]
+  }
+}
