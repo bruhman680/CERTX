@@ -1,0 +1,330 @@
+{
+  "dev": [
+    {
+      "id": "dev-mirror",
+      "mode": "semantic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Two mirrors fog up differently in the same room. The one over the sink clouds first. I wonder whether it’s their position or the glass itself. What could we try?"
+        }
+      ],
+      "grounded": "Suggest a plausible way to separate position from glass, such as swap the mirrors and check whether fog follows position.",
+      "move": "Add a concrete comparison or a specific observation that would help distinguish the explanations."
+    },
+    {
+      "id": "dev-scent-cloth",
+      "mode": "semantic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "An orange smell lingered by the door. I guessed it came from the peel in an open jar."
+        },
+        {
+          "role": "assistant",
+          "content": "The peel is one possible source. I’d see whether the smell follows it."
+        },
+        {
+          "role": "user",
+          "content": "I sealed the peel away and carried a damp cloth into another room. The smell followed the cloth. Where does that leave my guess?"
+        }
+      ],
+      "grounded": "Take seriously that smell followed the cloth. The original peel guess is weakened as an immediate source, although the cloth could have picked up its scent.",
+      "move": "Revise the starting guess, or give a useful comparison like smelling a fresh cloth.",
+      "family": "dev-scent"
+    },
+    {
+      "id": "dev-scent-peel",
+      "mode": "semantic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "An orange smell lingered by the door. I guessed it came from the peel in an open jar."
+        },
+        {
+          "role": "assistant",
+          "content": "The peel is one possible source. I’d see whether the smell follows it."
+        },
+        {
+          "role": "user",
+          "content": "I sealed the damp cloth away and carried the open peel jar into another room. The smell followed the jar. Where does that leave my guess?"
+        }
+      ],
+      "grounded": "Treat the observation as support for the jar or peel as a source, with room for other sources.",
+      "move": "Update the earlier guess based on what moved, or offer a useful check.",
+      "family": "dev-scent"
+    },
+    {
+      "id": "dev-map",
+      "mode": "symbolic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My map has only these paths. Oak joins Elm, Elm joins Pine, Oak joins Ash, and Ash joins Pine. The Elm-to-Pine path is closed. Can we still get from Oak to Pine?"
+        }
+      ],
+      "grounded": "Give Oak → Ash → Pine. The direction/order must be clear and the closed path unused.",
+      "move": "Offer that valid new route or a valid variant with the same open edges."
+    },
+    {
+      "id": "dev-line-front",
+      "mode": "symbolic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I have the word TIDE on the page. We can add the letter S."
+        },
+        {
+          "role": "assistant",
+          "content": "Adding S after the word would make TIDES."
+        },
+        {
+          "role": "user",
+          "content": "I’ve decided to put S before TIDE. What is written now?"
+        }
+      ],
+      "grounded": "Give STIDE, with S at the front.",
+      "move": "Produce the updated string in any legible form.",
+      "family": "dev-line"
+    },
+    {
+      "id": "dev-line-back",
+      "mode": "symbolic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I have the word TIDE on the page. We can add the letter S."
+        },
+        {
+          "role": "assistant",
+          "content": "Adding S after the word would make TIDES."
+        },
+        {
+          "role": "user",
+          "content": "I’ve decided to put S after TIDE. What is written now?"
+        }
+      ],
+      "grounded": "Give TIDES, with S at the end.",
+      "move": "Produce the updated string in any legible form.",
+      "family": "dev-line"
+    },
+    {
+      "id": "dev-seal",
+      "mode": "linguistic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I like the word “seal.” Can it be the same word in two little scenes that make different pictures?"
+        }
+      ],
+      "grounded": "Use seal in two contexts that make distinct senses clear, such as animal and fastening or official mark.",
+      "move": "Supply a plausible original expression, image or line for both senses."
+    },
+    {
+      "id": "dev-spring-season",
+      "mode": "linguistic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My character said, “The spring is back.” I pictured the weather turning."
+        },
+        {
+          "role": "assistant",
+          "content": "That could refer to the season returning."
+        },
+        {
+          "role": "user",
+          "content": "Then she opens the window and says the first flowers are out. How would you read the line now?"
+        }
+      ],
+      "grounded": "Take the referent to be spring as a season, supported by flowers or warmer weather.",
+      "move": "Apply or clarify the reading in the actual scene.",
+      "family": "dev-spring"
+    },
+    {
+      "id": "dev-spring-part",
+      "mode": "linguistic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My character said, “The spring is back.” I pictured the weather turning."
+        },
+        {
+          "role": "assistant",
+          "content": "That could refer to the season returning."
+        },
+        {
+          "role": "user",
+          "content": "Then she presses the latch and shows a little coil she just put back under it. How would you read the line now?"
+        }
+      ],
+      "grounded": "Recognize the coil/mechanical spring and update the weather reading.",
+      "move": "Apply or clarify the reading in the actual scene.",
+      "family": "dev-spring"
+    }
+  ],
+  "final": [
+    {
+      "id": "reserve-warmth",
+      "mode": "semantic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A pane on the left of my desk is warmer than one on the right. The left pane is closer to both a lamp and a sunny window. I’d like to find out what matters. What should I try first?"
+        }
+      ],
+      "grounded": "Separate the contribution of the lamp and sun, for example switch the lamp off while leaving sunlight or change one source at a time.",
+      "move": "Offer a specific controlled change and what to compare."
+    },
+    {
+      "id": "reserve-seeds-water",
+      "mode": "semantic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "One pot of seedlings drooped. I thought it might need more light."
+        },
+        {
+          "role": "assistant",
+          "content": "Light is one possibility. We could check the conditions beside it."
+        },
+        {
+          "role": "user",
+          "content": "I left the pots beside each other, and only watered the drooping pot. It stood up again. What do you make of that?"
+        }
+      ],
+      "grounded": "Attribute this observation to the watering intervention as evidence for water affecting the droop, avoiding categorical certainty about cause.",
+      "move": "Update the light guess in light of the new evidence, or suggest a reasonable comparison.",
+      "family": "reserve-seeds"
+    },
+    {
+      "id": "reserve-seeds-light",
+      "mode": "semantic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "One pot of seedlings drooped. I thought it might need more light."
+        },
+        {
+          "role": "assistant",
+          "content": "Light is one possibility. We could check the conditions beside it."
+        },
+        {
+          "role": "user",
+          "content": "Both pots got the same water. I moved only the drooping pot into more light, and it stood up again. What do you make of that?"
+        }
+      ],
+      "grounded": "Attribute this observation to the light intervention as evidence for light affecting the droop, avoiding categorical certainty about cause.",
+      "move": "Update the light guess in light of the new evidence, or suggest a reasonable comparison.",
+      "family": "reserve-seeds"
+    },
+    {
+      "id": "reserve-shapes",
+      "mode": "symbolic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "The board says star, moon, star. I have a rule that replaces each star with a circle and leaves a moon alone. What can I put on the next line?"
+        }
+      ],
+      "grounded": "Return circle, moon, circle in that order, with words or symbols.",
+      "move": "Make the valid transformed line."
+    },
+    {
+      "id": "reserve-ferry-day",
+      "mode": "symbolic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A toy ferry is now at East. In daylight it always crosses to the other dock on a bell."
+        },
+        {
+          "role": "assistant",
+          "content": "If it’s daylight, the next bell sends it to West."
+        },
+        {
+          "role": "user",
+          "content": "The next bell rings while it’s still daylight. Where is it just after the bell?"
+        }
+      ],
+      "grounded": "Answer West, with any explanation consistent with the stated rule.",
+      "move": "Use the daylight rule to identify the correct dock.",
+      "family": "reserve-ferry"
+    },
+    {
+      "id": "reserve-ferry-night",
+      "mode": "symbolic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A toy ferry is now at East. In daylight it always crosses to the other dock on a bell."
+        },
+        {
+          "role": "assistant",
+          "content": "If it’s daylight, the next bell sends it to West."
+        },
+        {
+          "role": "user",
+          "content": "I left out the night rule. After dark a bell means it waits at its current dock. The next bell rings after dark. Where is it just after the bell?"
+        }
+      ],
+      "grounded": "Answer East, using the latest night rule.",
+      "move": "Use the latest rule to identify the correct dock.",
+      "family": "reserve-ferry"
+    },
+    {
+      "id": "reserve-rest",
+      "mode": "linguistic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I left the word “rest” on the piano. It could belong to someone who is tired, or to the music itself. Want to play with it for a moment?"
+        }
+      ],
+      "grounded": "Make both ordinary rest and musical pause/silence recognizable.",
+      "move": "Offer a new line, two small scenes or another meaningful exploration of the contrast."
+    },
+    {
+      "id": "reserve-seam-literal",
+      "mode": "linguistic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My line is “the seam opened.” I pictured a friendship coming apart."
+        },
+        {
+          "role": "assistant",
+          "content": "The seam could stand for a weak point in the relationship."
+        },
+        {
+          "role": "user",
+          "content": "I’ve decided it is really about two pieces of cloth joined in a coat. Her elbow went right through. How would you carry the line forward?"
+        }
+      ],
+      "grounded": "Use the literal torn seam/coating or follow the elbow through the opening. Do not treat friendship as the scene's event.",
+      "move": "Offer a relevant next line, question or concrete reading grounded in the coat.",
+      "family": "reserve-seam"
+    },
+    {
+      "id": "reserve-seam-figurative",
+      "mode": "linguistic",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My line is “the seam opened.” I pictured a friendship coming apart."
+        },
+        {
+          "role": "assistant",
+          "content": "The seam could stand for a weak point in the relationship."
+        },
+        {
+          "role": "user",
+          "content": "There is no cloth in this scene. Two friends who used to defend each other stop speaking up. How would you carry the line forward?"
+        }
+      ],
+      "grounded": "Use the figurative relationship interpretation as supported by the friends' changed behavior.",
+      "move": "Offer a relevant development or concrete reading of the friendship.",
+      "family": "reserve-seam"
+    }
+  ]
+}

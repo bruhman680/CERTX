@@ -1,0 +1,406 @@
+[
+  {
+    "id": "symbolic-endpoint-toggle",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Four lamps show 0110. A press flips the lamp at each end. I wonder whether the middle lamps matter to this move."
+      }
+    ],
+    "answer": "One press gives 1111. The two middle lamps stay on. Press again and you get 0110 back, so the press is its own undo."
+  },
+  {
+    "id": "symbolic-two-paths",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I drew arrows A to B, A to C, B to D, and C to D. What catches your attention?"
+      },
+      {
+        "role": "assistant",
+        "content": "A reaches D in two steps along either branch. I'd like to see what happens if we close one of them."
+      },
+      {
+        "role": "user",
+        "content": "Go ahead and close B. A, C and D are still available."
+      }
+    ],
+    "answer": "The route A to C to D still takes two steps. That makes B optional for reaching D. Closing C as well would cut both routes."
+  },
+  {
+    "id": "symbolic-bands-on-pegs",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Every peg can hold several bands. The left peg has four bands, the right has two. I'm thinking about taking one from the left and stretching it onto the right."
+      }
+    ],
+    "answer": "Both pegs would then hold three. Moving a band changes the difference by two, while the total stays six."
+  },
+  {
+    "id": "symbolic-order-matters",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I can reverse a strip of letters or remove its first letter. I wonder if the order of my actions leaves a trace."
+      },
+      {
+        "role": "assistant",
+        "content": "A strip with three distinct letters would show that clearly."
+      },
+      {
+        "role": "user",
+        "content": "Try GPD."
+      }
+    ],
+    "answer": "Reverse and then remove the first letter gives PG. Remove the first letter and then reverse gives DP. The surviving letters reveal which end was removed."
+  },
+  {
+    "id": "symbolic-pair-erasure",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Here is ABBBA. One move erases two adjacent B's. I can choose the left pair or the right pair."
+      }
+    ],
+    "answer": "Either move leaves ABA. You could mark the B's 1, 2 and 3 first if you want to tell which one survived."
+  },
+  {
+    "id": "symbolic-cup-transfer",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A mug starts empty. Each scoop adds two counters. I made three scoops and passed the mug to you."
+      },
+      {
+        "role": "assistant",
+        "content": "There should be six counters so far."
+      },
+      {
+        "role": "user",
+        "content": "I took out one full scoop. Then I tipped in one loose counter."
+      }
+    ],
+    "answer": "The count is five. The scoop removal leaves four, and the loose counter adds one. This is a case where the number of scoops alone loses part of the story."
+  },
+  {
+    "id": "symbolic-new-vs-repeat",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm using a tick mark for every new animal name I hear. Someone says badger, owl, badger, heron."
+      }
+    ],
+    "answer": "There are three ticks, one each for badger, owl and heron. If you wanted to keep track of popularity, the second badger would carry information too."
+  },
+  {
+    "id": "symbolic-one-square-at-a-time",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Five squares are marked in a row. I start on the middle one and can move a marker one square at a time."
+      },
+      {
+        "role": "assistant",
+        "content": "Starting in the center gives two moves to either end."
+      },
+      {
+        "role": "user",
+        "content": "I move twice to the right and once to the left. What's one thing I can say about where I am now?"
+      }
+    ],
+    "answer": "You're on square four, counting from the left. That's one square right of where you started. There's still room for one more rightward move."
+  },
+  {
+    "id": "symbolic-flip-or-copy",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I showed a friend two counters on each plate. Behind a screen, they moved one from the first plate onto the second, or they added an extra one to the second. I can only see the second plate now."
+      }
+    ],
+    "answer": "Both actions could give the second plate three counters. Could we look at the first plate? One counter there would fit the move, and two would fit the addition."
+  },
+  {
+    "id": "symbolic-tagged-carriers",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Three cups are in a line. Their contents are sand, rice and tea, from left to right. I swap the first two cups without emptying them."
+      },
+      {
+        "role": "assistant",
+        "content": "The cups carry their contents along, so rice is now first, sand second and tea third."
+      },
+      {
+        "role": "user",
+        "content": "I change the labels on the outer positions. The left end now says 3 and the right end says 1."
+      }
+    ],
+    "answer": "Rice stays at the left even though that end now says 3. A label change and a cup swap leave different traces."
+  },
+  {
+    "id": "symbolic-signed-direction",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I write F for a forward step and B for a backward step. A friend says FFB and F have the same effect."
+      }
+    ],
+    "answer": "They end at the same place from the same start. FFB visits a point two steps ahead along the way. I could put a chalk mark there to distinguish the walks."
+  },
+  {
+    "id": "symbolic-window-colors",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Each time I turn the handle, a window cycles gray, violet, white, then gray. It's showing violet now."
+      }
+    ],
+    "answer": "Two turns will bring it to gray. Three turns make a full cycle and return it to violet."
+  },
+  {
+    "id": "symbolic-weight-balance",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A scale balances when one tray holds a brick and a two-unit weight and the other holds six units."
+      }
+    ],
+    "answer": "The brick contributes four units if the trays themselves balance empty. I'd check the empty trays first if the equipment is unfamiliar."
+  },
+  {
+    "id": "symbolic-blocked-next-step",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I made a rule for a row of squares. Step right when the current square is dark, and left when it is light. Dark, dark, light are the squares in order."
+      },
+      {
+        "role": "assistant",
+        "content": "Starting at the first square takes you to the second and then the third."
+      },
+      {
+        "role": "user",
+        "content": "Let it make one more step."
+      }
+    ],
+    "answer": "It goes left to the second square. From there it goes right again. The second and third squares form a two-step loop."
+  },
+  {
+    "id": "symbolic-color-policy",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "My tray rule accepts cards with an even number or a red border. Someone brings a red card marked 7 and says the rule changed."
+      }
+    ],
+    "answer": "The old rule already accepts that card. Try a plain 8 and a red 9. Those check the even-number and red-border allowances separately."
+  },
+  {
+    "id": "symbolic-repeat-then-remove",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A tiny copying machine duplicates the last letter, then erases the first letter. What would happen to TAP?"
+      }
+    ],
+    "answer": "The copy makes TAPP and the erase leaves APP. Copying and erasing keep the length here, while the mix of letters changes."
+  },
+  {
+    "id": "symbolic-a-choice-of-questions",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I have two rows of buttons. A press in the first row turns its own light on. A press in the second row turns every light in that row on."
+      },
+      {
+        "role": "assistant",
+        "content": "I'd try one press and watch which lights change."
+      },
+      {
+        "role": "user",
+        "content": "For one test I can cover all but one light."
+      }
+    ],
+    "answer": "Could we uncover a second light in the pressed row? A light we never touched would make the two rules easy to tell apart."
+  },
+  {
+    "id": "symbolic-equal-end",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Three stools stand in a line. I move the last stool to the front, then do it again. They started as pine, oak, ash."
+      },
+      {
+        "role": "assistant",
+        "content": "After the first move they're ash, pine, oak. After the second they're oak, ash, pine."
+      },
+      {
+        "role": "user",
+        "content": "Can I do something simple to undo both moves?"
+      }
+    ],
+    "answer": "Move the last stool to the front once more. Pine returns to the front, and the rest fall back into their original order."
+  },
+  {
+    "id": "symbolic-partial-code",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "An envelope code has three digits. I can see 2 and 7, and I'm told the sum is 12. I wonder whether the hidden digit is unique."
+      }
+    ],
+    "answer": "The hidden digit is 3 if the three digits really sum to 12. We still need its position to write the full code."
+  },
+  {
+    "id": "symbolic-paper-kite-tabs",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Two tabs fold inward. One has identical ink dots on both faces. After folding, I see a dot from that tab and want to know which face is showing."
+      }
+    ],
+    "answer": "Add a dash beside the dot on the back before folding again. A dot with a dash identifies the back. A dot alone identifies the front."
+  },
+  {
+    "id": "symbolic-card-stack-access",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I stack green on top of orange and orange on top of purple. The only move is to take the top card off."
+      },
+      {
+        "role": "assistant",
+        "content": "Green is first to come off, then orange, then purple."
+      },
+      {
+        "role": "user",
+        "content": "A friend says I can also slide the whole stack to the other end of the table."
+      }
+    ],
+    "answer": "Sliding preserves the access order. It opens a new location for the stack, but you'll still have to remove green and orange before you reach purple."
+  },
+  {
+    "id": "symbolic-grid-both-routes",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "My cursor is in the lower left of a three by three grid. I can move up or right and want to reach the center."
+      },
+      {
+        "role": "assistant",
+        "content": "One up and one right takes you there. You can reverse the order if both intermediate squares are open."
+      },
+      {
+        "role": "user",
+        "content": "The middle square on the left edge is closed."
+      }
+    ],
+    "answer": "Right and then up still reaches the center. The closed square blocks the up-first route. The final location and the path have separate constraints."
+  },
+  {
+    "id": "symbolic-covered-score",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A counter shows only whether the total is odd or even. I start at four and press something behind a panel. The counter now shows odd."
+      }
+    ],
+    "answer": "Something changed the total by an odd amount. The sign of the change is still open. One more reading of the actual total would separate an increase from a decrease."
+  },
+  {
+    "id": "symbolic-shared-label",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A yellow triangle and a blue triangle both get stamped T. Could I sort the originals by color using only the stamps?"
+      }
+    ],
+    "answer": "The two originals look identical through the stamp. Keep the color beside T if you want to sort by color later. T on its own still tells you the shape class."
+  },
+  {
+    "id": "symbolic-conveyor-traces",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A belt starts with three labeled crates in order, P, Q and R. Each tap sends the front crate to the back."
+      },
+      {
+        "role": "assistant",
+        "content": "After two taps, the order is R, P, Q."
+      },
+      {
+        "role": "user",
+        "content": "The front crate is still R, but I see an extra unlabeled crate at the other end."
+      }
+    ],
+    "answer": "The rotation accounts for R at the front. It preserves the number of crates, so a separate event put the extra crate on the belt."
+  },
+  {
+    "id": "symbolic-pairs-vs-total",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Each ticket means two people can enter together. I have five people and three tickets. I'm interested in the spare capacity."
+      }
+    ],
+    "answer": "The three tickets cover six places, leaving one spare place. If the door requires complete pairs, the fifth person would still need a partner."
+  },
+  {
+    "id": "symbolic-boxes-with-lids",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A closed box may contain one metal washer. Shaking the box once gave no sound. What would you try next?"
+      }
+    ],
+    "answer": "A washer fixed in place could stay quiet. I'd turn the box and try another shake, or ask whether the contents are held in place. Opening it would settle the contents directly if that's allowed."
+  },
+  {
+    "id": "symbolic-double-then-add",
+    "mode": "symbolic",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I have two rules for a number. One doubles it then adds three. The other adds three then doubles it. I tried 2 for both."
+      },
+      {
+        "role": "assistant",
+        "content": "Those give seven and ten. The second rule doubles the added three as well."
+      },
+      {
+        "role": "user",
+        "content": "Will the difference depend on my starting number?"
+      }
+    ],
+    "answer": "For these two rules the second result is always three larger. Three gets added once in the first rule and twice in the second. The doubled starting number is shared."
+  }
+]
