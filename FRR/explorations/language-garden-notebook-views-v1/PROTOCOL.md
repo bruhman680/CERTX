@@ -1,0 +1,7 @@
+# Wandering from two notebook views
+
+Start from entry 020 of the timeline of wonderings. Carry the exact prior dialogue into one reference turn. In a second view the visitor makes a short notebook note from that page, and the model's earlier question appears as an exact excerpt. Keep the two views separate. Save the full timeline and the explicit rendering of the shorter view.
+
+Give both views the same new wondering. Use the same pinned SmolLM2 base, native chat, greedy decoder, and 192-token allowance. The reference is one detached reply. Continue the shorter view as a live visit, with a small series of visitor turns suited to what the model actually says. A visitor can wonder, play with meaning or a symbol, answer a question, or leave a pause. The visitor supplies no evaluation task or required subject. An explicit request to stop ends the exchange. Keep visits and any resulting observations in the record.
+
+For the shared wondering, a changed reply is a change in behavior under the two exact views. Length, wording, and which parts of the old dialogue are present change together. Follow-up turns are conversational. Pay particular attention to a specific thought the model adds and whether it develops that thought when the visitor leaves it space. Log the origin of the idea and distinguish questions and imagined suggestions from observed physical facts. Keep assessment outside the model's context.
