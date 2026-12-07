@@ -20,7 +20,7 @@ The model often restated a detail from the current passage and kept returning to
 
 All four arms retained the same preferred action on every one of the 48 scoring cases. They agreed on one successful mirrored pair, the boat-hook case in clear context with the original rule order. Reversing the order changed that result for all arms. Across the inherited pairs the median absolute fixed-action preference was about 0.251 nats per token, while the median sensitivity to the mapping was about 0.024. The small candidate shifts fit inside that much larger gap.
 
-The MLP copy's one changed open reply swapped part of a restatement in the loom story. Both versions ended within the reply budget before choosing an action. The earlier recovery on the ferry prompt remains a specific effect. These fresh cases provide a stronger account of the three updates at their saved sizes, with the largest observable movement in the MLP copy and the same action preferences across all four checkpoints. The live visit used the inherited checkpoint.
+The MLP copy's one changed open reply swapped part of a restatement in the loom story. Both versions reached the 40-token cap before choosing an action. The earlier recovery on the ferry prompt remains a specific effect. These fresh cases provide a stronger account of the three updates at their saved sizes, with the largest observable movement in the MLP copy and the same action preferences across all four checkpoints. The live visit used the inherited checkpoint.
 
 ## Story and replies
 
