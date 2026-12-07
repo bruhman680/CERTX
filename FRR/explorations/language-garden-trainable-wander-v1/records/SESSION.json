@@ -1,0 +1,35 @@
+{
+  "anchor": "entry-191",
+  "anchor_commit": "e79443842164134a4cd143d0b1d6a5a0a966981a",
+  "anchor_sha256": "2ae3c88495c020c21fbfea8ba0f0a84930119ace5b215b1fb15a3a84782e7254",
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "base_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+  "context": "fresh opening after the saved anchor and unabridged dialogue in this visit",
+  "live_settings": {
+    "do_sample": true,
+    "temperature": 0.75,
+    "top_p": 0.9,
+    "top_k": 0
+  },
+  "base_seed": 157330,
+  "cap": 192,
+  "visit_length": 15,
+  "updates_at_live_turns": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "learning_rate": 3e-05,
+  "trainable_parameters": [
+    "model.layers.29.mlp.down_proj.weight",
+    "model.norm.weight"
+  ],
+  "objective": "causal next token on visitor passages alone",
+  "sources": {
+    "wander.py": "0ea24074edf817e24d1fb648c4cbc7ba76aca13b07fbe4b5a59eb8154df5eec7",
+    "QUEUE.json": "1123323e2e5cf73c6a712d8b9f2e9c05ed9eaf110906b5f00dbbdc01d4d8b135",
+    "PROBE.json": "b24df92a97a3ea926136045ad399c6f78e9cdc0af459dccd14cf061f6d9a73b7"
+  }
+}
