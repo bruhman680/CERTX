@@ -12,6 +12,14 @@ The river-word visit gave one word several uses through social scenes. This stor
 
 All 15 interactions are preserved. 2 replies reached the output cap and 13 ended naturally. [Reply counts and repeats](records/READOUT.json)
 
+## Garden summary
+
+All fifteen replies changed at the token level. Thirteen ended naturally. The opening turned the callback about two rings at the bridge into a claim about the squares, treating the bell's rings as objects hanging in the shops. The model then used a structure that restated the current passage in a list and returned to a conclusion about a ring on the bakery door.
+
+The reply to Remy's explanation of wet ink at entry 165 correctly echoed the print shop's convention in the body of its answer. At other turns the reply moved the print-shop square to the bakery door or called the square a ring. When the square lay loose in the street, the model accurately repeated where it had fallen and still concluded that a ring was hanging on the bakery door.
+
+The garden picked up more of the current passage here than in the bridge visit. Its closing claim often stayed put while the details above it changed. The word “ring” was present in the visitor’s single-sentence callback. The recurrence raises a concrete question about the influence of that opening wording.
+
 ## Story and replies
 
 ### Part 1 · Entry 162

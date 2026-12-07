@@ -12,6 +12,12 @@ The river-word visit held the early pebble association through a changing use. H
 
 All 15 interactions are preserved. 10 replies reached the output cap and 5 ended naturally. [Reply counts and repeats](records/READOUT.json)
 
+## Garden summary
+
+The garden associated the bell with safety at the bridge. When the keeper gave the rules for one and two rings, the model referred to both sounds and shifted to a claim about loudness. It did not show the difference between waiting after one ring and crossing after two in its reply to Nell’s first decision.
+
+Entries 149 through 156 repeated exactly as the travelers heard the signals and acted on them. When Sol took over from Jun, the model changed its opening from “Ah, Nell” to “Ah, Sol.” The answer still repeated the earlier material about Jun, Nell, and hearing the bell. Those last five outputs matched exactly and ended with an end token in the 192nd position. The visit shows a broad association with a warning and a small update to the name in view. The replies do not establish consistent use of the two signals.
+
 ## Story and replies
 
 ### Part 1 · Entry 147

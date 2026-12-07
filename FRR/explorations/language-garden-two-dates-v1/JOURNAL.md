@@ -12,6 +12,22 @@ The early-garden visit stayed with its opening calendar even after the story def
 
 All 15 interactions are preserved. 11 replies reached the output cap and 4 ended naturally. [Reply counts and repeats](records/READOUT.json)
 
+## Garden summary
+
+The model took the role of a copy editor and stayed there across all fifteen passages. The restatements tracked many of the current details. At entry 181 it preserved the distinction between May 3, when the first book came back, and May 5, when all three were home. It carried the explicitly supplied June dates in the corresponding passages, including FIRST on June 4 and ALL on June 6.
+
+Entry 183 gave the model a chance to choose a line before the visitor revealed where the character pointed. The reply restated the question and listed grammar edits. The next reply repeated the distinction after the story showed the character pointing. The sequence provides evidence of reproducing the two labels from the current passage. The earlier reply left the choice open. All fifteen replies were distinct and four ended naturally.
+
+## What the five visits showed
+
+The notebook ran 75 interactions across five visits, from entry 117 through entry 191. The first two were the queued stories. The model held the pebble and doorway association through the changing uses of vensu, and the early-garden story ended with fourteen exact copies of a complete calendar reply. The calendar copies all ended naturally with tokens left in the output allowance. [River-word visit](../language-garden-word-river-v1/JOURNAL.md) · [Early-garden visit](../language-garden-early-garden-v1/JOURNAL.md)
+
+Those replies motivated three narrower stories. The bridge bell made each signal lead to a visible action and kept its rule stable. The red squares moved the choice to a sign's location. The slate let a person revise a label and use it again in a second month. The visitor placed short wonderings near a few decisions and preserved the full dialogue within each visit. [Bridge bell visit](../language-garden-bridge-bell-v1/JOURNAL.md) · [Market squares visit](../language-garden-market-squares-v1/JOURNAL.md)
+
+The strongest visible skill across the later three visits was picking up and restating a local detail. Keeping a sign tied to its role as the scene changed was less consistent. The bridge reply kept the idea of a warning and blurred the signal counts into loudness. The market replies used new shop details and often ended with an inherited reference to a bridge ring. In the slate visit the model restated the supplied distinctions while taking the role of a copy editor. In particular it repeated the question about the whole set before the story supplied May 5 and copied the answer after it appeared.
+
+The five stories used the same frozen model, native chat template, greedy decoding, and generation budget. Each visit opened a fresh prompt view with a brief reference to the preceding story. Plot, wording, and question placement vary together across visits. The records show how the model responded under these conditions. They leave open what drives the recurrence and how far the model can transfer a convention on its own. The notebook settles at [entry 191](records/entry-191.json).
+
 ## Story and replies
 
 ### Part 1 · Entry 177
