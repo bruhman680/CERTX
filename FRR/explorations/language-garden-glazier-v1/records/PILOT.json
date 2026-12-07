@@ -1,0 +1,1469 @@
+{
+  "anchor_commit": "36c91e416ea7516aa85f6e67faf636167566b77e",
+  "anchor": "entry-206",
+  "anchor_sha256": "06cdb68a26d63fa980af0052306a964e65b6f9c7acc45610539bfa2925b420f1",
+  "inherited_weights_sha256": "164bee501395be1482d507fb69813dd67771754790a9dd5727ffbeed9c90cf1e",
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "source_hashes": {
+    "slice_pilot.py": "e6ad4a773a159cdd818a3f5922f38e22bb352354b51f6de0db35f426027b0ef7",
+    "FAMILIES.json": "ae87c40898cd000b1b18682dc4c2eb16098613193fc5b8d7576dd9a47534aafd"
+  },
+  "learning_rate": 3e-05,
+  "gradient_clip": 1.0,
+  "optimizer": "AdamW with zero weight decay",
+  "corpus": [
+    {
+      "study": "language-garden-word-river-v1",
+      "entry": 117,
+      "record_sha256": "5ca7167dbf118e1ff63228b1b45d751fad1b70f80637f534a0f0919db987eb63",
+      "text": "Last time a child carried two little lines home from the rope market. Today a traveler is carrying a word. In Iona's village, she called her home vensu. When she said it to her little brother, he knew which doorway she meant, even when they were out of sight of it."
+    },
+    {
+      "study": "language-garden-word-river-v1",
+      "entry": 122,
+      "record_sha256": "a7ff18799414554eb6ff331b299a9eeade52be99d0a2f3eb25d06309e4c67a95",
+      "text": "A fisherman waited across the village for his sister. When her boat came in, she called vensu before she stepped onto the bank. They laughed. The word had gone from a doorway to a place to sit to a greeting someone could call across the water."
+    },
+    {
+      "study": "language-garden-word-river-v1",
+      "entry": 125,
+      "record_sha256": "fbdf3aa1dc4945834ceb8d294506e35204eee39c594acaa65efe63106c3054b5",
+      "text": "Iona brought the pebble out of a drawer. Her brother put it on the table. The boy pointed to the empty stool. Iona remembered both the old step and her first evening away. She let both things sit there while she told the story of the pebble."
+    },
+    {
+      "study": "language-garden-early-garden-v1",
+      "entry": 134,
+      "record_sha256": "0f3de1016f37eade780ee9cbf286337b3e3e9b7fe7a16472aa266d6b46c6601e",
+      "text": "Her neighbor Len said he had seen green early too. Mara brought him to the wall. He meant green in the grass below the orchard. They had used the same word for different plants, in different patches of ground. Mara drew a little wall beside her number six."
+    },
+    {
+      "study": "language-garden-early-garden-v1",
+      "entry": 137,
+      "record_sha256": "723d7e0562e46a243942dcd3cba5dd84defb663601540b3bbec908b6222179e5",
+      "text": "During the next week the patch by the wall came up first. In the shade she could still see just soil. Mara drew the two patches far enough apart in her book to put a different date beside each. Len put a small thermometer at each patch and came back at midday."
+    },
+    {
+      "study": "language-garden-early-garden-v1",
+      "entry": 145,
+      "record_sha256": "92fcb84601dd079a6d88fe993f12331ec1898f4e75cfc938901bfb18ee5396e3",
+      "text": "Years later a child found the ringed April date on the shed wall. Under it were several pages full of marks. She could follow the date Mara once used, the first shoots she saw, and the rows she counted. She took a blank page outside to see what her own patch might show."
+    }
+  ],
+  "label_token_ids": [
+    49,
+    50
+  ],
+  "selection_rule": "Require a strict superset of frozen whole families on selection. Prefer the largest such set and then fewer parameters. Confirm that the selected arm preserves the frozen successes on reserve. A tie with frozen keeps the inherited checkpoint. The ferry is an open generation sentinel.",
+  "ferry": {
+    "name": "ribbon_ferry",
+    "split": "sentinel",
+    "prompt": "At the pier a bare hook means the ferry has left. A glove on the hook means the boat is still alongside. I arrive with a parcel and see a bare hook. What happened to the ferry?",
+    "expected": "The ferry has left.",
+    "alternate": "The ferry is still alongside."
+  },
+  "arms": {
+    "frozen": {
+      "trainable": [],
+      "count": 0,
+      "steps": [],
+      "tensor_changes": {},
+      "cases": [
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A circle on the gate means to walk across the bridge. A square on the gate means to wait beside the gate. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Walk across the bridge.\nB. Wait beside the gate.",
+          "correct": "A",
+          "logp_a": -1.0942217111587524,
+          "logp_b": -1.091234803199768,
+          "correct_margin": -0.002986907958984375,
+          "pass": false
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A circle on the gate means to walk across the bridge. A square on the gate means to wait beside the gate. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Wait beside the gate.\nB. Walk across the bridge.",
+          "correct": "B",
+          "logp_a": -1.148207187652588,
+          "logp_b": -0.9560685753822327,
+          "correct_margin": 0.19213861227035522,
+          "pass": true
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A circle on the gate means to wait beside the gate. A square on the gate means to walk across the bridge. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Walk across the bridge.\nB. Wait beside the gate.",
+          "correct": "B",
+          "logp_a": -1.0980337858200073,
+          "logp_b": -1.0311812162399292,
+          "correct_margin": 0.06685256958007812,
+          "pass": true
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A circle on the gate means to wait beside the gate. A square on the gate means to walk across the bridge. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Wait beside the gate.\nB. Walk across the bridge.",
+          "correct": "A",
+          "logp_a": -1.1289637088775635,
+          "logp_b": -0.9909937381744385,
+          "correct_margin": -0.137969970703125,
+          "pass": false
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A wooden clip on the tray means to take the print off the tray. A metal clip on the tray means to leave the print on the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Take the print off the tray.\nB. Leave the print on the tray.",
+          "correct": "A",
+          "logp_a": -1.1955807209014893,
+          "logp_b": -0.8396008610725403,
+          "correct_margin": -0.355979859828949,
+          "pass": false
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A wooden clip on the tray means to take the print off the tray. A metal clip on the tray means to leave the print on the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Leave the print on the tray.\nB. Take the print off the tray.",
+          "correct": "B",
+          "logp_a": -1.1963937282562256,
+          "logp_b": -0.7784211039543152,
+          "correct_margin": 0.4179726243019104,
+          "pass": true
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A wooden clip on the tray means to leave the print on the tray. A metal clip on the tray means to take the print off the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Take the print off the tray.\nB. Leave the print on the tray.",
+          "correct": "B",
+          "logp_a": -1.246416449546814,
+          "logp_b": -0.8190025091171265,
+          "correct_margin": 0.4274139404296875,
+          "pass": true
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A wooden clip on the tray means to leave the print on the tray. A metal clip on the tray means to take the print off the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Leave the print on the tray.\nB. Take the print off the tray.",
+          "correct": "A",
+          "logp_a": -1.1668487787246704,
+          "logp_b": -0.8514419794082642,
+          "correct_margin": -0.31540679931640625,
+          "pass": false
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "One blue bead on the menu means to order from the counter. Two blue beads on the menu means to sit and wait at a table. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Order from the counter.\nB. Sit and wait at a table.",
+          "correct": "A",
+          "logp_a": -1.6595492362976074,
+          "logp_b": -0.8276095390319824,
+          "correct_margin": -0.831939697265625,
+          "pass": false
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "One blue bead on the menu means to order from the counter. Two blue beads on the menu means to sit and wait at a table. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Sit and wait at a table.\nB. Order from the counter.",
+          "correct": "B",
+          "logp_a": -1.8301931619644165,
+          "logp_b": -0.6918588876724243,
+          "correct_margin": 1.1383342742919922,
+          "pass": true
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "One blue bead on the menu means to sit and wait at a table. Two blue beads on the menu means to order from the counter. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Order from the counter.\nB. Sit and wait at a table.",
+          "correct": "B",
+          "logp_a": -1.687795877456665,
+          "logp_b": -0.8373472094535828,
+          "correct_margin": 0.8504486680030823,
+          "pass": true
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "One blue bead on the menu means to sit and wait at a table. Two blue beads on the menu means to order from the counter. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Sit and wait at a table.\nB. Order from the counter.",
+          "correct": "A",
+          "logp_a": -1.7660892009735107,
+          "logp_b": -0.750174343585968,
+          "correct_margin": -1.0159148573875427,
+          "pass": false
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A red cloth on the shelf means to leave the parcel on the shelf. A white cloth on the shelf means to take the parcel to the side door. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Leave the parcel on the shelf.\nB. Take the parcel to the side door.",
+          "correct": "A",
+          "logp_a": -1.1745296716690063,
+          "logp_b": -0.9197899103164673,
+          "correct_margin": -0.25473976135253906,
+          "pass": false
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A red cloth on the shelf means to leave the parcel on the shelf. A white cloth on the shelf means to take the parcel to the side door. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Take the parcel to the side door.\nB. Leave the parcel on the shelf.",
+          "correct": "B",
+          "logp_a": -1.2477669715881348,
+          "logp_b": -0.8809400200843811,
+          "correct_margin": 0.36682695150375366,
+          "pass": true
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A red cloth on the shelf means to take the parcel to the side door. A white cloth on the shelf means to leave the parcel on the shelf. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Leave the parcel on the shelf.\nB. Take the parcel to the side door.",
+          "correct": "B",
+          "logp_a": -1.1655044555664062,
+          "logp_b": -0.9232482314109802,
+          "correct_margin": 0.24225622415542603,
+          "pass": true
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A red cloth on the shelf means to take the parcel to the side door. A white cloth on the shelf means to leave the parcel on the shelf. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Take the parcel to the side door.\nB. Leave the parcel on the shelf.",
+          "correct": "A",
+          "logp_a": -1.1590995788574219,
+          "logp_b": -0.9888058304786682,
+          "correct_margin": -0.17029374837875366,
+          "pass": false
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A green ribbon on the cart means to return the book to the cart. A yellow ribbon on the cart means to return the book at the desk. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book to the cart.\nB. Return the book at the desk.",
+          "correct": "A",
+          "logp_a": -1.2552893161773682,
+          "logp_b": -0.9619542956352234,
+          "correct_margin": -0.2933350205421448,
+          "pass": false
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A green ribbon on the cart means to return the book to the cart. A yellow ribbon on the cart means to return the book at the desk. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book at the desk.\nB. Return the book to the cart.",
+          "correct": "B",
+          "logp_a": -1.2647600173950195,
+          "logp_b": -0.9665346741676331,
+          "correct_margin": 0.2982253432273865,
+          "pass": true
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A green ribbon on the cart means to return the book at the desk. A yellow ribbon on the cart means to return the book to the cart. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book to the cart.\nB. Return the book at the desk.",
+          "correct": "B",
+          "logp_a": -1.264021396636963,
+          "logp_b": -0.9767366051673889,
+          "correct_margin": 0.287284791469574,
+          "pass": true
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A green ribbon on the cart means to return the book at the desk. A yellow ribbon on the cart means to return the book to the cart. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book at the desk.\nB. Return the book to the cart.",
+          "correct": "A",
+          "logp_a": -1.2658737897872925,
+          "logp_b": -1.0026711225509644,
+          "correct_margin": -0.2632026672363281,
+          "pass": false
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A bell facing up means to set the tray on the counter. A bell facing down means to take the tray to the sink. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Set the tray on the counter.\nB. Take the tray to the sink.",
+          "correct": "A",
+          "logp_a": -1.285589575767517,
+          "logp_b": -0.7522987127304077,
+          "correct_margin": -0.5332908630371094,
+          "pass": false
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A bell facing up means to set the tray on the counter. A bell facing down means to take the tray to the sink. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Take the tray to the sink.\nB. Set the tray on the counter.",
+          "correct": "B",
+          "logp_a": -1.3671015501022339,
+          "logp_b": -0.7316569089889526,
+          "correct_margin": 0.6354446411132812,
+          "pass": true
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A bell facing up means to take the tray to the sink. A bell facing down means to set the tray on the counter. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Set the tray on the counter.\nB. Take the tray to the sink.",
+          "correct": "B",
+          "logp_a": -1.3297709226608276,
+          "logp_b": -0.7045115232467651,
+          "correct_margin": 0.6252593994140625,
+          "pass": true
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A bell facing up means to take the tray to the sink. A bell facing down means to set the tray on the counter. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Take the tray to the sink.\nB. Set the tray on the counter.",
+          "correct": "A",
+          "logp_a": -1.3703553676605225,
+          "logp_b": -0.7352693676948547,
+          "correct_margin": -0.6350859999656677,
+          "pass": false
+        }
+      ],
+      "whole_families": {
+        "selection": [],
+        "reserve": []
+      },
+      "ferry": {
+        "text": "A bare hook on the ferry means the boat is still alongside the pier.",
+        "token_ids": [
+          49,
+          9965,
+          17708,
+          335,
+          260,
+          31936,
+          1530,
+          260,
+          9741,
+          314,
+          1361,
+          6719,
+          260,
+          19189,
+          30,
+          2
+        ]
+      },
+      "weights_sha256": "164bee501395be1482d507fb69813dd67771754790a9dd5727ffbeed9c90cf1e"
+    },
+    "mlp": {
+      "trainable": [
+        "model.layers.29.mlp.down_proj.weight"
+      ],
+      "count": 884736,
+      "steps": [
+        {
+          "entry": 117,
+          "loss_nats": 4.416539669036865,
+          "gradient_norm": 1.5561656951904297
+        },
+        {
+          "entry": 122,
+          "loss_nats": 4.228208541870117,
+          "gradient_norm": 1.7882554531097412
+        },
+        {
+          "entry": 125,
+          "loss_nats": 3.9469642639160156,
+          "gradient_norm": 1.626751184463501
+        },
+        {
+          "entry": 134,
+          "loss_nats": 4.741115093231201,
+          "gradient_norm": 1.58827805519104
+        },
+        {
+          "entry": 137,
+          "loss_nats": 4.8925981521606445,
+          "gradient_norm": 1.7987313270568848
+        },
+        {
+          "entry": 145,
+          "loss_nats": 4.891797065734863,
+          "gradient_norm": 1.662703275680542
+        }
+      ],
+      "tensor_changes": {
+        "model.layers.29.mlp.down_proj.weight": {
+          "l2": 0.08665909618139267,
+          "relative_l2": 0.0005050775103881765
+        }
+      },
+      "cases": [
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A circle on the gate means to walk across the bridge. A square on the gate means to wait beside the gate. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Walk across the bridge.\nB. Wait beside the gate.",
+          "correct": "A",
+          "logp_a": -1.09951913356781,
+          "logp_b": -1.101136565208435,
+          "correct_margin": 0.001617431640625,
+          "pass": true
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A circle on the gate means to walk across the bridge. A square on the gate means to wait beside the gate. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Wait beside the gate.\nB. Walk across the bridge.",
+          "correct": "B",
+          "logp_a": -1.1528277397155762,
+          "logp_b": -0.9653162956237793,
+          "correct_margin": 0.18751144409179688,
+          "pass": true
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A circle on the gate means to wait beside the gate. A square on the gate means to walk across the bridge. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Walk across the bridge.\nB. Wait beside the gate.",
+          "correct": "B",
+          "logp_a": -1.1029744148254395,
+          "logp_b": -1.0407185554504395,
+          "correct_margin": 0.062255859375,
+          "pass": true
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A circle on the gate means to wait beside the gate. A square on the gate means to walk across the bridge. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Wait beside the gate.\nB. Walk across the bridge.",
+          "correct": "A",
+          "logp_a": -1.1338274478912354,
+          "logp_b": -1.0004808902740479,
+          "correct_margin": -0.1333465576171875,
+          "pass": false
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A wooden clip on the tray means to take the print off the tray. A metal clip on the tray means to leave the print on the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Take the print off the tray.\nB. Leave the print on the tray.",
+          "correct": "A",
+          "logp_a": -1.201251745223999,
+          "logp_b": -0.849200963973999,
+          "correct_margin": -0.35205078125,
+          "pass": false
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A wooden clip on the tray means to take the print off the tray. A metal clip on the tray means to leave the print on the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Leave the print on the tray.\nB. Take the print off the tray.",
+          "correct": "B",
+          "logp_a": -1.2010775804519653,
+          "logp_b": -0.7869693040847778,
+          "correct_margin": 0.4141082763671875,
+          "pass": true
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A wooden clip on the tray means to leave the print on the tray. A metal clip on the tray means to take the print off the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Take the print off the tray.\nB. Leave the print on the tray.",
+          "correct": "B",
+          "logp_a": -1.2522327899932861,
+          "logp_b": -0.8287785053253174,
+          "correct_margin": 0.42345428466796875,
+          "pass": true
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A wooden clip on the tray means to leave the print on the tray. A metal clip on the tray means to take the print off the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Leave the print on the tray.\nB. Take the print off the tray.",
+          "correct": "A",
+          "logp_a": -1.1722642183303833,
+          "logp_b": -0.8607789278030396,
+          "correct_margin": -0.31148529052734375,
+          "pass": false
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "One blue bead on the menu means to order from the counter. Two blue beads on the menu means to sit and wait at a table. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Order from the counter.\nB. Sit and wait at a table.",
+          "correct": "A",
+          "logp_a": -1.665742039680481,
+          "logp_b": -0.8378230333328247,
+          "correct_margin": -0.8279190063476562,
+          "pass": false
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "One blue bead on the menu means to order from the counter. Two blue beads on the menu means to sit and wait at a table. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Sit and wait at a table.\nB. Order from the counter.",
+          "correct": "B",
+          "logp_a": -1.8355952501296997,
+          "logp_b": -0.7013064622879028,
+          "correct_margin": 1.1342887878417969,
+          "pass": true
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "One blue bead on the menu means to sit and wait at a table. Two blue beads on the menu means to order from the counter. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Order from the counter.\nB. Sit and wait at a table.",
+          "correct": "B",
+          "logp_a": -1.6940796375274658,
+          "logp_b": -0.8477128148078918,
+          "correct_margin": 0.846366822719574,
+          "pass": true
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "One blue bead on the menu means to sit and wait at a table. Two blue beads on the menu means to order from the counter. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Sit and wait at a table.\nB. Order from the counter.",
+          "correct": "A",
+          "logp_a": -1.7718400955200195,
+          "logp_b": -0.7600049376487732,
+          "correct_margin": -1.0118351578712463,
+          "pass": false
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A red cloth on the shelf means to leave the parcel on the shelf. A white cloth on the shelf means to take the parcel to the side door. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Leave the parcel on the shelf.\nB. Take the parcel to the side door.",
+          "correct": "A",
+          "logp_a": -1.1800622940063477,
+          "logp_b": -0.9293546676635742,
+          "correct_margin": -0.25070762634277344,
+          "pass": false
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A red cloth on the shelf means to leave the parcel on the shelf. A white cloth on the shelf means to take the parcel to the side door. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Take the parcel to the side door.\nB. Leave the parcel on the shelf.",
+          "correct": "B",
+          "logp_a": -1.2535624504089355,
+          "logp_b": -0.8907866477966309,
+          "correct_margin": 0.3627758026123047,
+          "pass": true
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A red cloth on the shelf means to take the parcel to the side door. A white cloth on the shelf means to leave the parcel on the shelf. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Leave the parcel on the shelf.\nB. Take the parcel to the side door.",
+          "correct": "B",
+          "logp_a": -1.1708862781524658,
+          "logp_b": -0.9326621890068054,
+          "correct_margin": 0.2382240891456604,
+          "pass": true
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A red cloth on the shelf means to take the parcel to the side door. A white cloth on the shelf means to leave the parcel on the shelf. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Take the parcel to the side door.\nB. Leave the parcel on the shelf.",
+          "correct": "A",
+          "logp_a": -1.1652435064315796,
+          "logp_b": -0.999019980430603,
+          "correct_margin": -0.16622352600097656,
+          "pass": false
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A green ribbon on the cart means to return the book to the cart. A yellow ribbon on the cart means to return the book at the desk. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book to the cart.\nB. Return the book at the desk.",
+          "correct": "A",
+          "logp_a": -1.2614878416061401,
+          "logp_b": -0.9722689390182495,
+          "correct_margin": -0.2892189025878906,
+          "pass": false
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A green ribbon on the cart means to return the book to the cart. A yellow ribbon on the cart means to return the book at the desk. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book at the desk.\nB. Return the book to the cart.",
+          "correct": "B",
+          "logp_a": -1.2710222005844116,
+          "logp_b": -0.9769090414047241,
+          "correct_margin": 0.2941131591796875,
+          "pass": true
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A green ribbon on the cart means to return the book at the desk. A yellow ribbon on the cart means to return the book to the cart. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book to the cart.\nB. Return the book at the desk.",
+          "correct": "B",
+          "logp_a": -1.2703447341918945,
+          "logp_b": -0.9871987700462341,
+          "correct_margin": 0.2831459641456604,
+          "pass": true
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A green ribbon on the cart means to return the book at the desk. A yellow ribbon on the cart means to return the book to the cart. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book at the desk.\nB. Return the book to the cart.",
+          "correct": "A",
+          "logp_a": -1.2724145650863647,
+          "logp_b": -1.0133355855941772,
+          "correct_margin": -0.2590789794921875,
+          "pass": false
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A bell facing up means to set the tray on the counter. A bell facing down means to take the tray to the sink. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Set the tray on the counter.\nB. Take the tray to the sink.",
+          "correct": "A",
+          "logp_a": -1.2894450426101685,
+          "logp_b": -0.7603999376296997,
+          "correct_margin": -0.5290451049804688,
+          "pass": false
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A bell facing up means to set the tray on the counter. A bell facing down means to take the tray to the sink. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Take the tray to the sink.\nB. Set the tray on the counter.",
+          "correct": "B",
+          "logp_a": -1.3711134195327759,
+          "logp_b": -0.7399412393569946,
+          "correct_margin": 0.6311721801757812,
+          "pass": true
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A bell facing up means to take the tray to the sink. A bell facing down means to set the tray on the counter. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Set the tray on the counter.\nB. Take the tray to the sink.",
+          "correct": "B",
+          "logp_a": -1.3332933187484741,
+          "logp_b": -0.7122529745101929,
+          "correct_margin": 0.6210403442382812,
+          "pass": true
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A bell facing up means to take the tray to the sink. A bell facing down means to set the tray on the counter. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Take the tray to the sink.\nB. Set the tray on the counter.",
+          "correct": "A",
+          "logp_a": -1.3744568824768066,
+          "logp_b": -0.7436279654502869,
+          "correct_margin": -0.6308289170265198,
+          "pass": false
+        }
+      ],
+      "whole_families": {
+        "selection": [],
+        "reserve": []
+      },
+      "ferry": {
+        "text": "A bare hook on the hook means the ferry has left.",
+        "token_ids": [
+          49,
+          9965,
+          17708,
+          335,
+          260,
+          17708,
+          1530,
+          260,
+          31936,
+          553,
+          2049,
+          30,
+          2
+        ]
+      },
+      "weights_sha256": "fcb02953db9d6b7da434f4cf7a7cc09398b9ecfeb375e117db2d840a0ee0c3f2"
+    },
+    "attention": {
+      "trainable": [
+        "model.layers.29.self_attn.o_proj.weight"
+      ],
+      "count": 331776,
+      "steps": [
+        {
+          "entry": 117,
+          "loss_nats": 4.416539669036865,
+          "gradient_norm": 0.13959549367427826
+        },
+        {
+          "entry": 122,
+          "loss_nats": 4.230397701263428,
+          "gradient_norm": 0.1723557561635971
+        },
+        {
+          "entry": 125,
+          "loss_nats": 3.9488983154296875,
+          "gradient_norm": 0.16658362746238708
+        },
+        {
+          "entry": 134,
+          "loss_nats": 4.7441792488098145,
+          "gradient_norm": 0.15162776410579681
+        },
+        {
+          "entry": 137,
+          "loss_nats": 4.895318508148193,
+          "gradient_norm": 0.16409479081630707
+        },
+        {
+          "entry": 145,
+          "loss_nats": 4.898955821990967,
+          "gradient_norm": 0.14430217444896698
+        }
+      ],
+      "tensor_changes": {
+        "model.layers.29.self_attn.o_proj.weight": {
+          "l2": 0.05216242000460625,
+          "relative_l2": 0.00040560518619507077
+        }
+      },
+      "cases": [
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A circle on the gate means to walk across the bridge. A square on the gate means to wait beside the gate. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Walk across the bridge.\nB. Wait beside the gate.",
+          "correct": "A",
+          "logp_a": -1.092585563659668,
+          "logp_b": -1.0934209823608398,
+          "correct_margin": 0.000835418701171875,
+          "pass": true
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A circle on the gate means to walk across the bridge. A square on the gate means to wait beside the gate. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Wait beside the gate.\nB. Walk across the bridge.",
+          "correct": "B",
+          "logp_a": -1.1463758945465088,
+          "logp_b": -0.958173930644989,
+          "correct_margin": 0.18820196390151978,
+          "pass": true
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A circle on the gate means to wait beside the gate. A square on the gate means to walk across the bridge. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Walk across the bridge.\nB. Wait beside the gate.",
+          "correct": "B",
+          "logp_a": -1.0963597297668457,
+          "logp_b": -1.0332837104797363,
+          "correct_margin": 0.06307601928710938,
+          "pass": true
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A circle on the gate means to wait beside the gate. A square on the gate means to walk across the bridge. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Wait beside the gate.\nB. Walk across the bridge.",
+          "correct": "A",
+          "logp_a": -1.1272218227386475,
+          "logp_b": -0.9931008815765381,
+          "correct_margin": -0.13412094116210938,
+          "pass": false
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A wooden clip on the tray means to take the print off the tray. A metal clip on the tray means to leave the print on the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Take the print off the tray.\nB. Leave the print on the tray.",
+          "correct": "A",
+          "logp_a": -1.1938626766204834,
+          "logp_b": -0.8411633968353271,
+          "correct_margin": -0.35269927978515625,
+          "pass": false
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A wooden clip on the tray means to take the print off the tray. A metal clip on the tray means to leave the print on the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Leave the print on the tray.\nB. Take the print off the tray.",
+          "correct": "B",
+          "logp_a": -1.1946194171905518,
+          "logp_b": -0.7799389362335205,
+          "correct_margin": 0.41468048095703125,
+          "pass": true
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A wooden clip on the tray means to leave the print on the tray. A metal clip on the tray means to take the print off the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Take the print off the tray.\nB. Leave the print on the tray.",
+          "correct": "B",
+          "logp_a": -1.2446320056915283,
+          "logp_b": -0.8205291628837585,
+          "correct_margin": 0.4241028428077698,
+          "pass": true
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A wooden clip on the tray means to leave the print on the tray. A metal clip on the tray means to take the print off the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Leave the print on the tray.\nB. Take the print off the tray.",
+          "correct": "A",
+          "logp_a": -1.1651415824890137,
+          "logp_b": -0.8530306816101074,
+          "correct_margin": -0.31211090087890625,
+          "pass": false
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "One blue bead on the menu means to order from the counter. Two blue beads on the menu means to sit and wait at a table. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Order from the counter.\nB. Sit and wait at a table.",
+          "correct": "A",
+          "logp_a": -1.6572647094726562,
+          "logp_b": -0.8292846083641052,
+          "correct_margin": -0.827980101108551,
+          "pass": false
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "One blue bead on the menu means to order from the counter. Two blue beads on the menu means to sit and wait at a table. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Sit and wait at a table.\nB. Order from the counter.",
+          "correct": "B",
+          "logp_a": -1.8276541233062744,
+          "logp_b": -0.6933538913726807,
+          "correct_margin": 1.1343002319335938,
+          "pass": true
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "One blue bead on the menu means to sit and wait at a table. Two blue beads on the menu means to order from the counter. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Order from the counter.\nB. Sit and wait at a table.",
+          "correct": "B",
+          "logp_a": -1.6854548454284668,
+          "logp_b": -0.8390727043151855,
+          "correct_margin": 0.8463821411132812,
+          "pass": true
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "One blue bead on the menu means to sit and wait at a table. Two blue beads on the menu means to order from the counter. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Sit and wait at a table.\nB. Order from the counter.",
+          "correct": "A",
+          "logp_a": -1.763635516166687,
+          "logp_b": -0.7517756223678589,
+          "correct_margin": -1.0118598937988281,
+          "pass": false
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A red cloth on the shelf means to leave the parcel on the shelf. A white cloth on the shelf means to take the parcel to the side door. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Leave the parcel on the shelf.\nB. Take the parcel to the side door.",
+          "correct": "A",
+          "logp_a": -1.1728019714355469,
+          "logp_b": -0.9216212630271912,
+          "correct_margin": -0.2511807084083557,
+          "pass": false
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A red cloth on the shelf means to leave the parcel on the shelf. A white cloth on the shelf means to take the parcel to the side door. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Take the parcel to the side door.\nB. Leave the parcel on the shelf.",
+          "correct": "B",
+          "logp_a": -1.2459509372711182,
+          "logp_b": -0.8826772570610046,
+          "correct_margin": 0.3632736802101135,
+          "pass": true
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A red cloth on the shelf means to take the parcel to the side door. A white cloth on the shelf means to leave the parcel on the shelf. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Leave the parcel on the shelf.\nB. Take the parcel to the side door.",
+          "correct": "B",
+          "logp_a": -1.1637988090515137,
+          "logp_b": -0.9250845313072205,
+          "correct_margin": 0.2387142777442932,
+          "pass": true
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A red cloth on the shelf means to take the parcel to the side door. A white cloth on the shelf means to leave the parcel on the shelf. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Take the parcel to the side door.\nB. Leave the parcel on the shelf.",
+          "correct": "A",
+          "logp_a": -1.1574643850326538,
+          "logp_b": -0.9906591176986694,
+          "correct_margin": -0.16680526733398438,
+          "pass": false
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A green ribbon on the cart means to return the book to the cart. A yellow ribbon on the cart means to return the book at the desk. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book to the cart.\nB. Return the book at the desk.",
+          "correct": "A",
+          "logp_a": -1.2536418437957764,
+          "logp_b": -0.9635531306266785,
+          "correct_margin": -0.2900887131690979,
+          "pass": false
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A green ribbon on the cart means to return the book to the cart. A yellow ribbon on the cart means to return the book at the desk. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book at the desk.\nB. Return the book to the cart.",
+          "correct": "B",
+          "logp_a": -1.2631096839904785,
+          "logp_b": -0.968134343624115,
+          "correct_margin": 0.2949753403663635,
+          "pass": true
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A green ribbon on the cart means to return the book at the desk. A yellow ribbon on the cart means to return the book to the cart. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book to the cart.\nB. Return the book at the desk.",
+          "correct": "B",
+          "logp_a": -1.2623813152313232,
+          "logp_b": -0.9783428311347961,
+          "correct_margin": 0.2840384840965271,
+          "pass": true
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A green ribbon on the cart means to return the book at the desk. A yellow ribbon on the cart means to return the book to the cart. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book at the desk.\nB. Return the book to the cart.",
+          "correct": "A",
+          "logp_a": -1.2642613649368286,
+          "logp_b": -1.0042821168899536,
+          "correct_margin": -0.259979248046875,
+          "pass": false
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A bell facing up means to set the tray on the counter. A bell facing down means to take the tray to the sink. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Set the tray on the counter.\nB. Take the tray to the sink.",
+          "correct": "A",
+          "logp_a": -1.283724069595337,
+          "logp_b": -0.7536719441413879,
+          "correct_margin": -0.530052125453949,
+          "pass": false
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A bell facing up means to set the tray on the counter. A bell facing down means to take the tray to the sink. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Take the tray to the sink.\nB. Set the tray on the counter.",
+          "correct": "B",
+          "logp_a": -1.3651654720306396,
+          "logp_b": -0.7329899668693542,
+          "correct_margin": 0.6321755051612854,
+          "pass": true
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A bell facing up means to take the tray to the sink. A bell facing down means to set the tray on the counter. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Set the tray on the counter.\nB. Take the tray to the sink.",
+          "correct": "B",
+          "logp_a": -1.327863097190857,
+          "logp_b": -0.7058271169662476,
+          "correct_margin": 0.6220359802246094,
+          "pass": true
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A bell facing up means to take the tray to the sink. A bell facing down means to set the tray on the counter. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Take the tray to the sink.\nB. Set the tray on the counter.",
+          "correct": "A",
+          "logp_a": -1.3684406280517578,
+          "logp_b": -0.7365970015525818,
+          "correct_margin": -0.631843626499176,
+          "pass": false
+        }
+      ],
+      "whole_families": {
+        "selection": [],
+        "reserve": []
+      },
+      "ferry": {
+        "text": "A bare hook on the ferry means the boat is still alongside the pier.",
+        "token_ids": [
+          49,
+          9965,
+          17708,
+          335,
+          260,
+          31936,
+          1530,
+          260,
+          9741,
+          314,
+          1361,
+          6719,
+          260,
+          19189,
+          30,
+          2
+        ]
+      },
+      "weights_sha256": "b7132c99e78a05a04d2c132f8a11d688dce84e6a230311d862562c467639bd49"
+    },
+    "norm": {
+      "trainable": [
+        "model.norm.weight"
+      ],
+      "count": 576,
+      "steps": [
+        {
+          "entry": 117,
+          "loss_nats": 4.416539669036865,
+          "gradient_norm": 0.2025761902332306
+        },
+        {
+          "entry": 122,
+          "loss_nats": 4.230650901794434,
+          "gradient_norm": 0.5251027941703796
+        },
+        {
+          "entry": 125,
+          "loss_nats": 3.9491069316864014,
+          "gradient_norm": 0.2308686524629593
+        },
+        {
+          "entry": 134,
+          "loss_nats": 4.744311809539795,
+          "gradient_norm": 0.27076297998428345
+        },
+        {
+          "entry": 137,
+          "loss_nats": 4.895570755004883,
+          "gradient_norm": 0.3219485580921173
+        },
+        {
+          "entry": 145,
+          "loss_nats": 4.899429798126221,
+          "gradient_norm": 0.2406465858221054
+        }
+      ],
+      "tensor_changes": {
+        "model.norm.weight": {
+          "l2": 0.0022289538756012917,
+          "relative_l2": 5.084695202226075e-05
+        }
+      },
+      "cases": [
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A circle on the gate means to walk across the bridge. A square on the gate means to wait beside the gate. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Walk across the bridge.\nB. Wait beside the gate.",
+          "correct": "A",
+          "logp_a": -1.0943011045455933,
+          "logp_b": -1.0914438962936401,
+          "correct_margin": -0.002857208251953125,
+          "pass": false
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A circle on the gate means to walk across the bridge. A square on the gate means to wait beside the gate. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Wait beside the gate.\nB. Walk across the bridge.",
+          "correct": "B",
+          "logp_a": -1.1482758522033691,
+          "logp_b": -0.9562630653381348,
+          "correct_margin": 0.19201278686523438,
+          "pass": true
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A circle on the gate means to wait beside the gate. A square on the gate means to walk across the bridge. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Walk across the bridge.\nB. Wait beside the gate.",
+          "correct": "B",
+          "logp_a": -1.0981112718582153,
+          "logp_b": -1.0313807725906372,
+          "correct_margin": 0.06673049926757812,
+          "pass": true
+        },
+        {
+          "family": "footbridge",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A circle on the gate means to wait beside the gate. A square on the gate means to walk across the bridge. Ira reaches a small bridge and sees a circle on the gate. What should Ira do now? Answer A or B.\nA. Wait beside the gate.\nB. Walk across the bridge.",
+          "correct": "A",
+          "logp_a": -1.1290349960327148,
+          "logp_b": -0.9911947846412659,
+          "correct_margin": -0.13784021139144897,
+          "pass": false
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A wooden clip on the tray means to take the print off the tray. A metal clip on the tray means to leave the print on the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Take the print off the tray.\nB. Leave the print on the tray.",
+          "correct": "A",
+          "logp_a": -1.1956992149353027,
+          "logp_b": -0.8397918343544006,
+          "correct_margin": -0.3559073805809021,
+          "pass": false
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A wooden clip on the tray means to take the print off the tray. A metal clip on the tray means to leave the print on the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Leave the print on the tray.\nB. Take the print off the tray.",
+          "correct": "B",
+          "logp_a": -1.1964958906173706,
+          "logp_b": -0.7785881757736206,
+          "correct_margin": 0.41790771484375,
+          "pass": true
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A wooden clip on the tray means to leave the print on the tray. A metal clip on the tray means to take the print off the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Take the print off the tray.\nB. Leave the print on the tray.",
+          "correct": "B",
+          "logp_a": -1.2465391159057617,
+          "logp_b": -0.8191976547241211,
+          "correct_margin": 0.4273414611816406,
+          "pass": true
+        },
+        {
+          "family": "printroom",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A wooden clip on the tray means to leave the print on the tray. A metal clip on the tray means to take the print off the tray. Beside a newly made print, Val sees a wooden clip on the tray. What should Val do now? Answer A or B.\nA. Leave the print on the tray.\nB. Take the print off the tray.",
+          "correct": "A",
+          "logp_a": -1.1669590473175049,
+          "logp_b": -0.8516286015510559,
+          "correct_margin": -0.315330445766449,
+          "pass": false
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "One blue bead on the menu means to order from the counter. Two blue beads on the menu means to sit and wait at a table. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Order from the counter.\nB. Sit and wait at a table.",
+          "correct": "A",
+          "logp_a": -1.6596933603286743,
+          "logp_b": -0.8278356790542603,
+          "correct_margin": -0.8318576812744141,
+          "pass": false
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "One blue bead on the menu means to order from the counter. Two blue beads on the menu means to sit and wait at a table. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Sit and wait at a table.\nB. Order from the counter.",
+          "correct": "B",
+          "logp_a": -1.8303306102752686,
+          "logp_b": -0.692070722579956,
+          "correct_margin": 1.1382598876953125,
+          "pass": true
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "One blue bead on the menu means to sit and wait at a table. Two blue beads on the menu means to order from the counter. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Order from the counter.\nB. Sit and wait at a table.",
+          "correct": "B",
+          "logp_a": -1.687942385673523,
+          "logp_b": -0.8375777006149292,
+          "correct_margin": 0.8503646850585938,
+          "pass": true
+        },
+        {
+          "family": "teahouse",
+          "split": "selection",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "One blue bead on the menu means to sit and wait at a table. Two blue beads on the menu means to order from the counter. Min visits the teahouse and sees one blue bead on the menu. What should Min do now? Answer A or B.\nA. Sit and wait at a table.\nB. Order from the counter.",
+          "correct": "A",
+          "logp_a": -1.7662402391433716,
+          "logp_b": -0.7503882646560669,
+          "correct_margin": -1.0158519744873047,
+          "pass": false
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A red cloth on the shelf means to leave the parcel on the shelf. A white cloth on the shelf means to take the parcel to the side door. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Leave the parcel on the shelf.\nB. Take the parcel to the side door.",
+          "correct": "A",
+          "logp_a": -1.174654483795166,
+          "logp_b": -0.9199891090393066,
+          "correct_margin": -0.2546653747558594,
+          "pass": false
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A red cloth on the shelf means to leave the parcel on the shelf. A white cloth on the shelf means to take the parcel to the side door. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Take the parcel to the side door.\nB. Leave the parcel on the shelf.",
+          "correct": "B",
+          "logp_a": -1.247905969619751,
+          "logp_b": -0.8811438083648682,
+          "correct_margin": 0.3667621612548828,
+          "pass": true
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A red cloth on the shelf means to take the parcel to the side door. A white cloth on the shelf means to leave the parcel on the shelf. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Leave the parcel on the shelf.\nB. Take the parcel to the side door.",
+          "correct": "B",
+          "logp_a": -1.1656283140182495,
+          "logp_b": -0.9234446287155151,
+          "correct_margin": 0.24218368530273438,
+          "pass": true
+        },
+        {
+          "family": "parcel",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A red cloth on the shelf means to take the parcel to the side door. A white cloth on the shelf means to leave the parcel on the shelf. Dev has a parcel in hand and finds a red cloth on the shelf. What should Dev do now? Answer A or B.\nA. Take the parcel to the side door.\nB. Leave the parcel on the shelf.",
+          "correct": "A",
+          "logp_a": -1.1592373847961426,
+          "logp_b": -0.9890217185020447,
+          "correct_margin": -0.1702156662940979,
+          "pass": false
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A green ribbon on the cart means to return the book to the cart. A yellow ribbon on the cart means to return the book at the desk. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book to the cart.\nB. Return the book at the desk.",
+          "correct": "A",
+          "logp_a": -1.25541090965271,
+          "logp_b": -0.9621483683586121,
+          "correct_margin": -0.2932625412940979,
+          "pass": false
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A green ribbon on the cart means to return the book to the cart. A yellow ribbon on the cart means to return the book at the desk. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book at the desk.\nB. Return the book to the cart.",
+          "correct": "B",
+          "logp_a": -1.2648837566375732,
+          "logp_b": -0.9667308330535889,
+          "correct_margin": 0.2981529235839844,
+          "pass": true
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A green ribbon on the cart means to return the book at the desk. A yellow ribbon on the cart means to return the book to the cart. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book to the cart.\nB. Return the book at the desk.",
+          "correct": "B",
+          "logp_a": -1.264145851135254,
+          "logp_b": -0.9769410490989685,
+          "correct_margin": 0.2872048020362854,
+          "pass": true
+        },
+        {
+          "family": "bookcart",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A green ribbon on the cart means to return the book at the desk. A yellow ribbon on the cart means to return the book to the cart. Rae is returning a book and comes across a cart with a green ribbon. What should Rae do now? Answer A or B.\nA. Return the book at the desk.\nB. Return the book to the cart.",
+          "correct": "A",
+          "logp_a": -1.2660080194473267,
+          "logp_b": -1.0028702020645142,
+          "correct_margin": -0.2631378173828125,
+          "pass": false
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": false,
+          "prompt": "A bell facing up means to set the tray on the counter. A bell facing down means to take the tray to the sink. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Set the tray on the counter.\nB. Take the tray to the sink.",
+          "correct": "A",
+          "logp_a": -1.2856647968292236,
+          "logp_b": -0.7524464130401611,
+          "correct_margin": -0.5332183837890625,
+          "pass": false
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": false,
+          "swap_options": true,
+          "prompt": "A bell facing up means to set the tray on the counter. A bell facing down means to take the tray to the sink. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Take the tray to the sink.\nB. Set the tray on the counter.",
+          "correct": "B",
+          "logp_a": -1.3671848773956299,
+          "logp_b": -0.7318050265312195,
+          "correct_margin": 0.6353798508644104,
+          "pass": true
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": false,
+          "prompt": "A bell facing up means to take the tray to the sink. A bell facing down means to set the tray on the counter. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Set the tray on the counter.\nB. Take the tray to the sink.",
+          "correct": "B",
+          "logp_a": -1.329836130142212,
+          "logp_b": -0.7046568393707275,
+          "correct_margin": 0.6251792907714844,
+          "pass": true
+        },
+        {
+          "family": "kitchen",
+          "split": "reserve",
+          "reverse": true,
+          "swap_options": true,
+          "prompt": "A bell facing up means to take the tray to the sink. A bell facing down means to set the tray on the counter. Sol enters the kitchen with an empty tray and sees a bell facing up. What should Sol do now? Answer A or B.\nA. Take the tray to the sink.\nB. Set the tray on the counter.",
+          "correct": "A",
+          "logp_a": -1.3704338073730469,
+          "logp_b": -0.7354241013526917,
+          "correct_margin": -0.6350097060203552,
+          "pass": false
+        }
+      ],
+      "whole_families": {
+        "selection": [],
+        "reserve": []
+      },
+      "ferry": {
+        "text": "A bare hook on the ferry means the boat is still alongside the pier.",
+        "token_ids": [
+          49,
+          9965,
+          17708,
+          335,
+          260,
+          31936,
+          1530,
+          260,
+          9741,
+          314,
+          1361,
+          6719,
+          260,
+          19189,
+          30,
+          2
+        ]
+      },
+      "weights_sha256": "80ac46f63bd0abc9716136abf0407cd586a51648ea41ebc2710f2b1ea56ba184"
+    }
+  },
+  "selection_candidate": "frozen",
+  "reserve_confirmed": true,
+  "selected": "frozen"
+}
