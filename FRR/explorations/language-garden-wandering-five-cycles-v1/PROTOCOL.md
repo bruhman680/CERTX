@@ -1,0 +1,7 @@
+# Five visits with brief notebook notes
+
+Resume the exact live record at entry 038. The completed questions-only cycle supplied earlier visitor questions verbatim and produced repeats of those questions. Here the shorter view carries a brief visitor-written paraphrase of the preceding thread. Keep exact earlier turns in the archive and preserve the new note as its own attributed text.
+
+Give the same new wondering to the previous live conversation and the shorter view at the start of each of five cycles. The shorter view joins the note and wondering in one user message. Use the pinned SmolLM2 base, native chat template, greedy decoding, and 192 generated tokens in both views. The carried view contains the actual context from the previous live tail. Continue the shorter view with two visitor turns chosen after reading the model reply. Those turns can follow a new thought, answer a question, offer a small wondering, or sit quietly with what is there. Honor an explicit request to stop.
+
+Keep interpretation outside the conversation. Record which wording or ideas came from the visitor, the note, or the model. A specific addition or new use that persists across later turns is worth recording. A paired difference concerns the exact prompts and combines changes in wording, length, and role layout. The live visits use frozen weights. The end of this block is a checkpoint in the ongoing perseverance phase.
