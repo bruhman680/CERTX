@@ -1,0 +1,7 @@
+# The symbol story visit
+
+The recorded visit begins after entry 068 and contains 18 consecutive interactions. Each visitor message is the next paragraph in STORY.txt. The final paragraph reaches December 6, 2026 in America/Chicago. The story was written before generation, so the visitor continued the narrative through every reply.
+
+The first paragraph briefly recalls the earlier mark on the page. At this visit boundary, its prompt view starts with the original system message and the opening paragraph. The parent hash still links to entry 068. After that opening, the full current visit carries forward in the model’s native template. The resident model is the same pinned SmolLM2-135M-Instruct base, using frozen weights, greedy decoding, and a 192-token output cap. Observations were kept outside the visit and made after the last interaction.
+
+For reproduction, use `visit.py serve` with the pinned local model as `--model`, the relevance-pairs study as `--source`, the previous long visit study as `--prior`, the anchor entry and revision from SESSION.json, an existing output directory as `--out`, and STORY.txt as `--story`. The runner saves one record per chapter, in order. An interrupted session can start again with the same arguments to continue from its saved files. Run with `audit` in place of `serve` to check ancestry, exact story inputs, prompt rendering, and generated token records.
