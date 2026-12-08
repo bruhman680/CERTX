@@ -1,0 +1,179 @@
+{
+  "letters": [
+    {
+      "name": "Neri's bookmark",
+      "mark": "V",
+      "purpose": "find a passage"
+    },
+    {
+      "name": "Child's receipt",
+      "mark": "V",
+      "purpose": "show it was read"
+    }
+  ],
+  "fold_only": {
+    "carried_fields": [
+      "mark"
+    ],
+    "histories": 2,
+    "least_disagreement": 1,
+    "all_policies": [
+      {
+        "policy": [
+          {
+            "summary": [
+              "V"
+            ],
+            "action": "reopen at the marked passage"
+          }
+        ],
+        "solve_then_translate": [
+          "reopen at the marked passage",
+          "record the letter as read"
+        ],
+        "translate_then_solve": [
+          "reopen at the marked passage",
+          "reopen at the marked passage"
+        ],
+        "disagreements": 1
+      },
+      {
+        "policy": [
+          {
+            "summary": [
+              "V"
+            ],
+            "action": "record the letter as read"
+          }
+        ],
+        "solve_then_translate": [
+          "reopen at the marked passage",
+          "record the letter as read"
+        ],
+        "translate_then_solve": [
+          "record the letter as read",
+          "record the letter as read"
+        ],
+        "disagreements": 1
+      }
+    ]
+  },
+  "fold_and_purpose": {
+    "carried_fields": [
+      "mark",
+      "purpose"
+    ],
+    "histories": 2,
+    "least_disagreement": 0,
+    "all_policies": [
+      {
+        "policy": [
+          {
+            "summary": [
+              "V",
+              "find a passage"
+            ],
+            "action": "reopen at the marked passage"
+          },
+          {
+            "summary": [
+              "V",
+              "show it was read"
+            ],
+            "action": "reopen at the marked passage"
+          }
+        ],
+        "solve_then_translate": [
+          "reopen at the marked passage",
+          "record the letter as read"
+        ],
+        "translate_then_solve": [
+          "reopen at the marked passage",
+          "reopen at the marked passage"
+        ],
+        "disagreements": 1
+      },
+      {
+        "policy": [
+          {
+            "summary": [
+              "V",
+              "find a passage"
+            ],
+            "action": "reopen at the marked passage"
+          },
+          {
+            "summary": [
+              "V",
+              "show it was read"
+            ],
+            "action": "record the letter as read"
+          }
+        ],
+        "solve_then_translate": [
+          "reopen at the marked passage",
+          "record the letter as read"
+        ],
+        "translate_then_solve": [
+          "reopen at the marked passage",
+          "record the letter as read"
+        ],
+        "disagreements": 0
+      },
+      {
+        "policy": [
+          {
+            "summary": [
+              "V",
+              "find a passage"
+            ],
+            "action": "record the letter as read"
+          },
+          {
+            "summary": [
+              "V",
+              "show it was read"
+            ],
+            "action": "reopen at the marked passage"
+          }
+        ],
+        "solve_then_translate": [
+          "reopen at the marked passage",
+          "record the letter as read"
+        ],
+        "translate_then_solve": [
+          "record the letter as read",
+          "reopen at the marked passage"
+        ],
+        "disagreements": 2
+      },
+      {
+        "policy": [
+          {
+            "summary": [
+              "V",
+              "find a passage"
+            ],
+            "action": "record the letter as read"
+          },
+          {
+            "summary": [
+              "V",
+              "show it was read"
+            ],
+            "action": "record the letter as read"
+          }
+        ],
+        "solve_then_translate": [
+          "reopen at the marked passage",
+          "record the letter as read"
+        ],
+        "translate_then_solve": [
+          "record the letter as read",
+          "record the letter as read"
+        ],
+        "disagreements": 1
+      }
+    ]
+  }
+}

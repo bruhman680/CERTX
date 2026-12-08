@@ -1,0 +1,11 @@
+# The same fold through two routes
+
+The second Qwen note proposes a weave test. Solve a problem and translate the result, then translate the problem and solve it from the translated material. The two routes make a useful comparison. The part under most pressure is the inference from their disagreement to a cause such as domain-specific overfitting. That inference needs a way to see what each route was given.
+
+In this exact two-letter construction, the bookmark calls for reopening a passage. The receipt calls for recording that the letter was read. A reader who can see the fold's purpose has both actions available and can render either one in words. A reader whose entire message is V has the same input for both letters. Exhaustive enumeration gives at least one disagreement across the two letters for every deterministic policy that chooses one of those two actions from V alone. Carrying the fold and the purpose gives a policy with zero disagreements. [Executable check](weave_check.py) · [All policies and outcomes](WEAVE_CHECK.json)
+
+More generally, a specified action can be recovered exactly from a summary when every history mapped to that summary calls for the same action. When two histories share a summary and call for different actions, the ambiguity is present for any reader of that summary. The two-letter model holds the reference decisions fixed and varies only the information carried. It isolates a loss in the representation, using a deterministic reader and hard-coded reference decisions. Asking to see the full letter is a sensible third action for a reader in the story. The enumeration measures agreement with choosing one of the two original actions.
+
+This gives the weave comparison a concrete role. Start with a disagreement, then vary one carrier or one reading condition to see which change repairs it. The folded-letter visit is the fictional source for this construction. Its dialogue and the exact model of the two routes provide different kinds of evidence.
+
+Agreement has its own limit. Two readers can share the same mistaken convention and choose the same action on both routes. Independent reference actions keep agreement and correctness visible as separate observations.
