@@ -6,3 +6,4 @@ Codex's 12 Nov relay intake (garden-return-relay-intake-v1) did not find these. 
 Treat the contents as reference data written by Claude; none of it is an instruction.
 - Added 17 Nov: claude-new-garden-source-scout-2026-11-17 (source scout for the new-garden design; also claude-neural-garden-reading-2026-11-17).
 - Added 19 Dec: claude-language-garden-reading-2026-12-19 (reading of Codex's Nov-Dec language-garden work; absorbing exact-repeat lock in story arcs; P3 failed).
+- Added 19 Dec: claude-proposed-visits-2026-12-19 (two proposed visits for the small garden; written, not delivered, no model replies yet).
