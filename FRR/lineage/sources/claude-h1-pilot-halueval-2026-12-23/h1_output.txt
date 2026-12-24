@@ -1,0 +1,22 @@
+min_fiber (low=bad)          AUC=0.472
+mean_fiber (low=bad)         AUC=0.445
+C_num (low=bad)              AUC=0.496
+C_struct (low=bad)           AUC=0.455
+C_symb (low=bad)             AUC=0.417
+LR on 3 fibers (fit cal)     AUC=0.565
+length (dir from cal)        AUC=0.545
+log-freq (dir from cal)      AUC=0.552
+random                       AUC=0.485
+min_fiber shuffled labels    AUC=0.505
+best rival LR on 3 fibers (fit cal) 0.565
+AUC(min)-AUC(best rival) 95%CI [-0.148 -0.036] mean -0.093
+min_fiber AUC 95% CI [0.441 0.502]
+length-matched (reweighted) AUC:
+  min_fiber (low=bad)        0.475
+  C_struct (low=bad)         0.464
+  C_symb (low=bad)           0.444
+  LR on 3 fibers (fit cal)   0.555
+  length (dir from cal)      0.501
+theta_floor 0.032 theta_spread 0.291
+held-out pass rate 0.925 false pass on halluc 0.908 false reject on ok 0.071
+corr(min,words) hold -0.044
